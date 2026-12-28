@@ -1,1 +1,65 @@
-# studiorobi
+# Studio Robi Entertainment
+
+Website voor Studio Robi Entertainment: kindershows met Robi en De Ridder.
+
+- Eén pagina (`index.html`) met showkiezer, Showbird-recensies, YouTube-filmpjes en aanvraagformulier
+- Volledig in het Nederlands, Engels en Duits (taalschakelaar rechtsboven; direct linken met `#en` of `#de`)
+- Geen build-stap nodig: de bestanden kunnen zo op elke statische host (GitHub Pages, Netlify)
+
+Het aanvraagformulier zet een bericht klaar dat de bezoeker zelf per e-mail of WhatsApp verstuurt.
+
+## Taal in het adres
+
+- `/de` opent de Duitse versie, `/en` de Engelse. Laat `studiorobi.de` doorsturen naar `https://www.studiorobi.nl/de`.
+- `?lang=de` achter het adres werkt ook.
+
+## Korte links
+
+`/shows`, `/recensies`, `/over-ons`, `/filmpjes`, `/agenda`, `/contact`, `/robi-feliciteert` springen naar dat onderdeel. Met `/de` ervoor (bijvoorbeeld `/de/shows`) in het Duits.
+
+## Seizoensthema kiezen (thema.json)
+
+Welk thema live staat, bepaal je in `thema.json`:
+
+```json
+{
+  "thema": "auto"
+}
+```
+
+| Waarde | Wat je ziet |
+|---|---|
+| `auto` | Wisselt vanzelf per maand (dec–jan winter, feb carnaval, mrt–mei voorjaar, jun–aug zomer, sep–okt herfst, nov Sinterklaas) |
+| `standaard` | Geen seizoensthema |
+| `winter` | Sneeuw, kerstmuts, kerstbalk |
+| `sinterklaas` | Pepernoten en sterren, Pietenmuts |
+| `carnaval` | Confetti, feesthoedje |
+| `voorjaar` | Bloesem en paaseitjes, konijnenoren |
+| `zomer` | Zeepbellen, zonnebril |
+| `herfst` | Blaadjes en vleermuisjes, heksenhoed |
+
+Eerst bekijken zonder iets live te zetten? Zet `?thema=herfst` achter het adres, bijvoorbeeld `https://www.studiorobi.nl/?thema=herfst`.
+
+## Recensies via de website
+
+Bezoekers schrijven een recensie onder "Schrijf een recensie". Die komt per e-mail binnen op entertainment@studiorobi.nl. Er wordt niets automatisch gepubliceerd.
+
+Een recensie goedgekeurd? Zet hem in `recensies.json`. Hij verschijnt dan onder "Recensies via onze website":
+
+```json
+[
+  {
+    "naam": "Sanne",
+    "organisatie": "Bemmel",
+    "soort": "feest",
+    "sterren": 5,
+    "titel": "Wat een feest!",
+    "recensie": "De tekst van de recensie.",
+    "datum": "december 2026"
+  }
+]
+```
+
+`soort` is een van: `feest`, `school`, `kinderwerk`, `sint`, `camping`, `zorg`. Zet een komma tussen meerdere recensies.
+
+Wil je dat recensies verstuurd worden zonder dat het e-mailprogramma van de bezoeker opent? Maak een gratis formulier op formspree.io en zet het adres bij `REVIEW_ENDPOINT` in `index.html`.
