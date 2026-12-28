@@ -15,7 +15,21 @@ Aanvragen en recensies gaan via Formspree naar entertainment@studiorobi.nl. Het 
 
 ## Korte links
 
-`/shows`, `/kinderdisco`, `/recensies`, `/over-ons`, `/filmpjes`, `/agenda`, `/contact`, `/robi-feliciteert` springen naar dat onderdeel. Met `/de` ervoor (bijvoorbeeld `/de/shows`) in het Duits.
+Elk onderdeel heeft per taal een eigen adres. Wie in het menu klikt, ziet dat adres bovenin en kan het zo doorsturen.
+
+| Nederlands | Duits | Engels |
+|---|---|---|
+| `/shows/` | `/de/shows/` | `/en/shows/` |
+| `/zo-werkt-een-show/` | `/de/so-laeuft-eine-show/` | `/en/how-a-show-works/` |
+| `/kinderdisco/` | `/de/kinderdisco/` | `/en/kids-disco/` |
+| `/recensies/` | `/de/bewertungen/` | `/en/reviews/` |
+| `/over-ons/` | `/de/ueber-uns/` | `/en/about-us/` |
+| `/filmpjes/` | `/de/videos/` | `/en/videos/` |
+| `/robi-feliciteert/` | `/de/robi-gratuliert/` | `/en/greetings-from-robi/` |
+| `/agenda/` | `/de/kalender/` | `/en/calendar/` |
+| `/contact/` | `/de/kontakt/` | `/en/contact/` |
+
+Elk adres heeft een eigen map met een doorstuurpagina. De woorden staan ook bij `PATHS` in `index.html`.
 
 ## Seizoensthema kiezen (thema.json)
 
