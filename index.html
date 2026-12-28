@@ -590,9 +590,10 @@ button.wa { background: #0b7a43; color: #fff; }
 .hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 #reqSend:disabled, #revForm [type="submit"]:disabled { opacity: .6; cursor: progress; transform: none; }
 /* tekstwolk groeit naar boven, zodat Robi's ogen vrij blijven */
-.robi .speech, .robi.has-acc .speech { top: auto; bottom: 84%; }
-.robi.has-acc .speech { bottom: 100%; }
-@media (max-width: 920px) { .robi { margin-top: 84px; } }
+.robi .speech, .robi.has-acc .speech { top: auto; bottom: 102%; right: 6%; }
+.robi.has-acc .speech { bottom: 141%; right: 6%; }
+@media (min-width: 921px) { .robi.has-acc { margin-top: 110px; } }
+@media (max-width: 920px) { .robi { margin-top: 116px; } .robi.has-acc { margin-top: 196px; } }
 </style>
 </head>
 <body>
@@ -1496,7 +1497,7 @@ button.wa { background: #0b7a43; color: #fff; }
       } });
       fx.innerHTML = html;
       if (theme.acc) robi.insertAdjacentHTML("afterbegin", `<span class="robi-acc ${theme.acc}" aria-hidden="true">${ACC[theme.acc]}</span>`);
-      if (theme.acc) robi.classList.add("has-acc");
+      if (theme.acc && theme.acc !== "glasses") robi.classList.add("has-acc");
       nowSeason = theme.season === "all" ? null : theme.season;
     } else {
       nowSeason = (SEASONS.find(x => x.m && x.m.includes(month)) || {}).k;
