@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="img/robi-logo.webp">
+<link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <title>Studio Robi Entertainment</title>
 <meta name="claude:search" content="Website van Studio Robi Entertainment met kindershows van Robi en De Ridder. Bezoekers kiezen een show, lezen recensies, bekijken filmpjes en doen een aanvraag via e-mail of WhatsApp. Kleurrijke poppentheaterstijl, in het Nederlands, Engels en Duits.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -1800,6 +1801,7 @@ button.wa { background: #0b7a43; color: #fff; }
 
   /* ---------- language switch ---------- */
   const metaDesc = $("#metaDesc"), descNl = metaDesc.content, sbLink = $(".score-card .src a");
+  let urlReady = false;
   function setLang(l) {
     lang = LANGS.includes(l) ? l : "nl";
     document.documentElement.lang = lang;
@@ -1814,6 +1816,14 @@ button.wa { background: #0b7a43; color: #fff; }
     speech.textContent = t(LINES[li]); if (theme) renderThemeText();
     $$("#langsw button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
     try { localStorage.setItem("robi-lang", lang); } catch (_) {}
+    // Taal in het adres zetten (?lang=de), zodat je de link kunt kopiëren en delen. Nederlands heeft geen toevoeging.
+    if (!urlReady) return;
+    try {
+      const u = new URL(location.href);
+      lang === "nl" ? u.searchParams.delete("lang") : u.searchParams.set("lang", lang);
+      if (LANGS.includes(u.hash.slice(1))) u.hash = "";
+      history.replaceState(null, "", u);
+    } catch (_) {}
   }
   $("#langsw").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) setLang(b.dataset.lang); });
   $$("[data-golang]").forEach(a => a.addEventListener("click", () => {
@@ -1821,7 +1831,7 @@ button.wa { background: #0b7a43; color: #fff; }
     if (a.dataset.show) { form.hidden = false; done.hidden = true; sel.value = a.dataset.show; }
   }));
   addEventListener("hashchange", () => { const h = location.hash.slice(1); if (LANGS.includes(h)) setLang(h); });
-  setLang(lang);
+  setLang(lang); urlReady = true;
   // Rechtstreekse link naar een onderdeel (/#shows, /shows): na het laden precies daarheen springen.
   const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
   if (target) {
