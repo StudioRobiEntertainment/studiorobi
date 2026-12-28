@@ -15,7 +15,7 @@ Het aanvraagformulier zet een bericht klaar dat de bezoeker zelf per e-mail of W
 
 ## Korte links
 
-`/shows`, `/recensies`, `/over-ons`, `/filmpjes`, `/agenda`, `/contact`, `/robi-feliciteert` springen naar dat onderdeel. Met `/de` ervoor (bijvoorbeeld `/de/shows`) in het Duits.
+`/shows`, `/kinderdisco`, `/recensies`, `/over-ons`, `/filmpjes`, `/agenda`, `/contact`, `/robi-feliciteert` springen naar dat onderdeel. Met `/de` ervoor (bijvoorbeeld `/de/shows`) in het Duits.
 
 ## Seizoensthema kiezen (thema.json)
 
