@@ -1878,7 +1878,7 @@ button.wa { background: #0b7a43; color: #fff; }
   let urlReady = false;
   function syncUrl(push) {
     const u = new URL(location.href);
-    u.pathname = pathFor(lang, curSec); u.searchParams.delete("lang"); u.hash = "";
+    u.pathname = pathFor(lang, curSec); ["lang", "fbclid", "igshid", "gclid"].forEach(k => u.searchParams.delete(k)); u.hash = ""; // ook volgcodes van Facebook en Google weg
     if (u.href !== location.href) try { history[push ? "pushState" : "replaceState"](null, "", u); } catch (_) {}
   }
   if (PRETTY) {
