@@ -6,7 +6,7 @@ Website voor Studio Robi Entertainment: kindershows met Robi en De Ridder.
 - Volledig in het Nederlands, Engels en Duits (taalschakelaar rechtsboven; direct linken met `#en` of `#de`)
 - Geen build-stap nodig: de bestanden kunnen zo op elke statische host (GitHub Pages, Netlify)
 
-Het aanvraagformulier zet een bericht klaar dat de bezoeker zelf per e-mail of WhatsApp verstuurt.
+Aanvragen en recensies gaan via Formspree naar entertainment@studiorobi.nl. Het adres staat bij `FORM_ENDPOINT` in `index.html`. Lukt het versturen niet, dan kiest de bezoeker zelf e-mail of WhatsApp.
 
 ## Taal in het adres
 
@@ -61,5 +61,3 @@ Een recensie goedgekeurd? Zet hem in `recensies.json`. Hij verschijnt dan onder 
 ```
 
 `soort` is een van: `feest`, `school`, `kinderwerk`, `sint`, `camping`, `zorg`. Zet een komma tussen meerdere recensies.
-
-Wil je dat recensies verstuurd worden zonder dat het e-mailprogramma van de bezoeker opent? Maak een gratis formulier op formspree.io en zet het adres bij `REVIEW_ENDPOINT` in `index.html`.
