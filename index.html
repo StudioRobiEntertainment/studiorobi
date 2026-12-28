@@ -343,7 +343,7 @@ img { max-width: 100%; height: auto; display: block; }
 .press blockquote::before { content: "\201C"; } .press blockquote::after { content: "\201D"; }
 :root[lang="de"] .press blockquote::before { content: "\201E"; } :root[lang="de"] .press blockquote::after { content: "\201C"; }
 .press figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--ink-soft); font-size: .95rem; }
-.press figcaption b { color: var(--ink); } .press small { font-size: .82rem; } .press small::before { content: "· "; }
+.press figcaption b { color: var(--ink); } .press small { font-size: .82rem; } .press .when::before, .press small::before { content: "· "; }
 .wall { columns: 3 300px; column-gap: 20px; }
 .rev { break-inside: avoid; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; margin-bottom: 20px; display: grid; gap: 10px; animation: pop .35s ease both; }
 .rev-head { display: flex; align-items: center; gap: 12px; }
@@ -838,7 +838,7 @@ button.wa { background: #0b7a43; color: #fff; }
       <figure class="press" id="krant">
         <p class="eyebrow">In de krant</p>
         <blockquote>… een zeer gewild poppenspelersduo. De twee spelers verstonden hun vak en zorgden bij de jongste gasten voor een heleboel plezier, applaus en vermaak.</blockquote>
-        <figcaption><b>NRZ</b><span>krant uit Essen, Duitsland</span><small>Vertaald uit het Duits</small></figcaption>
+        <figcaption><b>NRZ</b><span>krant uit Essen, Duitsland</span><span class="when">april 2026</span><small>Vertaald uit het Duits</small></figcaption>
       </figure>
       <div class="rev-filter" id="revFilter" role="group" aria-label="Filter recensies op soort organisatie"></div>
       <div class="wall" id="wall"></div>
