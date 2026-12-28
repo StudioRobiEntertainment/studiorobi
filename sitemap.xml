@@ -2,26 +2,200 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.studiorobi.nl/</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/?lang=nl"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/"/>
   </url>
   <url>
-    <loc>https://www.studiorobi.nl/?lang=nl</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/?lang=nl"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/?lang=en"/>
+    <loc>https://www.studiorobi.nl/de/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/"/>
   </url>
   <url>
-    <loc>https://www.studiorobi.nl/?lang=de</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/?lang=nl"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/?lang=en"/>
+    <loc>https://www.studiorobi.nl/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/"/>
   </url>
   <url>
-    <loc>https://www.studiorobi.nl/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/?lang=nl"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/?lang=en"/>
+    <loc>https://www.studiorobi.nl/sinterklaas/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/sinterklaas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/nikolaus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/sinterklaas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/nikolaus/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/sinterklaas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/nikolaus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/sinterklaas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/sinterklaas/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/sinterklaas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/nikolaus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/sinterklaas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/carnaval/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/carnival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/karneval/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/carnival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/carnival/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/carnival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/kerst/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kerst/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/weihnachten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/christmas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/weihnachten/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kerst/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/weihnachten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/christmas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/christmas/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kerst/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/weihnachten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/christmas/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/halloween/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/halloween/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/halloween/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/halloween/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/halloween/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/halloween/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/halloween/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/pasen/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/pasen/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/ostern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/easter/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/ostern/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/pasen/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/ostern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/easter/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/easter/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/pasen/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/ostern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/easter/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/zomershow/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zomershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/sommershow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/summer-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/sommershow/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zomershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/sommershow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/summer-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/summer-show/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zomershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/sommershow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/summer-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/peutershow/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/peutershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kleinkindshow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/toddler-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kleinkindshow/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/peutershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kleinkindshow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/toddler-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/toddler-show/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/peutershow/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kleinkindshow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/toddler-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/kinderdisco/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/kids-disco/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kinderdisco/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/kids-disco/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/kids-disco/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kinderdisco/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/kids-disco/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/kindershow-school/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kindershow-school/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindershow-schule-kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/school-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kindershow-schule-kita/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kindershow-school/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindershow-schule-kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/school-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/school-show/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kindershow-school/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindershow-schule-kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/school-show/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/kinderfeestje/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderfeestje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindergeburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/birthday-party/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kindergeburtstag/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderfeestje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindergeburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/birthday-party/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/birthday-party/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderfeestje/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindergeburtstag/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/birthday-party/"/>
   </url>
 </urlset>

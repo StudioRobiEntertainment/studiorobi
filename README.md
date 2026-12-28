@@ -84,3 +84,7 @@ Adressen van de vorige website (zoals `/liveshows` en `/de/sommershow`) hebben e
 ## Nieuwste versie tonen
 
 `versie.json` bevat het versienummer van de site, gelijk aan `VERSIE` in `index.html`. Bij het openen controleert de site of er een nieuwere versie is en laadt die dan. Pas je `index.html` met de hand aan op GitHub? Zet dan in beide bestanden hetzelfde nieuwe nummer.
+
+## Vindbaarheid (Google)
+
+`bouw.py` maakt de Duitse en Engelse pagina (`/de/`, `/en/`), de themapagina's (zoals `/sinterklaas/` en `/de/karneval/`), de doorstuurpagina's en `sitemap.xml`. De bestanden in die mappen dus niet met de hand aanpassen: wijzig `index.html` of `themas.json` en draai `python3 bouw.py`.

@@ -1,0 +1,215 @@
+#!/usr/bin/env python3
+"""Maakt de Duitse en Engelse pagina, de themapagina's, doorstuurpagina's en sitemap.
+Bron: index.html (Nederlands + vertalingen) en themas.json. Draai dit na elke wijziging: python3 bouw.py"""
+import json, re, os, html
+B = 'https://www.studiorobi.nl'
+L = ('nl', 'de', 'en')
+s = open('index.html', encoding='utf8').read()
+i = s.index('const T = ') + 10
+T, _n = json.JSONDecoder().raw_decode(s[i:])
+P = json.loads(re.search(r'const PATHS = (\{.*?\}\});', s).group(1))
+TH = json.load(open('themas.json', encoding='utf8'))
+VER = re.search(r'const VERSIE = "(\d*)"', s).group(1)
+t = lambda l, k: k if l == 'nl' else T[l].get(k, k)
+e = lambda x: html.escape(x, quote=True)
+pre = {'nl': '/', 'de': '/de/', 'en': '/en/'}
+SHOWS = {}
+blok = s[s.index('const SHOWS = ['):]; blok = blok[:blok.index('\n  ];')]
+for m in re.finditer(r'\{ id: "([^"]+)"(.*?)" \}', blok, re.S):
+    r = m.group(2) + '"'; f = lambda k: re.search(r'\b' + k + r': "([^"]*)"', r).group(1)
+    SHOWS[m.group(1)] = dict(t=f('t'), d=f('d'), img=f('img'), x=f('x'), solo='solo: true' in r)
+assert len(SHOWS) == 16, len(SHOWS)
+
+HOME = {
+ 'nl': ('Kindershow boeken? Robi en De Ridder | Studio Robi Entertainment', 'Kindershow boeken? Robi en De Ridder brengen poppenspel, muziek en slapstick naar school, camping, festival of kinderfeest. In NL, België en Duitsland. Vraag vrijblijvend aan.'),
+ 'de': ('Kindershow buchen: Robi und der Ritter | Studio Robi Entertainment', 'Kindershow buchen? Robi und der Ritter bringen Puppenspiel, Musik und Slapstick in Kita, Schule, auf Campingplatz und Stadtfest. In NRW und Umgebung, auf Deutsch. Jetzt anfragen.'),
+ 'en': ('Book a kids’ show: Robi and The Knight | Studio Robi Entertainment', 'Looking for a kids’ show? Robi and The Knight bring puppetry, music and slapstick to schools, campsites, festivals and parties, in English, Dutch or German. Ask for a quote.')}
+OG = {'nl': 'nl_NL', 'de': 'de_DE', 'en': 'en_GB'}
+W = {
+ 'nl': dict(per='Shows per gelegenheid', cta='Vraag vrijblijvend aan', alle='Bekijk alle shows', kies='Deze shows passen hierbij', vraag='Deze show aanvragen', hoe='Zo werkt boeken', prak='Praktisch', faq='Veelgestelde vragen', ook='Ook leuk', home='Home', act='2 acteurs', bel='Bel of app',
+   stap=['Vul het aanvraagformulier in met datum, plaats en soort feest.', 'Je krijgt een persoonlijk voorstel van Luuk of Niek.', 'Wij komen op tijd, bouwen op en spelen. Jij geniet mee.'],
+   pr=['Binnen en buiten op te bouwen, met eigen decor', 'Eén stopcontact is genoeg', 'Geluidsinstallatie kun je er bij de aanvraag bij kiezen', 'Te boeken in Nederland, België en Duitsland', 'Shows in het Nederlands, Duits en Engels'],
+   prijs=['Wat kost een kindershow?', 'De prijs hangt af van de show, de duur, de datum en de plaats. Je krijgt een vrijblijvend voorstel op maat.'], score='Organisatoren geven ons gemiddeld een 9,6 (27 recensies)', rec='Lees de recensies'),
+ 'de': dict(per='Shows nach Anlass', cta='Unverbindlich anfragen', alle='Alle Shows ansehen', kies='Diese Shows passen dazu', vraag='Diese Show anfragen', hoe='So einfach buchen Sie', prak='Praktisches', faq='Häufige Fragen', ook='Das könnte auch passen', home='Startseite', act='2 Darsteller', bel='Anrufen oder WhatsApp',
+   stap=['Füllen Sie das Anfrageformular mit Datum, Ort und Anlass aus.', 'Sie erhalten ein persönliches Angebot von Luuk oder Niek.', 'Wir kommen pünktlich, bauen auf und spielen. Sie genießen mit.'],
+   pr=['Drinnen und draußen aufbaubar, mit eigener Bühne', 'Eine Steckdose genügt', 'Die Tonanlage können Sie bei der Anfrage dazuwählen', 'Buchbar in Deutschland, den Niederlanden und Belgien', 'Shows auf Deutsch, Niederländisch und Englisch'],
+   prijs=['Was kostet eine Kindershow?', 'Der Preis hängt von Show, Dauer, Datum und Ort ab. Sie erhalten ein unverbindliches, persönliches Angebot.'], score='Veranstalter geben uns im Schnitt 9,6 von 10 (27 Bewertungen)', rec='Bewertungen lesen'),
+ 'en': dict(per='Shows by occasion', cta='Request a quote', alle='See all shows', kies='Shows that fit', vraag='Request this show', hoe='How booking works', prak='Good to know', faq='Frequently asked questions', ook='You may also like', home='Home', act='2 performers', bel='Call or WhatsApp',
+   stap=['Fill in the request form with your date, location and type of event.', 'You get a personal proposal from Luuk or Niek.', 'We arrive on time, set up and perform. You enjoy the show.'],
+   pr=['Works indoors and outdoors, with our own set', 'One power socket is enough', 'You can add a sound system in the request form', 'Available in the Netherlands, Belgium and Germany', 'Shows in English, Dutch and German'],
+   prijs=['How much does a kids’ show cost?', 'It depends on the show, length, date and location. You get a personal quote with no obligation.'], score='Organisers rate us 9.6 out of 10 on average (27 reviews)', rec='Read the reviews')}
+
+def schrijf(pad, inhoud):
+    if os.path.dirname(pad): os.makedirs(os.path.dirname(pad), exist_ok=True)
+    open(pad, 'w', encoding='utf8').write(inhoud)
+def tussen(d, naam, inhoud):
+    a, z = f'<!--{naam}-->', f'<!--/{naam}-->'
+    assert d.count(a) == 1 and d.count(z) == 1, naam
+    return d[:d.index(a) + len(a)] + inhoud + d[d.index(z):]
+def alts(urls):
+    return ''.join(f'<link rel="alternate" hreflang="{l}" href="{B}{u}">\n' for l, u in urls.items()) + f'<link rel="alternate" hreflang="x-default" href="{B}{urls["nl"]}">\n'
+BEDRIJF = {"@context": "https://schema.org", "@type": "EntertainmentBusiness", "@id": B + "/#studio", "name": "Studio Robi Entertainment", "url": B + "/", "image": B + "/img/delen-robi.jpg", "logo": B + "/img/apple-touch-icon.png",
+  "telephone": "+31631973198", "email": "entertainment@studiorobi.nl", "address": {"@type": "PostalAddress", "streetAddress": "Ambachtsweg 17", "postalCode": "6581 AX", "addressLocality": "Malden", "addressRegion": "Gelderland", "addressCountry": "NL"},
+  "areaServed": [{"@type": "Country", "name": n} for n in ("Nederland", "België", "Deutschland")], "knowsLanguage": ["nl", "de", "en"],
+  "sameAs": ["https://www.instagram.com/studio_robi/", "https://www.facebook.com/robienpico", "https://www.youtube.com/@StudioRobi", "https://www.tiktok.com/@studiorobi", "https://www.instagram.com/studiorobi_deutsch/", "https://www.youtube.com/@StudioRobiDeutsch"]}
+ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+homes = dict(pre)
+def seo(l): return '\n<link rel="canonical" href="' + B + pre[l] + '">\n' + alts(homes) + ld(BEDRIJF)
+def kaarten(l):
+    return ''.join(f'<article class="show"><h3>{e(t(l, x["t"]))}</h3><p>{e(t(l, x["x"]))}</p></article>' for x in SHOWS.values())
+def themalinks(l):
+    return '\n    <nav class="foot-themes" aria-label="' + W[l]['per'] + '"><b>' + W[l]['per'] + '</b>' + ''.join(f'<a href="{B}{pre[l]}{x[l]["pad"]}/">{e(x[l]["link"])}</a>' for x in TH) + '</nav>\n    '
+
+def home(l):
+    ti, de = HOME[l]
+    d = tussen(tussen(tussen(s, 'SEO', seo(l)), 'SHOWS', kaarten(l)), 'THEMA', themalinks(l))
+    d = re.sub(r'<title>.*?</title>', lambda m: f'<title>{e(ti)}</title>', d, count=1)
+    d = re.sub(r'(<meta name="description" id="metaDesc" content=")[^"]*', lambda m: m.group(1) + e(de), d, count=1)
+    d = re.sub(r'(og:title" content=")[^"]*', lambda m: m.group(1) + e(ti), d, count=1)
+    d = re.sub(r'(og:description" content=")[^"]*', lambda m: m.group(1) + e(de), d, count=1)
+    d = re.sub(r'(og:url" content=")[^"]*', lambda m: m.group(1) + B + pre[l], d, count=1)
+    d = re.sub(r'(og:locale" content=")[^"]*', lambda m: m.group(1) + OG[l], d, count=1)
+    if l == 'nl': return d
+    k = d.index('<body'); kop, lijf = d[:k], d[k:]
+    kop = kop.replace('<html lang="nl">', f'<html lang="{l}" data-taal="{l}">').replace('href="img/', 'href="/img/')
+    uit, over = [], None
+    for stuk in re.split(r'(<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<svg\b.*?</svg>|<[^>]+>)', lijf, flags=re.S):
+        if stuk.startswith(('<!--', '<script', '<style')): uit.append(stuk)
+        elif stuk.startswith('<svg'): uit.append(stuk)
+        elif stuk.startswith('<'):
+            stuk = re.sub(r'\b(aria-label|alt|placeholder)="([^"]*)"', lambda m: f'{m.group(1)}="{e(t(l, html.unescape(m.group(2))))}"', stuk)
+            uit.append(re.sub(r'\b(src|href)="img/', r'\1="/img/', stuk))
+        elif stuk.strip():
+            m = re.match(r'^(\s*)([\s\S]*?)(\s*)$', stuk); sl = re.sub(r'\s+', ' ', html.unescape(m.group(2)))
+            uit.append(m.group(1) + html.escape(t(l, sl), quote=False) + m.group(3) if t(l, sl) != sl else stuk)
+        else: uit.append(stuk)
+    return kop + ''.join(uit)
+
+nieuw = home('nl')
+if nieuw != s: open('index.html', 'w', encoding='utf8').write(nieuw)
+for l in ('de', 'en'): schrijf(l + '/index.html', home(l))
+
+CSS = re.search(r'<link rel="stylesheet" href="https://fonts[^>]*>', s).group(0) + '''
+<style>
+:root{--paper:#f2f9fe;--ink:#0e2f4a;--soft:#4a6a85;--line:#d6e9f5;--royal:#1572b6;--deep:#0b4a78;--sun:#ffc83d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 1.06rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;text-wrap:balance;margin:0}img{max-width:100%;height:auto;display:block}
+a{color:var(--royal)}.w{max-width:1080px;margin:auto;padding-inline:20px}
+header{background:var(--deep);color:#fff}header .w{display:flex;align-items:center;gap:16px;padding-block:12px;flex-wrap:wrap}
+.br{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 1.15rem/1.1 "Bricolage Grotesque",sans-serif;margin-right:auto}.br small{display:block;color:var(--sun);font:700 .66rem/1.3 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.ta a{color:#cfe6f7;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 8px}.ta a[aria-current]{color:var(--sun)}
+.k{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:99px;box-shadow:0 4px 0 #d79a10}.k.gh{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.he{background:var(--deep);color:#fff;padding:26px 0 56px}.he .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.he h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.03em;margin:10px 0 18px}.he p{color:#d8eaf7;margin:0 0 14px}.he img{border-radius:22px;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;width:100%}
+.kn{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.kr{font-size:.85rem;color:#cfe6f7}.kr a{color:inherit}.sc{font-size:.95rem;margin-top:20px!important}.sc a{color:var(--sun)}
+section{padding:52px 0 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20px}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.c{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}.c img{aspect-ratio:3/2;object-fit:cover;object-position:center 30%;width:100%}.c div{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}.c h3{font-size:1.2rem}.c p{margin:0;color:var(--soft);font-size:.98rem}.c small{color:var(--royal);font-weight:700}.c a{margin-top:auto;font-weight:700;padding:6px 0}
+.tw{display:grid;grid-template-columns:1fr 1fr;gap:40px}ol,ul{margin:0;padding-left:22px}li{margin-bottom:8px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:10px 0 2px;color:var(--soft)}
+.sl{background:var(--sun);border-radius:24px;padding:34px;margin-top:56px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}.sl h2{margin:0}.sl .k{background:var(--deep);color:#fff;box-shadow:none}.sl a:not(.k){color:var(--ink);font-weight:700}
+.oo{display:flex;flex-wrap:wrap;gap:10px}.oo a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
+footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
+@media(max-width:760px){.he .w,.tw{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
+</style>'''
+def thema(x, l):
+    d, w = x[l], W[l]; url = pre[l] + d['pad'] + '/'; urls = {k: pre[k] + x[k]['pad'] + '/' for k in L}
+    link = lambda show='': ('/?lang=nl' + ('&show=' + show if show else '') if l == 'nl' else '/' + l + '/' + ('?show=' + show if show else ''))
+    faq = d['faq'] + [w['prijs']]
+    kaart = ''
+    for sid in x['shows']:
+        y = SHOWS[sid]
+        meta = t(l, y['d']) + ('' if y['solo'] else ' · ' + w['act'])
+        kaart += f'<article class="c"><img src="/img/{y["img"]}" alt="{e(t(l, y["t"]))}" width="600" height="400" loading="lazy"><div><h3>{e(t(l, y["t"]))}</h3><small>{e(meta)}</small><p>{e(t(l, y["x"]))}</p><a href="{link(sid)}#contact" rel="nofollow">{w["vraag"]} →</a></div></article>'
+    kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": w['home'], "item": B + pre[l]}, {"@type": "ListItem", "position": 2, "name": d['link'], "item": B + url}]}
+    dienst = {"@context": "https://schema.org", "@type": "Service", "name": d['h1'], "description": d['desc'], "url": B + url, "image": f"{B}/img/{x['img']}", "provider": {"@id": B + "/#studio", "@type": "EntertainmentBusiness", "name": "Studio Robi Entertainment", "url": B + "/", "telephone": "+31631973198"}, "areaServed": BEDRIJF['areaServed']}
+    taal = ''.join(f'<a href="{urls[k]}" hreflang="{k}" lang="{k}"{" aria-current=page" if k == l else ""}>{k.upper()}</a>' for k in L)
+    return f'''<!doctype html>
+<html lang="{l}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(d['title'])} | Studio Robi</title>
+<meta name="description" content="{e(d['desc'])}">
+<link rel="canonical" href="{B}{url}">
+{alts(urls)}<link rel="icon" type="image/png" href="/img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Robi Entertainment">
+<meta property="og:title" content="{e(d['title'])}">
+<meta property="og:description" content="{e(d['desc'])}">
+<meta property="og:url" content="{B}{url}">
+<meta property="og:image" content="{B}/img/delen-robi.jpg">
+<meta property="og:locale" content="{OG[l]}">
+<meta name="twitter:card" content="summary_large_image">
+{ld(kruimel)}{ld(dienst)}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{CSS}
+</head>
+<body>
+<header><div class="w"><a class="br" href="{link()}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
+<main>
+<div class="he"><div class="w"><div><div class="kr"><a href="{link()}">{w['home']}</a> › {e(d['link'])}</div><h1>{e(d['h1'])}</h1>{''.join(f'<p>{e(p)}</p>' for p in d['in'])}
+<div class="kn"><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><a class="k gh" href="{link()}#shows">{w['alle']}</a></div><p class="sc">★★★★★ {w['score']}. <a href="{link()}#recensies">{w['rec']}</a></p></div>
+<img src="/img/{x['img']}" alt="{e(d['h1'])}: Robi {e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" width="1200" height="800" fetchpriority="high"></div></div>
+<div class="w">
+<section><h2>{w['kies']}</h2><div class="g">{kaart}</div></section>
+<section class="tw"><div><h2>{w['hoe']}</h2><ol>{''.join(f'<li>{e(p)}</li>' for p in w['stap'])}</ol></div><div><h2>{w['prak']}</h2><ul>{''.join(f'<li>{e(p)}</li>' for p in w['pr'])}</ul></div></section>
+<section><h2>{w['faq']}</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)}</section>
+<div class="sl"><h2>{e(d['h1'])}?</h2><div><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><p style="margin:12px 0 0">{w['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
+<section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x)}</div></section>
+</div>
+</main>
+<footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a></div></footer>
+</body>
+</html>
+'''
+echt = set()
+for x in TH:
+    for l in L:
+        p = pre[l][1:] + x[l]['pad']; echt.add(p); schrijf(p + '/index.html', thema(x, l))
+
+# doorstuurpagina's: korte links van het menu en adressen van de vorige website
+def door(pad, l, doel, canon):
+    if pad in echt: return
+    ti, de = HOME[l]
+    schrijf(pad + '/index.html', f'''<!doctype html>
+<html lang="{l}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(ti)}</title>
+<link rel="canonical" href="{B}{canon}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Robi Entertainment">
+<meta property="og:title" content="{e(ti)}">
+<meta property="og:description" content="{e(de)}">
+<meta property="og:url" content="{B}/{pad}/">
+<meta property="og:image" content="{B}/img/delen-robi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{OG[l]}">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="refresh" content="0; url={doel}">
+</head>
+<body><p><a href="{doel}">Studio Robi Entertainment</a></p></body>
+</html>
+''')
+sec = lambda l, k: ('/?lang=nl#' if l == 'nl' else f'/{l}/#') + k
+for l in L:
+    for k, v in P[l].items(): door(pre[l][1:] + v, l, sec(l, k), pre[l])
+OUD = {'liveshows': 'shows', 'mitmachshow': 'shows', 'kindershow--jaarrond': 'shows', 'media': 'filmpjes', 'galerij': 'filmpjes', 'overons': 'over', 'geschiedenis': 'over'}
+for k, v in OUD.items():
+    for l in ('nl', 'de'): door(pre[l][1:] + k, l, sec(l, v), pre[l])
+for k, v in {'geschichte': 'over', 'filmpjes': 'filmpjes', 'recensies': 'recensies', 'over-ons': 'over', 'robi-feliciteert': 'robi-feliciteert', 'agenda': 'agenda', 'contact': 'contact'}.items(): door('de/' + k, 'de', sec('de', v), '/de/')
+door('english-kids-shows-in-the-netherlands--belgium-and-germany', 'en', '/en/', '/en/')
+OT = {'sommershow': 'zomer', 'pasen/voorjaar': 'pasen', 'kerst-/-winter': 'kerst', 'de-kinderdisco-voor-ieder-feest': 'disco', 'zomershow': 'zomer', 'carnaval': 'carnaval', 'sinterklaas': 'sinterklaas', 'halloween': 'halloween', 'fruehling': 'pasen'}
+for k, v in OT.items():
+    x = next(x for x in TH if x['id'] == v)
+    for l in ('nl', 'de'): u = pre[l] + x[l]['pad'] + '/'; door(pre[l][1:] + k, l, u, u)
+
+regel = lambda u, urls: f'  <url>\n    <loc>{B}{u}</loc>\n' + ''.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{B}{v}"/>\n' for l, v in urls.items()) + '  </url>\n'
+kaart = ''.join(regel(u, homes) for u in homes.values())
+for x in TH:
+    urls = {l: pre[l] + x[l]['pad'] + '/' for l in L}; kaart += ''.join(regel(u, urls) for u in urls.values())
+schrijf('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + kaart + '</urlset>\n')
+n4 = open('404.html', encoding='utf8').read()
+n4 = n4.replace('location.replace("/?lang=" + l + (s ? "#" + s : ""));', 'location.replace((l === "nl" ? "/?lang=nl" : "/" + l + "/") + (s ? "#" + s : ""));').replace('/?lang=de"', '/de/"').replace('/?lang=en"', '/en/"')
+schrijf('404.html', n4)
+print('klaar:', len(TH) * 3, 'themapagina\'s')

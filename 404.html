@@ -12,9 +12,9 @@
   var s = /contact|kontakt|offert|aanvra|anfrag/.test(p) ? "contact" : /disco/.test(p) ? "kinderdisco" : /felicit|gratul/.test(p) ? "robi-feliciteert" : /recens|bewert|review/.test(p) ? "recensies"
     : /over-?ons|ueber|about|geschied|geschicht|history/.test(p) ? "over" : /media|galer|video|film|foto|liedje/.test(p) ? "filmpjes" : /agenda|kalend|calend/.test(p) ? "agenda"
     : /show|kind|mitm|carnav|karnev|sint|nikol|hallow|herfst|herbst|kerst|weihn|winter|pasen|oster|voorjaar|fr(ue|\u00fc)h|lente|zomer|som/.test(p) ? "shows" : "";
-  location.replace("/?lang=" + l + (s ? "#" + s : ""));
+  location.replace((l === "nl" ? "/?lang=nl" : "/" + l + "/") + (s ? "#" + s : ""));
 </script>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b4a78;color:#fff;font:18px/1.5 system-ui,sans-serif;text-align:center}img{width:180px}a{display:inline-block;margin:6px;padding:14px 24px;border-radius:99px;background:#ffc83d;color:#0e2f4a;font-weight:700;text-decoration:none}</style>
 </head>
-<body><main><img src="/img/robi-logo.webp" alt="Robi"><h1>Deze pagina is verhuisd</h1><p><a href="/?lang=nl">Naar de website</a> <a href="/?lang=de">Zur deutschen Website</a> <a href="/?lang=en">English website</a></p></main></body>
+<body><main><img src="/img/robi-logo.webp" alt="Robi"><h1>Deze pagina is verhuisd</h1><p><a href="/?lang=nl">Naar de website</a> <a href="/de/">Zur deutschen Website</a> <a href="/en/">English website</a></p></main></body>
 </html>
