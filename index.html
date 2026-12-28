@@ -250,7 +250,7 @@ img { max-width: 100%; height: auto; display: block; }
 .show { background: var(--card); border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; animation: pop .35s ease both; min-width: 0; }
 .show:hover { transform: translateY(-4px) rotate(-.4deg); }
 @keyframes pop { from { opacity: .4; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: none; } }
-.show-img { position: relative; aspect-ratio: 4/3; overflow: hidden; background: var(--royal-deep); }
+.show-img { position: relative; aspect-ratio: 3/2; overflow: hidden; background: var(--royal-deep); }
 .show-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform .5s ease; }
 .show:hover .show-img img { transform: scale(1.05); }
 .tag { position: absolute; left: 12px; top: 12px; background: var(--sun); color: var(--sun-ink); font: 700 .72rem/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase; padding: 7px 9px; border-radius: 6px; }
