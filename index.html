@@ -338,12 +338,12 @@ img { max-width: 100%; height: auto; display: block; }
 .dots button[aria-current="true"] { background: var(--sky); width: 24px; border-radius: 9px; }
 
 .rev-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
-.press { margin: 34px 0 30px; padding: 26px 30px; background: var(--card); border-left: 6px solid var(--sun); border-radius: var(--r); box-shadow: var(--shadow); display: grid; gap: 12px; }
+.press { margin: 44px 0 0; padding: 26px 30px; background: rgb(255 255 255 / .08); color: var(--on-royal); border-left: 6px solid var(--sun); border-radius: var(--r); display: grid; gap: 12px; }
 .press blockquote { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.35; text-wrap: pretty; }
 .press blockquote::before { content: "\201C"; } .press blockquote::after { content: "\201D"; }
 :root[lang="de"] .press blockquote::before { content: "\201E"; } :root[lang="de"] .press blockquote::after { content: "\201C"; }
-.press figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--ink-soft); font-size: .95rem; }
-.press figcaption b { color: var(--ink); } .press small { font-size: .82rem; } .press .when::before, .press small::before { content: "· "; }
+.press figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; color: var(--on-royal-soft); font-size: .95rem; }
+.press figcaption b { color: var(--on-royal); } .press small { font-size: .82rem; } .press .when::before, .press small::before { content: "· "; }
 .wall { columns: 3 300px; column-gap: 20px; }
 .rev { break-inside: avoid; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; margin-bottom: 20px; display: grid; gap: 10px; animation: pop .35s ease both; }
 .rev-head { display: flex; align-items: center; gap: 12px; }
@@ -784,6 +784,13 @@ button.wa { background: #0b7a43; color: #fff; }
         <img src="img/feest-kasteel.webp" alt="De Ridder en Robi juichen tussen confetti en vlaggetjes voor een kasteel" width="768" height="432" style="aspect-ratio:1">
       </div>
     </div>
+    <div class="wrap">
+      <figure class="press" id="krant">
+        <p class="eyebrow">In de krant</p>
+        <blockquote>… een zeer gewild poppenspelersduo. De twee spelers verstonden hun vak en zorgden bij de jongste gasten voor een heleboel plezier, applaus en vermaak.</blockquote>
+        <figcaption><b>NRZ</b><span>krant uit Essen, Duitsland</span><span class="when">april 2026</span><small>Vertaald uit het Duits</small></figcaption>
+      </figure>
+    </div>
   </section>
 
   <section class="section disco" id="kinderdisco" aria-labelledby="disco-h">
@@ -835,11 +842,6 @@ button.wa { background: #0b7a43; color: #fff; }
         </div>
       </div>
       <p class="rev-note" id="revNote" hidden><span>Vertaald uit het Nederlands.</span><button type="button" class="linkbtn" id="origBtn"></button></p>
-      <figure class="press" id="krant">
-        <p class="eyebrow">In de krant</p>
-        <blockquote>… een zeer gewild poppenspelersduo. De twee spelers verstonden hun vak en zorgden bij de jongste gasten voor een heleboel plezier, applaus en vermaak.</blockquote>
-        <figcaption><b>NRZ</b><span>krant uit Essen, Duitsland</span><span class="when">april 2026</span><small>Vertaald uit het Duits</small></figcaption>
-      </figure>
       <div class="rev-filter" id="revFilter" role="group" aria-label="Filter recensies op soort organisatie"></div>
       <div class="wall" id="wall"></div>
       <div class="more-wrap"><button class="btn btn-royal" id="moreBtn" type="button">Toon alle recensies</button></div>
