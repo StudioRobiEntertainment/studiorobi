@@ -1397,7 +1397,7 @@ button.wa { background: #0b7a43; color: #fff; }
     witch: '<svg viewBox="0 0 140 110"><path d="M56 6c22 6 34 30 40 74H40C46 46 46 20 56 6z" fill="#2a1a4a"/><path d="M42 70h56v10H42z" fill="#f08a24"/><ellipse cx="70" cy="86" rx="68" ry="14" fill="#2a1a4a"/></svg>'
   };
   const THEMES = {
-    winter: { season: "kerst", acc: "hat", fx: [["snow", 26], ["flake", 8]], fxSize: [8, 18], cols: ["#ffffff", "#c8243a", "#2f9a5b", "#ffc83d"], ico: "❄️",
+    winter: { season: "kerst", acc: "", fx: [["snow", 26], ["flake", 8]], fxSize: [8, 18], cols: ["#ffffff", "#c8243a", "#2f9a5b", "#ffc83d"], ico: "❄️",
       msg: "Het is kersttijd! Boek nu een kerstshow voor kerstmarkt of school.", go: "Bekijk de kerstshows", line: "Ho ho ho! Heb jij De Ridder gezien? Hij is de kerstballen kwijt!" },
     sinterklaas: { season: "sint", acc: "cap", fx: [["pepernoot", 20], ["star", 8]], fxSize: [10, 18], cols: ["#c8243a", "#ffc83d", "#1572b6", "#ffffff"], ico: "🎁",
       msg: "Sinterklaas is in het land! Een feestelijk voorprogramma voor intocht of schoolfeest.", go: "Bekijk de Sinterklaasshows", line: "Pssst… ik heb een pepernoot gevonden. Wil je hem?" },
@@ -1428,7 +1428,7 @@ button.wa { background: #0b7a43; color: #fff; }
         html += `<i style="left:${r(0, 100)}%;--sz:${sz}px;--dur:${r(9, 18)}s;--del:-${r(0, 18)}s;--op:${r(.55, .95)};--rot:${r(-220, 220)}deg;--rt:${r(5, 90)}%">${svg}</i>`;
       } });
       fx.innerHTML = html;
-      robi.insertAdjacentHTML("afterbegin", `<span class="robi-acc ${theme.acc}" aria-hidden="true">${ACC[theme.acc]}</span>`);
+      if (theme.acc) robi.insertAdjacentHTML("afterbegin", `<span class="robi-acc ${theme.acc}" aria-hidden="true">${ACC[theme.acc]}</span>`);
       robi.classList.add("has-acc");
       nowSeason = theme.season;
     } else {
