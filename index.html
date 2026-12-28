@@ -1193,6 +1193,22 @@ button.wa { background: #0b7a43; color: #fff; }
   const ROOT = PRETTY ? location.origin + "/" : "";
   const pathFor = (l, id) => "/" + (l === "nl" ? "" : l + "/") + (PATHS[l][id] ? PATHS[l][id] + "/" : "");
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
+  // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
+  const VERSIE = "20261228182109";
+  if (PRETTY) {
+    const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
+    const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
+      const n = String(j.versie || "");
+      if (!n || n === VERSIE || geladen === n) return; // geladen === n: al vers opgehaald, niet blijven herladen
+      if ([...document.querySelectorAll("form input:not([type=checkbox]):not([type=radio]), form textarea, #greetName")].some(i => i.value)) return; // niemand onderbreken die iets invult
+      fetch(basis, { cache: "reload", keepalive: true }).catch(() => {}); // oude pagina ook in de cache vervangen
+      const u = new URL(ROOT); new URLSearchParams(location.search).forEach((v, k) => u.searchParams.set(k, v));
+      u.searchParams.set("lang", lang); u.searchParams.set("v", n); u.hash = curSec;
+      location.replace(u);
+    }).catch(() => {});
+    setTimeout(check, 0);
+    addEventListener("pageshow", e => { if (e.persisted) check(); });
+  }
   if (PRETTY) document.querySelectorAll("img[src]").forEach(i => { i.src = i.src; });
   try {
     // Taal: ?lang=de of #de in het adres, daarna de eerdere keuze, daarna een .de-domein, daarna de browsertaal.
@@ -1900,7 +1916,7 @@ button.wa { background: #0b7a43; color: #fff; }
   let urlReady = false;
   function syncUrl(push) {
     const u = new URL(location.href);
-    u.pathname = pathFor(lang, curSec); ["lang", "fbclid", "igshid", "gclid"].forEach(k => u.searchParams.delete(k)); u.hash = ""; // ook volgcodes van Facebook en Google weg
+    u.pathname = pathFor(lang, curSec); ["lang", "v", "fbclid", "igshid", "gclid"].forEach(k => u.searchParams.delete(k)); u.hash = ""; // ook volgcodes van Facebook en Google weg
     if (u.href !== location.href) try { history[push ? "pushState" : "replaceState"](null, "", u); } catch (_) {}
   }
   if (PRETTY) {

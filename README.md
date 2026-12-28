@@ -76,3 +76,7 @@ Een recensie goedgekeurd? Zet hem in `recensies.json`. Hij verschijnt dan onder 
 ```
 
 `soort` is een van: `feest`, `school`, `kinderwerk`, `sint`, `camping`, `zorg`. Zet een komma tussen meerdere recensies.
+
+## Nieuwste versie tonen
+
+`versie.json` bevat het versienummer van de site, gelijk aan `VERSIE` in `index.html`. Bij het openen controleert de site of er een nieuwere versie is en laadt die dan. Pas je `index.html` met de hand aan op GitHub? Zet dan in beide bestanden hetzelfde nieuwe nummer.
