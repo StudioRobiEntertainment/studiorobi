@@ -29,8 +29,9 @@ Welk thema live staat, bepaal je in `thema.json`:
 
 | Waarde | Wat je ziet |
 |---|---|
-| `auto` | Wisselt vanzelf per maand (dec–jan winter, feb carnaval, mrt–mei voorjaar, jun–aug zomer, sep–okt herfst, nov Sinterklaas) |
+| `auto` | Wisselt vanzelf per maand (1–26 dec winter, 27 dec–jan nieuwjaar, feb carnaval, mrt–mei voorjaar, jun–aug zomer, sep–okt herfst, nov Sinterklaas) |
 | `standaard` | Geen seizoensthema |
+| `nieuwjaar` | Confetti, vooruitblik op carnaval, Pasen en zomer |
 | `winter` | Sneeuw en kerstbalk |
 | `sinterklaas` | Pepernoten en sterren, Pietenmuts |
 | `carnaval` | Confetti, feesthoedje |
