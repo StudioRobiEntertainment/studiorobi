@@ -1608,7 +1608,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const upd = () => {
     form.classList.toggle("only-greet", onlyGreet());
     // Zit de disco al in de gekozen show, dan is de extra optie niet nodig.
-    const hasDisco = ["kids-carnaval-disco-party-show", "28448-voorstelling-aansluitende-kinderdisco"].includes(sel.value);
+    const hasDisco = ["28449-de-kinderdisco-voor-ieder-feest", "kids-carnaval-disco-party-show", "28448-voorstelling-aansluitende-kinderdisco"].includes(sel.value);
     $("#discoOpt").hidden = hasDisco; if (hasDisco) $("#addDisco").checked = false;
     $("#date").required = $("#place").required = !onlyGreet();
     if (typeof updDateAvail === "function") updDateAvail();
