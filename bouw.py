@@ -168,12 +168,12 @@ def thema(x, l):
 <main>
 <div class="he"><div class="w"><div><div class="kr"><a href="{link()}">{w['home']}</a> › {e(d['link'])}</div><h1>{e(d['h1'])}</h1>{''.join(f'<p>{e(p)}</p>' for p in d['in'])}
 <div class="kn"><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><a class="k gh" href="{link()}#shows">{w['alle']}</a></div><p class="sc">★★★★★ {w['score']}. <a href="{link()}#recensies">{w['rec']}</a></p></div>
-<img src="/img/{x['img']}" alt="{e(d['h1'])}: Robi {e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" {'width="1000" height="1250" class="st"' if x.get('staand') else 'width="1200" height="800"'} fetchpriority="high"></div></div>
+<img src="/img/{x['img']}" alt="{e(d['alt']) if 'alt' in d else e(d['h1']) + ': Robi ' + e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" {'width="1000" height="1250" class="st"' if x.get('staand') else 'width="1200" height="800"'} fetchpriority="high"></div></div>
 <div class="w">
 <section><h2>{w['kies']}</h2><div class="g">{kaart}</div></section>
 {extra}<section class="tw"><div><h2>{w['hoe']}</h2><ol>{''.join(f'<li>{e(p)}</li>' for p in w['stap'])}</ol></div><div><h2>{w['prak']}</h2><ul>{''.join(f'<li>{e(p)}</li>' for p in [d.get('geluid', p) if '59' in p else p for p in w['pr']])}</ul></div></section>
 <section><h2>{w['faq']}</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)}</section>
-<div class="sl"><h2>{e(d['h1'])}?</h2><div><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><p style="margin:12px 0 0">{w['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
+<div class="sl"><h2>{e(d.get('slot', d['h1']))}?</h2><div><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><p style="margin:12px 0 0">{w['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
 <section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x and l in y)}</div></section>
 </div>
 </main>
