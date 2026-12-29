@@ -112,7 +112,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:
 .sl{background:var(--sun);border-radius:24px;padding:34px;margin-top:56px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}.sl h2{margin:0}.sl .k{background:var(--deep);color:#fff;box-shadow:none}.sl a:not(.k){color:var(--ink);font-weight:700}
 .oo{display:flex;flex-wrap:wrap;gap:10px}.oo a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
 .qt{margin:0;background:#fff;border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:16px;padding:22px 26px}.qt blockquote{margin:0 0 10px;font-size:1.15rem;line-height:1.5}.qt figcaption{color:var(--soft);font-size:.92rem}
-.fo{align-items:center}.fo img{border-radius:22px;width:100%}.fo p{margin:0 0 14px;color:var(--soft)}.fo .qt{margin-top:22px}.qt+.qt{margin-top:16px}
+.fo{align-items:center}.fo img{border-radius:22px;width:100%}.fo p{margin:0 0 14px;color:var(--soft)}.fo .qt{margin-top:22px}.fi{display:grid;gap:16px}.qt+.qt{margin-top:16px}
 .on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
 .vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
 footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
@@ -130,7 +130,7 @@ def thema(x, l):
         kaart += f'<article class="c"><img src="/img/{y["img"]}" alt="{e(t(l, y["t"]))}" width="600" height="400" loading="lazy"><div><h3>{e(t(l, y["t"]))}</h3><small>{e(meta)}</small><p>{e(t(l, y["x"]))}</p><a href="{link(sid)}#contact" rel="nofollow">{w["vraag"]} →</a></div></article>'
     extra = ''
     if 'foto' in d:
-        q = d['foto']; extra += f'<section class="tw fo"><img src="/img/{q["img"]}" alt="{e(q["alt"])}" width="1000" height="1000" loading="lazy"><div><h2>{e(q["h"])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in q['p']) + (f'<figure class="qt"><blockquote>{e(q["zegt"][0])}</blockquote><figcaption>★★★★★ {e(q["zegt"][1])}<br><a href="https://www.eventpeppers.com/de/robi-und-der-ritter-show/reviews" target="_blank" rel="noopener">{e(q["zegt"][2])}</a></figcaption></figure>' if 'zegt' in q else '') + '</div></section>'
+        q = d['foto']; extra += f'<section class="tw fo"><div class="fi"><img src="/img/{q["img"]}" alt="{e(q["alt"])}" width="1000" height="1000" loading="lazy">' + (f'<img src="/img/{q["img2"]}" alt="{e(q["alt2"])}" width="1100" height="733" loading="lazy">' if 'img2' in q else '') + f'</div><div><h2>{e(q["h"])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in q['p']) + (f'<figure class="qt"><blockquote>{e(q["zegt"][0])}</blockquote><figcaption>★★★★★ {e(q["zegt"][1])}<br><a href="https://www.eventpeppers.com/de/robi-und-der-ritter-show/reviews" target="_blank" rel="noopener">{e(q["zegt"][2])}</a></figcaption></figure>' if 'zegt' in q else '') + '</div></section>'
     if 'quote' in d:
         q = d['quote']; extra += f'<section><figure class="qt"><blockquote>{"„" if l == "de" else "“"}{e(q[0])}{"“" if l == "de" else "”"}</blockquote><figcaption>★★★★★ {e(q[1])}</figcaption></figure></section>'
     if 'reactie' in d: # samengevat bericht zonder sterren: geen aanhalingstekens

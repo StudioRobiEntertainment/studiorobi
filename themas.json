@@ -838,7 +838,7 @@
  },
  {
   "id": "opvang",
-  "img": "show-robi-ridder.webp",
+  "img": "show-opvang.webp",
   "shows": [
    "28321-de-pipa-peuter-show",
    "31267-kids-show-de-robi-en-de-ridder-show",
@@ -880,7 +880,9 @@
      "“Altijd bijzonder tevreden met hun optreden.”",
      "Basker International Childcare, Den Haag, maart 2026",
      "Vertaald uit het Engels, lees de hele recensie op eventpeppers"
-    ]
+    ],
+    "img2": "robi-herfst-opvang.webp",
+    "alt2": "Robi lacht vanuit de poppenkast, met herfstbladeren ervoor"
    },
    "reactie": [
     [
@@ -930,7 +932,9 @@
      "„Mit ihrem Auftritt immer überaus zufrieden.“",
      "Basker International Childcare, Den Haag, März 2026",
      "Aus dem Englischen übersetzt, ganze Bewertung auf eventpeppers lesen"
-    ]
+    ],
+    "img2": "robi-herfst-opvang.webp",
+    "alt2": "Robi lacht aus der Puppenbühne, davor Herbstblätter"
    },
    "reactie": [
     [
@@ -962,7 +966,9 @@
      "“Always been extremely happy with their performance.”",
      "Basker International Childcare, The Hague, March 2026",
      "Read the full review on eventpeppers"
-    ]
+    ],
+    "img2": "robi-herfst-opvang.webp",
+    "alt2": "Robi laughs from the puppet booth, with autumn leaves in front"
    },
    "faq": [
     [
