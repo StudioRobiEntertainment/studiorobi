@@ -133,6 +133,8 @@ def thema(x, l):
         q = d['foto']; extra += f'<section class="tw fo"><img src="/img/{q["img"]}" alt="{e(q["alt"])}" width="1000" height="1000" loading="lazy"><div><h2>{e(q["h"])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in q['p']) + (f'<figure class="qt"><blockquote>{e(q["zegt"][0])}</blockquote><figcaption>★★★★★ {e(q["zegt"][1])}<br><a href="https://www.eventpeppers.com/de/robi-und-der-ritter-show/reviews" target="_blank" rel="noopener">{e(q["zegt"][2])}</a></figcaption></figure>' if 'zegt' in q else '') + '</div></section>'
     if 'quote' in d:
         q = d['quote']; extra += f'<section><figure class="qt"><blockquote>{"„" if l == "de" else "“"}{e(q[0])}{"“" if l == "de" else "”"}</blockquote><figcaption>★★★★★ {e(q[1])}</figcaption></figure></section>'
+    if 'reactie' in d: # samengevat bericht zonder sterren: geen aanhalingstekens
+        q = d['reactie']; extra += f'<section><figure class="qt"><blockquote>{e(q[0])}</blockquote><figcaption>{e(q[1])}<br>{e(q[2])}</figcaption></figure></section>'
     if 'regio' in d:
         q = d['regio']; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
     if 'video' in d:
