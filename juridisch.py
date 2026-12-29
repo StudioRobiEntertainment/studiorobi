@@ -1,8 +1,7 @@
 """Teksten voor Impressum/bedrijfsgegevens en privacyverklaring. bouw.py maakt hier pagina's van."""
-RECHTSVORM = ''  # bijvoorbeeld 'vof'; leeg = niet tonen
 PADEN = {'imp': {'nl': 'bedrijfsgegevens', 'de': 'impressum', 'en': 'legal-notice'}, 'priv': {'nl': 'privacy', 'de': 'datenschutz', 'en': 'privacy'}}
 NAAM = {'imp': {'nl': 'Bedrijfsgegevens', 'de': 'Impressum', 'en': 'Legal notice'}, 'priv': {'nl': 'Privacyverklaring', 'de': 'Datenschutzerklärung', 'en': 'Privacy policy'}}
-_f = 'Studio Robi Entertainment' + (' ' + RECHTSVORM if RECHTSVORM else '')
+_f = 'Studio Robi Entertainment'
 _mail = '<a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a>'
 _tel = '<a href="tel:+31631973198">+31 6 31 97 31 98</a>'
 _adr = f'{_f}<br>Ambachtsweg 17<br>6581 AX Malden<br>'
@@ -13,16 +12,16 @@ _ap = _ext('https://www.autoriteitpersoonsgegevens.nl/', 'Autoriteit Persoonsgeg
 _ldi = _ext('https://www.ldi.nrw.de/', 'LDI NRW')
 TEKST = {
  'imp': {
-  'nl': [('Wie zijn wij?', f'<p>{_adr}Nederland</p><p>Luuk van den Dam en Niek Peters</p>'),
+  'nl': [('Wie zijn wij?', f'<p>{_adr}Nederland</p><p>Rechtsvorm: vennootschap onder firma (vof)<br>Vennoten: Luuk van den Dam en Niek Peters</p>'),
          ('Contact', f'<p>Telefoon: {_tel}<br>E-mail: {_mail}</p>'),
          ('Registratie', '<p>KVK-nummer: 91765676<br>Btw-nummer: NL865764451B01</p>'),
          ('Verantwoordelijk voor de inhoud', '<p>Luuk van den Dam en Niek Peters, adres zoals hierboven.</p>')],
-  'de': [('Angaben gemäß § 5 DDG', f'<p>{_adr}Niederlande</p><p>Vertreten durch: Luuk van den Dam und Niek Peters</p>'),
+  'de': [('Angaben gemäß § 5 DDG', f'<p>{_adr}Niederlande</p><p>Rechtsform: Vennootschap onder firma (VOF), eine Personengesellschaft nach niederländischem Recht, vergleichbar mit einer OHG<br>Vertreten durch die Gesellschafter: Luuk van den Dam und Niek Peters</p>'),
          ('Kontakt', f'<p>Telefon: {_tel}<br>E-Mail: {_mail}</p>'),
          ('Registereintrag', '<p>Handelsregister der niederländischen Handelskammer (Kamer van Koophandel, KVK)<br>Registernummer: 91765676</p>'),
          ('Umsatzsteuer-Identifikationsnummer', '<p>NL865764451B01</p>'),
          ('Verantwortlich für den Inhalt', '<p>Luuk van den Dam und Niek Peters, Anschrift wie oben.</p>')],
-  'en': [('Who we are', f'<p>{_adr}The Netherlands</p><p>Luuk van den Dam and Niek Peters</p>'),
+  'en': [('Who we are', f'<p>{_adr}The Netherlands</p><p>Legal form: vennootschap onder firma (VOF), a general partnership under Dutch law<br>Partners: Luuk van den Dam and Niek Peters</p>'),
          ('Contact', f'<p>Phone: {_tel}<br>Email: {_mail}</p>'),
          ('Registration', '<p>Dutch Chamber of Commerce (KVK) number: 91765676<br>VAT number: NL865764451B01</p>'),
          ('Responsible for the content', '<p>Luuk van den Dam and Niek Peters, address as above.</p>')]},
