@@ -1185,7 +1185,7 @@ button.wa { background: #0b7a43; color: #fff; }
       </div>
     </div>
     <!--THEMA-->
-    <nav class="foot-themes" aria-label="Shows nach Anlass"><b>Shows nach Anlass</b><a href="https://www.studiorobi.nl/de/nrw/">Kindershow in NRW</a><a href="https://www.studiorobi.nl/de/nikolaus/">Nikolausshow</a><a href="https://www.studiorobi.nl/de/karneval/">Karnevalsshow</a><a href="https://www.studiorobi.nl/de/weihnachten/">Weihnachtsshow</a><a href="https://www.studiorobi.nl/de/halloween/">Halloweenshow</a><a href="https://www.studiorobi.nl/de/ostern/">Ostershow</a><a href="https://www.studiorobi.nl/de/sommershow/">Sommershow</a><a href="https://www.studiorobi.nl/de/kleinkindshow/">Kleinkindshow</a><a href="https://www.studiorobi.nl/de/kinderdisco/">Kinderdisco</a><a href="https://www.studiorobi.nl/de/kindershow-schule-kita/">Kindershow für die Schule</a><a href="https://www.studiorobi.nl/de/kita/">Kindershow für die Kita</a><a href="https://www.studiorobi.nl/de/campingplatz/">Campingplatz und Ferienpark</a><a href="https://www.studiorobi.nl/de/menschen-mit-behinderung/">Menschen mit Behinderung</a><a href="https://www.studiorobi.nl/de/kindergeburtstag/">Kindergeburtstag</a></nav>
+    <nav class="foot-themes" aria-label="Shows nach Anlass"><b>Shows nach Anlass</b><a href="https://www.studiorobi.nl/de/nrw/">Kindershow in NRW</a><a href="https://www.studiorobi.nl/de/nikolaus/">Nikolausshow</a><a href="https://www.studiorobi.nl/de/karneval/">Karnevalsshow</a><a href="https://www.studiorobi.nl/de/kita-karneval/">Kita-Karneval</a><a href="https://www.studiorobi.nl/de/weihnachten/">Weihnachtsshow</a><a href="https://www.studiorobi.nl/de/halloween/">Halloweenshow</a><a href="https://www.studiorobi.nl/de/ostern/">Ostershow</a><a href="https://www.studiorobi.nl/de/sommershow/">Sommershow</a><a href="https://www.studiorobi.nl/de/kleinkindshow/">Kleinkindshow</a><a href="https://www.studiorobi.nl/de/kinderdisco/">Kinderdisco</a><a href="https://www.studiorobi.nl/de/kindershow-schule-kita/">Kindershow für die Schule</a><a href="https://www.studiorobi.nl/de/kita/">Kindershow für die Kita</a><a href="https://www.studiorobi.nl/de/campingplatz/">Campingplatz und Ferienpark</a><a href="https://www.studiorobi.nl/de/menschen-mit-behinderung/">Menschen mit Behinderung</a><a href="https://www.studiorobi.nl/de/kindergeburtstag/">Kindergeburtstag</a></nav>
     <!--/THEMA-->
     <div class="foot-base">
       <span>© <span id="yr">2026</span> Studio Robi Entertainment</span>
@@ -1231,7 +1231,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229173022";
+  const VERSIE = "20261229173708";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {

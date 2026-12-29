@@ -71,6 +71,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/carnival/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/carnaval-kinderopvang/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval-kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita-karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare-carnival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kita-karneval/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval-kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita-karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare-carnival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/childcare-carnival/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval-kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita-karneval/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare-carnival/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/kerst/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kerst/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/weihnachten/"/>

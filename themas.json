@@ -540,6 +540,212 @@
   }
  },
  {
+  "id": "carnaval-opvang",
+  "img": "carnaval-disco.webp",
+  "shows": [
+   "23982-de-mega-carnaval-kids-party-show",
+   "kids-carnaval-disco-party-show",
+   "28321-de-pipa-peuter-show"
+  ],
+  "nl": {
+   "pad": "carnaval-kinderopvang",
+   "link": "Carnaval op de kinderopvang",
+   "title": "Carnaval op de kinderopvang: show of disco boeken",
+   "desc": "Carnaval vieren op het kinderdagverblijf, de peuterspeelzaal of de bso? Robi en De Ridder komen langs met een carnavalsshow of kinderdisco, met eigen decor.",
+   "h1": "Carnaval op de kinderopvang",
+   "in": [
+    "Kleine prinsessen, brandweermannen en tijgers bij elkaar: carnaval is een van de leukste dagen op de opvang. Robi en De Ridder komen naar jullie toe en maken er een echt feest van, met bekende liedjes, dansjes en veel gekkigheid.",
+    "Jullie hoeven niets te regelen. We bouwen alles zelf op, spelen gewoon in de groepsruimte of de hal en ruimen alles weer op."
+   ],
+   "verhalen": {
+    "h": "Kies wat bij jullie groepen past",
+    "p": "Je kunt ook combineren: eerst een korte show voor de kleintjes en daarna feest met de oudere kinderen.",
+    "lijst": [
+     [
+      "Voor de jongsten",
+      "De Pipa Peuter Show duurt 15 tot 20 minuten. Kort genoeg om tot het einde geboeid te blijven."
+     ],
+     [
+      "Voor de oudere kinderen",
+      "De carnavalsshow duurt 30 tot 45 minuten. De kinderen zingen, dansen en doen volop mee."
+     ],
+     [
+      "Voor het hele feest",
+      "De carnavalsdisco duurt 1 tot 3 uur, met spelletjes en polonaise. Geluid zit bij de prijs in."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "De Ridder en Robi spelen een show voor kinderen op de opvang",
+    "h": "Thuis op de kinderopvang",
+    "p": [
+     "We spelen vaak op de opvang. Alleen al bij Basker International Childcare stonden we meer dan 40 keer.",
+     "We spelen in het Nederlands, Duits en Engels. Zo doen ook internationale groepen lekker mee."
+    ],
+    "zegt": [
+     "“Altijd bijzonder tevreden met hun optreden.”",
+     "Basker International Childcare, Den Haag, maart 2026",
+     "Vertaald uit het Engels, lees de hele recensie op eventpeppers"
+    ]
+   },
+   "faq": [
+    [
+     "Kunnen jullie ook ’s ochtends komen?",
+     "Ja. Zet je gewenste tijd in de aanvraag, dan laten we weten of we vrij zijn."
+    ],
+    [
+     "Kan het ook in de weken voor carnaval?",
+     "Ja, heel graag. Rond carnaval zelf zijn we snel volgeboekt, dus een dag eerder in het seizoen geeft meer keuze."
+    ],
+    [
+     "Hebben we een grote ruimte nodig?",
+     "Nee, een plek van ongeveer 3 bij 4 meter en één stopcontact zijn genoeg. Vertel ons hoeveel plek er is, dan denken we mee."
+    ],
+    [
+     "We hebben meerdere locaties. Kan dat op één dag?",
+     "Vaak wel. Zet de adressen in je aanvraag, dan maken we er een handige route van."
+    ]
+   ],
+   "slot": "Carnaval vieren op jullie opvang?"
+  },
+  "de": {
+   "pad": "kita-karneval",
+   "link": "Kita-Karneval",
+   "title": "Kita-Karneval in NRW: Show oder Kinderdisco buchen",
+   "desc": "Karneval in der Kita feiern? Robi und der Ritter kommen in ganz NRW vorbei, mit interaktiver Karnevalsshow oder Kinderdisco. Eigene Deko, auf Deutsch, auch vormittags.",
+   "h1": "Kita-Karneval mit Robi und dem Ritter",
+   "in": [
+    "Kleine Prinzessinnen, Feuerwehrleute und Tiger auf einem Haufen: Karneval ist einer der schönsten Tage in der Kita. Robi und der Ritter kommen zu Ihnen und machen daraus ein richtiges Fest, mit bekannten Liedern, Tänzen und viel Quatsch.",
+    "Ihr Team hat keine Arbeit damit. Wir bauen alles selbst auf, spielen im Gruppenraum oder im Bewegungsraum und räumen danach wieder auf."
+   ],
+   "verhalen": {
+    "h": "Was passt zu Ihren Gruppen?",
+    "p": "Sie können auch kombinieren: erst eine kurze Show für die Kleinen, danach Party mit den Großen.",
+    "lijst": [
+     [
+      "Für die Kleinsten",
+      "Unsere Kleinkindshow dauert 15 bis 20 Minuten. Kurz genug, um bis zum Schluss gespannt dabei zu sein."
+     ],
+     [
+      "Für die Größeren",
+      "Die Karnevalsshow dauert 30 bis 45 Minuten. Die Kinder singen, tanzen und machen kräftig mit."
+     ],
+     [
+      "Für die ganze Party",
+      "Die Karnevalsdisco dauert 1 bis 3 Stunden, mit Spielen und Polonaise. Die Tonanlage ist im Preis inbegriffen."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "Der Ritter und Robi spielen eine Show für Kinder in der Kita",
+    "h": "In der Kita zu Hause",
+    "p": [
+     "Wir spielen oft in Kitas. Allein bei Basker International Childcare standen wir schon über 40 Mal auf dem Programm.",
+     "Wir spielen auf Deutsch, Niederländisch und Englisch. So können auch internationale Gruppen prima mitmachen."
+    ],
+    "zegt": [
+     "„Mit ihrem Auftritt immer überaus zufrieden.“",
+     "Basker International Childcare, Den Haag, März 2026",
+     "Aus dem Englischen übersetzt, ganze Bewertung auf eventpeppers lesen"
+    ]
+   },
+   "reactie": [
+    [
+     "Die Kinder machten große Augen, waren begeistert und hatten jede Menge Spaß bei unserem Figurentheater zum Mitmachen. Der Verein spricht von einem ganz besonderen Erlebnis und dankt uns herzlich für die tolle Vorstellung.",
+     "Förderverein Berkelvilla, Vreden",
+     "Zusammengefasst von Instagram"
+    ]
+   ],
+   "faq": [
+    [
+     "Kommen Sie auch vormittags?",
+     "Ja. Schreiben Sie Ihre Wunschzeit in die Anfrage, dann sagen wir Ihnen, ob wir frei sind."
+    ],
+    [
+     "Geht es auch in den Wochen vor Karneval?",
+     "Ja, sehr gern. Rund um Weiberfastnacht und Rosenmontag sind wir schnell ausgebucht. Früher in der Session haben Sie mehr Auswahl."
+    ],
+    [
+     "Brauchen wir einen großen Raum?",
+     "Nein, eine Fläche von etwa 3 mal 4 Metern und eine Steckdose reichen. Sagen Sie uns, wie viel Platz da ist, dann finden wir eine Lösung."
+    ],
+    [
+     "Kann der Förderverein buchen?",
+     "Ja, natürlich. Schreiben Sie einfach dazu, auf wen das Angebot ausgestellt werden soll."
+    ],
+    [
+     "Wir haben mehrere Standorte. Geht das an einem Tag?",
+     "Oft ja. Schreiben Sie die Adressen in Ihre Anfrage, dann planen wir eine passende Route."
+    ]
+   ],
+   "slot": "Möchten Sie Karneval in Ihrer Kita feiern?"
+  },
+  "en": {
+   "pad": "childcare-carnival",
+   "link": "Carnival at childcare",
+   "title": "Carnival at childcare: book a show or kids' disco",
+   "desc": "Celebrating carnival at your daycare or after-school club? Robi and The Knight bring an interactive carnival show or kids' disco, in English, with their own set.",
+   "h1": "Carnival at your childcare centre",
+   "in": [
+    "Tiny princesses, firefighters and tigers all in one room: carnival is one of the best days of the year at childcare. Robi and The Knight come to you and turn it into a real party, with familiar songs, dances and plenty of silliness.",
+    "Your team has nothing to arrange. We set everything up ourselves, perform in the group room or hall and clear it all away again."
+   ],
+   "verhalen": {
+    "h": "Choose what suits your groups",
+    "p": "You can also combine: a short show for the little ones first, then a party with the older children.",
+    "lijst": [
+     [
+      "For the youngest",
+      "Our toddler show lasts 15 to 20 minutes. Short enough to hold their attention to the very end."
+     ],
+     [
+      "For older children",
+      "The carnival show lasts 30 to 45 minutes. The children sing, dance and join in all the way."
+     ],
+     [
+      "For the whole party",
+      "The carnival disco lasts 1 to 3 hours, with games and a conga line. Sound is included in the price."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "The Knight and Robi perform a show for children at a childcare centre",
+    "h": "At home in childcare",
+    "p": [
+     "We often perform at childcare centres. At Basker International Childcare alone we have played more than 40 shows.",
+     "We perform in English, Dutch and German, so international groups can join in too."
+    ],
+    "zegt": [
+     "“Always been extremely happy with their performance.”",
+     "Basker International Childcare, The Hague, March 2026",
+     "Read the full review on eventpeppers"
+    ]
+   },
+   "faq": [
+    [
+     "Can you come in the morning?",
+     "Yes. Put your preferred time in your request and we'll let you know if we're free."
+    ],
+    [
+     "Can we book in the weeks before carnival?",
+     "Yes, please do. We fill up quickly around carnival itself, so an earlier day gives you more choice."
+    ],
+    [
+     "Do we need a large room?",
+     "No, an area of about 3 by 4 metres and one power socket are enough. Tell us how much space you have and we'll work something out."
+    ],
+    [
+     "We have several locations. Can you do them in one day?",
+     "Often, yes. Put the addresses in your request and we'll plan a handy route."
+    ]
+   ],
+   "slot": "Celebrating carnival at your childcare centre?"
+  }
+ },
+ {
   "id": "kerst",
   "img": "show-giga-kerst.webp",
   "shows": [

@@ -1185,7 +1185,7 @@ button.wa { background: #0b7a43; color: #fff; }
       </div>
     </div>
     <!--THEMA-->
-    <nav class="foot-themes" aria-label="Shows by occasion"><b>Shows by occasion</b><a href="https://www.studiorobi.nl/en/sinterklaas/">Sinterklaas show</a><a href="https://www.studiorobi.nl/en/carnival/">Carnival show</a><a href="https://www.studiorobi.nl/en/christmas/">Christmas show</a><a href="https://www.studiorobi.nl/en/halloween/">Halloween show</a><a href="https://www.studiorobi.nl/en/easter/">Easter show</a><a href="https://www.studiorobi.nl/en/summer-show/">Summer show</a><a href="https://www.studiorobi.nl/en/toddler-show/">Toddler show</a><a href="https://www.studiorobi.nl/en/kids-disco/">Kids&#x27; disco</a><a href="https://www.studiorobi.nl/en/school-show/">School show</a><a href="https://www.studiorobi.nl/en/childcare/">Childcare</a><a href="https://www.studiorobi.nl/en/campsite/">Campsite and holiday park</a><a href="https://www.studiorobi.nl/en/care-homes/">Care organisations</a><a href="https://www.studiorobi.nl/en/birthday-party/">Birthday party</a></nav>
+    <nav class="foot-themes" aria-label="Shows by occasion"><b>Shows by occasion</b><a href="https://www.studiorobi.nl/en/sinterklaas/">Sinterklaas show</a><a href="https://www.studiorobi.nl/en/carnival/">Carnival show</a><a href="https://www.studiorobi.nl/en/childcare-carnival/">Carnival at childcare</a><a href="https://www.studiorobi.nl/en/christmas/">Christmas show</a><a href="https://www.studiorobi.nl/en/halloween/">Halloween show</a><a href="https://www.studiorobi.nl/en/easter/">Easter show</a><a href="https://www.studiorobi.nl/en/summer-show/">Summer show</a><a href="https://www.studiorobi.nl/en/toddler-show/">Toddler show</a><a href="https://www.studiorobi.nl/en/kids-disco/">Kids&#x27; disco</a><a href="https://www.studiorobi.nl/en/school-show/">School show</a><a href="https://www.studiorobi.nl/en/childcare/">Childcare</a><a href="https://www.studiorobi.nl/en/campsite/">Campsite and holiday park</a><a href="https://www.studiorobi.nl/en/care-homes/">Care organisations</a><a href="https://www.studiorobi.nl/en/birthday-party/">Birthday party</a></nav>
     <!--/THEMA-->
     <div class="foot-base">
       <span>© <span id="yr">2026</span> Studio Robi Entertainment</span>
@@ -1231,7 +1231,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229173022";
+  const VERSIE = "20261229173708";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
