@@ -855,7 +855,16 @@
      "Kan het ook onder schooltijd of in het weekend?",
      "Allebei kan. Zet je gewenste datum en tijd in de aanvraag, dan laten we weten of we vrij zijn."
     ]
-   ]
+   ],
+   "foto": {
+    "img": "robi-opvang.webp",
+    "alt": "Robi gluurt om het bord van Basker International Childcare",
+    "h": "Kiekeboe, Robi op bezoek!",
+    "p": [
+     "Hier gluurt Robi om het hoekje bij Basker International Childcare.",
+     "We komen graag naar iedere opvang, groot of klein. We spelen in het Nederlands, Duits en Engels, dus ook internationale groepen kunnen lekker meedoen."
+    ]
+   }
   },
   "de": {
    "pad": "kita",
@@ -883,6 +892,53 @@
     [
      "Kommen Sie auch vormittags?",
      "Ja, schreiben Sie Ihre Wunschzeit in die Anfrage, dann sagen wir Ihnen, ob wir frei sind."
+    ]
+   ],
+   "foto": {
+    "img": "robi-opvang.webp",
+    "alt": "Robi schaut hinter dem Schild von Basker International Childcare hervor",
+    "h": "Kuckuck, Robi zu Besuch!",
+    "p": [
+     "Hier schaut Robi hinter dem Schild von Basker International Childcare hervor.",
+     "Wir kommen gern in jede Kita, ob groß oder klein. Wir spielen auf Deutsch, Niederländisch und Englisch, so können auch internationale Gruppen prima mitmachen."
+    ]
+   }
+  },
+  "en": {
+   "pad": "childcare",
+   "link": "Childcare",
+   "title": "Kids' show for childcare and preschool",
+   "desc": "Summer party, open day or anniversary at your childcare centre? Book Robi and The Knight in English: a short show for toddlers and a longer one for older children.",
+   "h1": "Kids' show for your childcare centre",
+   "in": [
+    "A summer party, an open day or an anniversary: on days like these children of all ages come along, often with parents and grandparents. Robi and The Knight make sure everyone has something to laugh about.",
+    "For the youngest there is a short toddler show of 15 to 20 minutes. For older children we play for 30 to 45 minutes. You can also book both on the same day."
+   ],
+   "foto": {
+    "img": "robi-opvang.webp",
+    "alt": "Robi peeks around the sign of Basker International Childcare",
+    "h": "Peekaboo, Robi is visiting!",
+    "p": [
+     "Here is Robi peeking around the sign at Basker International Childcare.",
+     "We love visiting childcare centres, big or small. We perform in English, Dutch and German, so international groups can join in too."
+    ]
+   },
+   "faq": [
+    [
+     "Which show suits which group?",
+     "For toddlers we recommend our toddler show. From around age four, the Robi and The Knight show and the fairy tale show work well."
+    ],
+    [
+     "Do we need a big room?",
+     "No. We perform at floor level in a group room, in the hall or outside in the playground. Tell us how much space you have and we'll think along with you."
+    ],
+    [
+     "Is the whole show in English?",
+     "Yes, we perform complete shows in English, and in Dutch or German if you prefer."
+    ],
+    [
+     "Can you come on a weekday or at the weekend?",
+     "Both are possible. Add your preferred date and time to the request and we'll tell you if we're free."
     ]
    ]
   }

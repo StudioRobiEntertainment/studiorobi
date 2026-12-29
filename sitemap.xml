@@ -192,11 +192,19 @@
     <loc>https://www.studiorobi.nl/kinderopvang/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderopvang/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare/"/>
   </url>
   <url>
     <loc>https://www.studiorobi.nl/de/kita/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderopvang/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/childcare/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/childcare/"/>
   </url>
   <url>
     <loc>https://www.studiorobi.nl/camping/</loc>
