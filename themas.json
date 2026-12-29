@@ -920,7 +920,37 @@
      "Een plek van 3 bij 4 meter voor ons is ideaal, met daarvoor genoeg ruimte om te dansen."
     ]
    ],
-   "geluid": "Geluidsinstallatie en DJ-booth inbegrepen"
+   "geluid": "Geluidsinstallatie en DJ-booth inbegrepen",
+   "verhalen": {
+    "h": "Voor elk thema en elk seizoen",
+    "p": "Staat jouw thema er niet bij? Zet het in je aanvraag, dan maken we er samen een passend feest van.",
+    "lijst": [
+     [
+      "Lente en Pasen",
+      "Een vrolijk dansfeest voor paasfeesten, Koningsdag en de eerste mooie dagen."
+     ],
+     [
+      "Zomer",
+      "Zomerhits voor campings, zomerweken, buurtfeesten en het einde van het schooljaar."
+     ],
+     [
+      "Herfst en Halloween",
+      "Dansen tijdens de herfstvakantie of griezelig gezellig op een halloweenfeest."
+     ],
+     [
+      "Sinterklaas en Kerst",
+      "Met sinterklaasliedjes of kersthits, voor school, sportclub en bedrijf."
+     ],
+     [
+      "Carnaval",
+      "Verkleed de dansvloer op, met bekende carnavalskrakers."
+     ],
+     [
+      "Jouw eigen thema",
+      "Van disco tot prinsessen en ridders, voor een verjaardag, schoolfeest of jubileum."
+     ]
+    ]
+   }
   },
   "de": {
    "pad": "kinderdisco",
@@ -942,7 +972,37 @@
      "Für uns ist eine Fläche von 3 mal 4 Metern ideal, davor genug Platz zum Tanzen."
     ]
    ],
-   "geluid": "Tonanlage und DJ-Pult inklusive"
+   "geluid": "Tonanlage und DJ-Pult inklusive",
+   "verhalen": {
+    "h": "Für jedes Motto und jede Jahreszeit",
+    "p": "Ist Ihr Motto nicht dabei? Schreiben Sie es in Ihre Anfrage, dann finden wir gemeinsam das passende Fest.",
+    "lijst": [
+     [
+      "Frühling und Ostern",
+      "Eine fröhliche Tanzparty für Osterfeste, Frühlingsfeste und die ersten schönen Tage."
+     ],
+     [
+      "Sommer",
+      "Sommerhits für Campingplätze, Ferienspiele, Straßenfeste und den Abschluss des Schuljahres."
+     ],
+     [
+      "Herbst und Halloween",
+      "Tanzen in den Herbstferien oder schaurig-schön auf einer Halloweenparty."
+     ],
+     [
+      "Nikolaus und Weihnachten",
+      "Mit Nikolausliedern oder Weihnachtshits, für Schule, Sportverein und Firma."
+     ],
+     [
+      "Karneval",
+      "Verkleidet auf die Tanzfläche, mit bekannten Karnevalshits."
+     ],
+     [
+      "Ihr eigenes Motto",
+      "Von Disco bis Prinzessinnen und Ritter, für Geburtstag, Schulfest oder Jubiläum."
+     ]
+    ]
+   }
   },
   "en": {
    "pad": "kids-disco",
@@ -964,7 +1024,37 @@
      "An area of 3 by 4 metres is ideal for us, with enough room in front to dance."
     ]
    ],
-   "geluid": "Sound system and DJ booth included"
+   "geluid": "Sound system and DJ booth included",
+   "verhalen": {
+    "h": "For every theme and every season",
+    "p": "Is your theme not listed? Mention it in your request and we'll work out a fitting party together.",
+    "lijst": [
+     [
+      "Spring and Easter",
+      "A cheerful dance party for Easter events, spring fairs and the first sunny days."
+     ],
+     [
+      "Summer",
+      "Summer hits for campsites, holiday play weeks, street parties and the end of the school year."
+     ],
+     [
+      "Autumn and Halloween",
+      "Dancing during the autumn holidays, or spooky fun at a Halloween party."
+     ],
+     [
+      "Sinterklaas and Christmas",
+      "With Sinterklaas songs or Christmas hits, for schools, sports clubs and companies."
+     ],
+     [
+      "Carnival",
+      "Onto the dance floor in fancy dress, with well-known carnival hits."
+     ],
+     [
+      "Your own theme",
+      "From disco to princesses and knights, for a birthday, school party or anniversary."
+     ]
+    ]
+   }
   }
  },
  {
