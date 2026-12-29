@@ -1230,7 +1230,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229170943";
+  const VERSIE = "20261229171614";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1870,6 +1870,7 @@ button.wa { background: #0b7a43; color: #fff; }
       const name = $("#name").value.trim(), data = { naam: name, email: $("#mail").value.trim(), telefoon: $("#phone").value.trim(), show: s ? s.t : sel.selectedOptions[0].textContent, datum: $("#date").value, aantal_shows: only || !$("#f-count").offsetParent ? "" : showCount(), tijd: only ? "" : showCount() > 1 ? $("#times").value.trim() : $("#time").value, plaats: only ? "" : $("#place").value.trim(), kinderdisco: only ? "" : $("#addDisco").checked ? "Ja, aansluitend" : "Nee", audio: only ? "" : audioFree() ? "Ja, inbegrepen bij de disco" : $("#addAudio").checked ? "Ja, + € " + AUDIO_PRICE + " per dag" : "Nee", aanvraag: txt, taal: lang, _subject: (only ? "Bestelling felicitatiefilmpje van " : "Nieuwe aanvraag van ") + name };
       const res = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(Object.fromEntries(Object.entries(data).filter(([, v]) => v !== ""))) });
       ok = res.ok;
+      if (ok && window.telActie) only ? telActie("filmpje-besteld", "Felicitatiefilmpje besteld") : telActie("aanvraag-verstuurd", "Aanvraag verstuurd");
     } catch (_) { ok = false; }
     btn.disabled = false; reqSent = ok; renderDone();
     form.hidden = true; done.hidden = false;
@@ -2067,5 +2068,6 @@ button.wa { background: #0b7a43; color: #fff; }
   }
 })();
 </script>
+<script src="/teller.js" defer></script>
 </body>
 </html>

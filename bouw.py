@@ -178,6 +178,7 @@ def thema(x, l):
 </div>
 </main>
 <footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks(l)}</div></footer>
+<script src="/teller.js" defer></script>
 </body>
 </html>
 '''
@@ -204,6 +205,7 @@ def juridisch(q, l):
 <header><div class="w"><a class="br" href="{thuis}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
 <main class="w"><div class="ju"><h1>{n}</h1>{''.join(f'<section><h2>{e(a)}</h2>{z}</section>' for a, z in J.TEKST[q][l])}</div></main>
 <footer><div class="w">Studio Robi Entertainment · <a href="{thuis}">{W[l]['home']}</a> · {jlinks(l)}</div></footer>
+<script src="/teller.js" defer></script>
 </body>
 </html>
 '''
