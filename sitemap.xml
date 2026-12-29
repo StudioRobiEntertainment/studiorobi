@@ -185,6 +185,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/school-show/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/kinderopvang/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/kita/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderopvang/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kita/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/camping/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/camping/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/campingplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/campsite/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/campingplatz/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/camping/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/campingplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/campsite/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/campsite/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/camping/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/campingplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/campsite/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/zorginstelling/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/care-homes/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/menschen-mit-behinderung/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/care-homes/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/care-homes/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/care-homes/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/kinderfeestje/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/kinderfeestje/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/kindergeburtstag/"/>

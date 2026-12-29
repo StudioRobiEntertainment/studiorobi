@@ -111,6 +111,7 @@ section{padding:52px 0 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20p
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:10px 0 2px;color:var(--soft)}
 .sl{background:var(--sun);border-radius:24px;padding:34px;margin-top:56px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}.sl h2{margin:0}.sl .k{background:var(--deep);color:#fff;box-shadow:none}.sl a:not(.k){color:var(--ink);font-weight:700}
 .oo{display:flex;flex-wrap:wrap;gap:10px}.oo a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
+.qt{margin:0;background:#fff;border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:16px;padding:22px 26px}.qt blockquote{margin:0 0 10px;font-size:1.15rem;line-height:1.5}.qt figcaption{color:var(--soft);font-size:.92rem}
 .on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
 .vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
 footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
@@ -127,6 +128,8 @@ def thema(x, l):
         meta = t(l, y['d']) + ('' if y['solo'] else ' · ' + w['act'])
         kaart += f'<article class="c"><img src="/img/{y["img"]}" alt="{e(t(l, y["t"]))}" width="600" height="400" loading="lazy"><div><h3>{e(t(l, y["t"]))}</h3><small>{e(meta)}</small><p>{e(t(l, y["x"]))}</p><a href="{link(sid)}#contact" rel="nofollow">{w["vraag"]} →</a></div></article>'
     extra = ''
+    if 'quote' in d:
+        q = d['quote']; extra += f'<section><figure class="qt"><blockquote>{"„" if l == "de" else "“"}{e(q[0])}{"“" if l == "de" else "”"}</blockquote><figcaption>★★★★★ {e(q[1])}</figcaption></figure></section>'
     if 'regio' in d:
         q = d['regio']; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
     if 'video' in d:
