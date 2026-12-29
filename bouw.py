@@ -2,6 +2,7 @@
 """Maakt de Duitse en Engelse pagina, de themapagina's, doorstuurpagina's en sitemap.
 Bron: index.html (Nederlands + vertalingen) en themas.json. Draai dit na elke wijziging: python3 bouw.py"""
 import json, re, os, html
+import juridisch as J
 B = 'https://www.studiorobi.nl'
 L = ('nl', 'de', 'en')
 LT = lambda x: [l for l in L if l in x]  # een thema mag ook maar in één taal bestaan
@@ -72,7 +73,7 @@ def home(l):
     d = re.sub(r'(og:locale" content=")[^"]*', lambda m: m.group(1) + OG[l], d, count=1)
     if l == 'nl': return d
     k = d.index('<body'); kop, lijf = d[:k], d[k:]
-    kop = kop.replace('<html lang="nl">', f'<html lang="{l}" data-taal="{l}">').replace('href="img/', 'href="/img/')
+    kop = kop.replace('url(fonts/', 'url(/fonts/').replace('<html lang="nl">', f'<html lang="{l}" data-taal="{l}">').replace('href="img/', 'href="/img/')
     uit, over = [], None
     for stuk in re.split(r'(<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<svg\b.*?</svg>|<[^>]+>)', lijf, flags=re.S):
         if stuk.startswith(('<!--', '<script', '<style')): uit.append(stuk)
@@ -84,13 +85,15 @@ def home(l):
             m = re.match(r'^(\s*)([\s\S]*?)(\s*)$', stuk); sl = re.sub(r'\s+', ' ', html.unescape(m.group(2)))
             uit.append(m.group(1) + html.escape(t(l, sl), quote=False) + m.group(3) if t(l, sl) != sl else stuk)
         else: uit.append(stuk)
-    return kop + ''.join(uit)
+    lijf = ''.join(uit)
+    for q in J.PADEN.values(): lijf = lijf.replace(f'href="{B}/{q["nl"]}/"', f'href="{B}{pre[l]}{q[l]}/"')
+    return kop + lijf
 
 nieuw = home('nl')
 if nieuw != s: open('index.html', 'w', encoding='utf8').write(nieuw)
 for l in ('de', 'en'): schrijf(l + '/index.html', home(l))
 
-CSS = re.search(r'<link rel="stylesheet" href="https://fonts[^>]*>', s).group(0) + '''
+CSS = re.search(r'<style id="letters">.*?</style>', s, re.S).group(0).replace('url(fonts/', 'url(/fonts/') + '''
 <style>
 :root{--paper:#f2f9fe;--ink:#0e2f4a;--soft:#4a6a85;--line:#d6e9f5;--royal:#1572b6;--deep:#0b4a78;--sun:#ffc83d}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 1.06rem/1.65 Figtree,system-ui,sans-serif}
@@ -113,6 +116,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:
 footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
 @media(max-width:760px){.vi{grid-template-columns:1fr 1fr}.he .w,.tw{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
 </style>'''
+def jlinks(l): return ' · '.join(f'<a href="{pre[l]}{J.PADEN[q][l]}/">{J.NAAM[q][l]}</a>' for q in J.PADEN)
 def thema(x, l):
     d, w = x[l], W[l]; url = pre[l] + d['pad'] + '/'; urls = {k: pre[k] + x[k]['pad'] + '/' for k in LT(x)}
     link = lambda show='': ('/?lang=nl' + ('&show=' + show if show else '') if l == 'nl' else '/' + l + '/' + ('?show=' + show if show else ''))
@@ -147,8 +151,7 @@ def thema(x, l):
 <meta property="og:image" content="{B}/img/delen-robi.jpg">
 <meta property="og:locale" content="{OG[l]}">
 <meta name="twitter:card" content="summary_large_image">
-{ld(kruimel)}{ld(dienst)}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-{CSS}
+{ld(kruimel)}{ld(dienst)}{CSS}
 </head>
 <body>
 <header><div class="w"><a class="br" href="{link()}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
@@ -164,7 +167,7 @@ def thema(x, l):
 <section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x and l in y)}</div></section>
 </div>
 </main>
-<footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a></div></footer>
+<footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks(l)}</div></footer>
 </body>
 </html>
 '''
@@ -172,6 +175,30 @@ echt = set()
 for x in TH:
     for l in LT(x):
         p = pre[l][1:] + x[l]['pad']; echt.add(p); schrijf(p + '/index.html', thema(x, l))
+
+def juridisch(q, l):
+    urls = {k: pre[k] + J.PADEN[q][k] + '/' for k in L}; n = J.NAAM[q][l]; thuis = '/?lang=nl' if l == 'nl' else pre[l]
+    taal = ''.join(f'<a href="{urls[k]}" hreflang="{k}" lang="{k}"{" aria-current=page" if k == l else ""}>{k.upper()}</a>' for k in L)
+    return f'''<!doctype html>
+<html lang="{l}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{n} | Studio Robi Entertainment</title>
+<link rel="canonical" href="{B}{urls[l]}">
+{alts(urls)}<link rel="icon" type="image/png" href="/img/favicon.png">
+{CSS}
+<style>.ju{{max-width:720px;overflow-wrap:break-word}}.ju h1{{font-size:clamp(1.9rem,5vw,2.8rem);margin:44px 0 0}}.ju section{{padding-top:30px}}.ju h2{{font-size:1.3rem;margin-bottom:8px}}.ju p{{margin:0 0 12px}}</style>
+</head>
+<body>
+<header><div class="w"><a class="br" href="{thuis}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
+<main class="w"><div class="ju"><h1>{n}</h1>{''.join(f'<section><h2>{e(a)}</h2>{z}</section>' for a, z in J.TEKST[q][l])}</div></main>
+<footer><div class="w">Studio Robi Entertainment · <a href="{thuis}">{W[l]['home']}</a> · {jlinks(l)}</div></footer>
+</body>
+</html>
+'''
+for q in J.PADEN:
+    for l in L: p = pre[l][1:] + J.PADEN[q][l]; echt.add(p); schrijf(p + '/index.html', juridisch(q, l))
 
 # doorstuurpagina's: korte links van het menu en adressen van de vorige website
 def door(pad, l, doel, canon):
@@ -220,4 +247,4 @@ schrijf('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="h
 n4 = open('404.html', encoding='utf8').read()
 n4 = n4.replace('location.replace("/?lang=" + l + (s ? "#" + s : ""));', 'location.replace((l === "nl" ? "/?lang=nl" : "/" + l + "/") + (s ? "#" + s : ""));').replace('/?lang=de"', '/de/"').replace('/?lang=en"', '/en/"')
 schrijf('404.html', n4)
-print('klaar:', len(echt), 'themapagina\'s')
+print('klaar:', len(echt) - 6, 'themapagina\'s')
