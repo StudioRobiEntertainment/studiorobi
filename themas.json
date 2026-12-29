@@ -20,7 +20,7 @@
    ],
    "video": {
     "h": "Hier waren wir schon",
-    "p": "Unter anderem in Dortmund, Leverkusen, Overath, Grevenbroich, Kleve und Kalkar. Schauen Sie selbst:",
+    "p": "Unter anderem in Dortmund, Leverkusen, Overath, Grevenbroich, Vreden, Kleve und Kalkar. Schauen Sie selbst:",
     "lijst": [
      [
       "22ksYka_m7M",
@@ -58,7 +58,7 @@
      ],
      [
       "Münsterland",
-      "Münster, Bocholt, Borken, Rheine, Coesfeld"
+      "Münster, Bocholt, Borken, Vreden, Rheine, Coesfeld"
      ],
      [
       "Bergisches Land und Sauerland",
@@ -93,9 +93,16 @@
     ]
    ],
    "reactie": [
-    "„Dankeschön! Ihr habt das Fest bereichert!“",
-    "Verena von Kleve erleben",
-    "Über unseren Auftritt beim Kirschblütenfest in Kleve"
+    [
+     "„Dankeschön! Ihr habt das Fest bereichert!“",
+     "Verena von Kleve erleben, über Instagram",
+     "Über unseren Auftritt beim Kirschblütenfest in Kleve"
+    ],
+    [
+     "Die Kinder machten große Augen, waren begeistert und hatten jede Menge Spaß bei unserem Figurentheater zum Mitmachen. Der Verein spricht von einem ganz besonderen Erlebnis und dankt uns herzlich für die tolle Vorstellung.",
+     "Förderverein Berkelvilla, Vreden",
+     "Zusammengefasst von Instagram"
+    ]
    ]
   }
  },
@@ -876,9 +883,11 @@
     ]
    },
    "reactie": [
-    "De kinderen keken met grote ogen, waren enthousiast en hadden veel plezier bij ons meedoe-poppentheater. De vereniging noemt het een heel bijzondere belevenis en bedankt ons voor de geweldige voorstelling.",
-    "Förderverein Berkelvilla, Duitsland",
-    "Samengevat en vertaald van Instagram"
+    [
+     "De kinderen keken met grote ogen, waren enthousiast en hadden veel plezier bij ons meedoe-poppentheater. De vereniging noemt het een heel bijzondere belevenis en bedankt ons voor de geweldige voorstelling.",
+     "Förderverein Berkelvilla, Vreden (Duitsland)",
+     "Samengevat en vertaald van Instagram"
+    ]
    ]
   },
   "de": {
@@ -924,9 +933,11 @@
     ]
    },
    "reactie": [
-    "Die Kinder machten große Augen, waren begeistert und hatten jede Menge Spaß bei unserem Figurentheater zum Mitmachen. Der Verein spricht von einem ganz besonderen Erlebnis und dankt uns herzlich für die tolle Vorstellung.",
-    "Förderverein Berkelvilla",
-    "Zusammengefasst von Instagram"
+    [
+     "Die Kinder machten große Augen, waren begeistert und hatten jede Menge Spaß bei unserem Figurentheater zum Mitmachen. Der Verein spricht von einem ganz besonderen Erlebnis und dankt uns herzlich für die tolle Vorstellung.",
+     "Förderverein Berkelvilla, Vreden",
+     "Zusammengefasst von Instagram"
+    ]
    ]
   },
   "en": {
@@ -972,9 +983,11 @@
     ]
    ],
    "reactie": [
-    "The children were wide-eyed, enthusiastic and had lots of fun at our interactive puppet theatre. The association calls it a very special experience and thanks us for the great performance.",
-    "Förderverein Berkelvilla, Germany",
-    "Summarised and translated from Instagram"
+    [
+     "The children were wide-eyed, enthusiastic and had lots of fun at our interactive puppet theatre. The association calls it a very special experience and thanks us for the great performance.",
+     "Förderverein Berkelvilla, Vreden (Germany)",
+     "Summarised and translated from Instagram"
+    ]
    ]
   }
  },
