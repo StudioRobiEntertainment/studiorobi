@@ -1229,7 +1229,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229160257";
+  const VERSIE = "20261229160530";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1304,7 +1304,7 @@ button.wa { background: #0b7a43; color: #fff; }
       x: "De ideale aanloop naar de Sint: bekende Sinterklaasliedjes, dansjes en slapstick tot de goedheiligman arriveert." },
     { id: "26290-een-groot-sinterklaasfeest-piet-en-vogel", t: "Eén Groot Sinterklaasfeest", s: ["sint"], age: ["kids","peuter"], d: "30–45 min", img: "show-sinterklaas.webp",
       x: "Pico en FonkelPiet brengen een interactieve Sinterklaasshow vol humor, muziek en magie. Perfect als voorprogramma." },
-    { id: "22995-voorprogramma-de-taart-voor-sinterklaas", t: "De Taart voor Sinterklaas", s: ["sint"], age: ["kids","peuter"], d: "30–45 min", img: "sint-kasteel.webp",
+    { id: "22995-voorprogramma-de-taart-voor-sinterklaas", t: "De Taart voor Sinterklaas", s: ["sint"], age: ["kids","peuter"], d: "30–45 min", img: "show-taart-sint.webp",
       x: "FonkelPiet en kanariePiet Pico bouwen laag voor laag een spectaculaire verjaardagstaart voor Sinterklaas." },
     { id: "31854-kerst-kindertheatershow", t: "Robi, De Ridder en de Geheimzinnige Kist", s: ["kerst"], age: ["kids","peuter"], d: "30–45 min", img: "show-kerst.webp",
       x: "Een verrassende, interactieve kerstshow met bekende kerstliedjes én dansjes. Ideaal voor kerstmarkten." },
