@@ -107,6 +107,129 @@
   }
  },
  {
+  "id": "nederland",
+  "img": "show-zomer.webp",
+  "shows": [
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "21147-de-mega-kids-party-show",
+   "28321-de-pipa-peuter-show",
+   "28448-voorstelling-aansluitende-kinderdisco"
+  ],
+  "nl": {
+   "pad": "nederland",
+   "link": "Kindershow in heel Nederland",
+   "title": "Kindershow boeken in heel Nederland, ook op de Wadden",
+   "desc": "Kindershow boeken bij jou in de buurt? Robi en De Ridder spelen in alle twaalf provincies en op de Waddeneilanden. Voor school, camping, dorpsfeest en verjaardag.",
+   "h1": "Kindershow in heel Nederland boeken",
+   "in": [
+    "Van Groningen tot Maastricht en van Zeeland tot Schiermonnikoog: Robi en De Ridder komen naar je toe. We spelen in alle twaalf provincies en ook op de Waddeneilanden.",
+    "Voor een schoolfeest, spelweek, camping, dorpsfeest, winkelcentrum of verjaardag. Met twee acteurs, een brutale pop, bekende liedjes en een eigen decor. Eén stopcontact is genoeg."
+   ],
+   "quote": [
+    "Als je een echt feestje wil dan moet je deze toppers laten komen!",
+    "Mathilde Rosing, Kinderwerk Maarsstee in Stadskanaal, via Showbird"
+   ],
+   "regio": {
+    "h": "Wij komen in alle provincies",
+    "p": "Staat jouw plaats er niet bij? Geen probleem, we spelen door heel Nederland, in grote steden en in kleine dorpen.",
+    "lijst": [
+     [
+      "Groningen",
+      "Groningen, Stadskanaal, Veendam, Winschoten, Delfzijl"
+     ],
+     [
+      "Friesland",
+      "Leeuwarden, Sneek, Drachten, Heerenveen, Harlingen"
+     ],
+     [
+      "Waddeneilanden",
+      "Texel, Vlieland, Terschelling, Ameland, Schiermonnikoog"
+     ],
+     [
+      "Drenthe",
+      "Assen, Emmen, Hoogeveen, Meppel, Coevorden"
+     ],
+     [
+      "Overijssel",
+      "Zwolle, Enschede, Deventer, Almelo, Hengelo, Kampen"
+     ],
+     [
+      "Flevoland",
+      "Almere, Lelystad, Dronten, Emmeloord, Zeewolde"
+     ],
+     [
+      "Gelderland",
+      "Nijmegen, Arnhem, Apeldoorn, Ede, Doetinchem, Tiel"
+     ],
+     [
+      "Utrecht",
+      "Utrecht, Amersfoort, Veenendaal, Zeist, Mijdrecht"
+     ],
+     [
+      "Noord-Holland",
+      "Amsterdam, Haarlem, Zaandam, Alkmaar, Hoorn, Hilversum"
+     ],
+     [
+      "Zuid-Holland",
+      "Rotterdam, Den Haag, Leiden, Dordrecht, Delft, Gouda"
+     ],
+     [
+      "Zeeland",
+      "Middelburg, Vlissingen, Goes, Terneuzen, Zierikzee"
+     ],
+     [
+      "Noord-Brabant",
+      "Eindhoven, Tilburg, Breda, Den Bosch, Oss, Helmond"
+     ],
+     [
+      "Limburg",
+      "Maastricht, Venlo, Roermond, Sittard, Heerlen, Weert"
+     ]
+    ]
+   },
+   "video": {
+    "h": "Zo ziet dat eruit",
+    "p": "Korte filmpjes van echte optredens:",
+    "lijst": [
+     [
+      "btym1pTdYnM",
+      "Meedoen vanaf het begin"
+     ],
+     [
+      "cUAOzm6_e7k",
+      "Winkelcentrum Crabbehof"
+     ],
+     [
+      "c5urI0Zdr10",
+      "Feestje op zolder"
+     ],
+     [
+      "J9qecI8Qy5Q",
+      "Achter je!"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Komen jullie echt door heel Nederland?",
+     "Ja, in alle twaalf provincies. Onze studio staat in Malden, bij Nijmegen."
+    ],
+    [
+     "Spelen jullie ook op de Waddeneilanden?",
+     "Ja, op Texel, Vlieland, Terschelling, Ameland en Schiermonnikoog. Laat je wensen op tijd weten, dan houden we rekening met de boot."
+    ],
+    [
+     "Betalen we extra voor de reis?",
+     "De reis nemen we meteen mee in je persoonlijke offerte. Zo weet je vooraf precies wat de show kost."
+    ],
+    [
+     "Voor welke gelegenheden kunnen we jullie boeken?",
+     "Voor scholen, kinderopvang, campings, spelweken, dorps- en buurtfeesten, winkelcentra, zorginstellingen, sinterklaasfeesten en verjaardagen."
+    ]
+   ]
+  }
+ },
+ {
   "id": "vlaanderen",
   "img": "live-podium.webp",
   "shows": [
@@ -838,7 +961,7 @@
  },
  {
   "id": "opvang",
-  "img": "show-opvang.webp",
+  "img": "robi-herfst-opvang.webp",
   "shows": [
    "28321-de-pipa-peuter-show",
    "31267-kids-show-de-robi-en-de-ridder-show",
@@ -881,8 +1004,8 @@
      "Basker International Childcare, Den Haag, maart 2026",
      "Vertaald uit het Engels, lees de hele recensie op eventpeppers"
     ],
-    "img2": "robi-herfst-opvang.webp",
-    "alt2": "Robi lacht vanuit de poppenkast, met herfstbladeren ervoor"
+    "img2": "show-opvang.webp",
+    "alt2": "De Ridder en Robi spelen een show voor kinderen op de opvang"
    },
    "reactie": [
     [
@@ -933,8 +1056,8 @@
      "Basker International Childcare, Den Haag, März 2026",
      "Aus dem Englischen übersetzt, ganze Bewertung auf eventpeppers lesen"
     ],
-    "img2": "robi-herfst-opvang.webp",
-    "alt2": "Robi lacht aus der Puppenbühne, davor Herbstblätter"
+    "img2": "show-opvang.webp",
+    "alt2": "Der Ritter und Robi spielen eine Show für Kinder in der Kita"
    },
    "reactie": [
     [
@@ -967,8 +1090,8 @@
      "Basker International Childcare, The Hague, March 2026",
      "Read the full review on eventpeppers"
     ],
-    "img2": "robi-herfst-opvang.webp",
-    "alt2": "Robi laughs from the puppet booth, with autumn leaves in front"
+    "img2": "show-opvang.webp",
+    "alt2": "The Knight and Robi perform a show for children at a childcare centre"
    },
    "faq": [
     [

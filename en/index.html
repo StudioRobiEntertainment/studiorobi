@@ -1230,7 +1230,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229164403";
+  const VERSIE = "20261229164725";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
