@@ -95,6 +95,89 @@
   }
  },
  {
+  "id": "vlaanderen",
+  "img": "feest-robi-ridder.webp",
+  "shows": [
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "21147-de-mega-kids-party-show",
+   "28321-de-pipa-peuter-show",
+   "28448-voorstelling-aansluitende-kinderdisco"
+  ],
+  "nl": {
+   "pad": "vlaanderen",
+   "link": "Kindershow in Vlaanderen",
+   "title": "Kindershow in Vlaanderen boeken: Robi en De Ridder",
+   "desc": "Kindershow boeken in Vlaanderen of Brussel? Robi en De Ridder komen naar Antwerpen, Gent, Brugge, Hasselt en elke gemeente. Voor school, feest en cultuurcentrum.",
+   "h1": "Kindershow in heel Vlaanderen boeken",
+   "in": [
+    "Robi en De Ridder komen graag naar Vlaanderen en Brussel. Naar de kleuterschool of lagere school, het speelplein, het cultuurcentrum, de kerstmarkt of het gemeentefeest bij jou om de hoek.",
+    "Twee acteurs, een brutale pop, vrolijke liedjes en een eigen decor. Kinderen kijken niet alleen: ze zingen, dansen en helpen mee. Wij hebben alleen een stopcontact nodig."
+   ],
+   "video": {
+    "h": "Hier waren we al",
+    "p": "Onder meer in Brussel, Antwerpen, Brasschaat, Brugge, Gent en Knokke. Kijk mee bij onze halloweenshow aan zee:",
+    "lijst": [
+     [
+      "Vr5mWmbfGtk",
+      "Halloween in Knokke-Heist"
+     ]
+    ]
+   },
+   "regio": {
+    "h": "Wij komen overal in Vlaanderen",
+    "p": "Staat jouw gemeente er niet bij? Geen probleem, we spelen in heel Vlaanderen en Brussel.",
+    "lijst": [
+     [
+      "Antwerpen",
+      "Antwerpen, Brasschaat, Mechelen, Lier, Turnhout, Geel"
+     ],
+     [
+      "Oost-Vlaanderen",
+      "Gent, Aalst, Sint-Niklaas, Dendermonde, Oudenaarde"
+     ],
+     [
+      "West-Vlaanderen",
+      "Brugge, Knokke-Heist, Oostende, Kortrijk, Roeselare, Ieper"
+     ],
+     [
+      "Vlaams-Brabant",
+      "Leuven, Halle, Vilvoorde, Tienen, Aarschot"
+     ],
+     [
+      "Limburg",
+      "Hasselt, Genk, Tongeren, Sint-Truiden, Lommel"
+     ],
+     [
+      "Brussel",
+      "Alle gemeenten in en rond Brussel"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Komen jullie echt overal in Vlaanderen?",
+     "Ja, van de kust tot in Limburg, en ook in Brussel."
+    ],
+    [
+     "Waar komen jullie vandaan?",
+     "Onze studio staat in Malden, bij Nijmegen in Nederland. In Vlaanderen speelden we al in Brussel, Antwerpen, Brasschaat, Brugge, Gent en Knokke."
+    ],
+    [
+     "Betalen we extra voor de reis?",
+     "De reis nemen we meteen mee in je persoonlijke offerte. Zo weet je vooraf precies wat de show kost."
+    ],
+    [
+     "Voor welke gelegenheden kunnen we jullie boeken?",
+     "Voor een schoolfeest, speelpleinwerking, buurtfeest, gemeentefeest, kerstmarkt, sinterklaasfeest, camping of verjaardag. Binnen en buiten."
+    ],
+    [
+     "In welke talen spelen jullie?",
+     "In het Nederlands, Duits en Engels. Handig voor internationale scholen in Brussel."
+    ]
+   ]
+  }
+ },
+ {
   "id": "sinterklaas",
   "img": "show-wachten-sint.webp",
   "shows": [
