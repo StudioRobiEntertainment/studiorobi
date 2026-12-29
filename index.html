@@ -1229,7 +1229,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229155824";
+  const VERSIE = "20261229160109";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1315,7 +1315,7 @@ button.wa { background: #0b7a43; color: #fff; }
     { id: "28449-de-kinderdisco-voor-ieder-feest", solo: true, // solo: toont geen "2 acteurs"
       t: "Dé Kinderdisco voor ieder feest", s: ["disco"], age: ["kids"], d: "vanaf 1 uur", img: "live-podium.webp",
       x: "Energieke kinderdisco met bekende hits, dans en muziekspelletjes. Plug and play, inclusief geluid en DJ-booth." },
-    { id: "28448-voorstelling-aansluitende-kinderdisco", t: "Show + Crazy Kids Disco", s: ["disco","jaarrond"], age: ["kids"], d: "show + disco", img: "show-ridder.webp", tag: "Compleet",
+    { id: "28448-voorstelling-aansluitende-kinderdisco", t: "Show + Crazy Kids Disco", s: ["disco","jaarrond"], age: ["kids"], d: "show + disco", img: "feest-robi-ridder.webp", tag: "Compleet",
       x: "Een Robi en De Ridder Show die naadloos overgaat in de kinderdisco. Het complete feest in één boeking, inclusief geluid." }
   ];
   const SEASONS = [
