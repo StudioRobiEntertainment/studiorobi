@@ -602,11 +602,11 @@
    "pad": "kinderdisco",
    "link": "Kinderdisco",
    "title": "Kinderdisco boeken, los of na een show",
-   "desc": "Boek een kinderdisco met bekende hits, dansjes en muziekspelletjes. Los te boeken of als afsluiter na een show van Robi en De Ridder. Eigen geluid en DJ-booth.",
+   "desc": "Boek een kinderdisco met bekende hits, dansjes en muziekspelletjes. Los te boeken of als afsluiter na een show van Robi en De Ridder. Inclusief geluid en DJ-booth.",
    "h1": "Kinderdisco boeken",
    "in": [
     "Alle voetjes van de vloer. Onze kinderdisco zit vol bekende kinderhits, dansjes en muziekspelletjes, met een presentator die de hele zaal meekrijgt.",
-    "Boek hem los voor een schoolfeest, sportclub of verjaardag, of laat hem aansluiten op een show van Robi en De Ridder. Geluid en DJ-booth nemen we zelf mee."
+    "Boek hem los voor een schoolfeest, sportclub of verjaardag, of laat hem aansluiten op een show van Robi en De Ridder. Geluid en DJ-booth nemen we mee en zitten bij de prijs in."
    ],
    "faq": [
     [
@@ -617,17 +617,18 @@
      "Hoeveel ruimte is er nodig?",
      "Een plek van 3 bij 4 meter voor ons is ideaal, met daarvoor genoeg ruimte om te dansen."
     ]
-   ]
+   ],
+   "geluid": "Geluidsinstallatie en DJ-booth inbegrepen"
   },
   "de": {
    "pad": "kinderdisco",
    "link": "Kinderdisco",
    "title": "Kinderdisco in NRW buchen, einzeln oder mit Show",
-   "desc": "Kinderdisco mit bekannten Hits, Tänzen und Musikspielen in ganz NRW. Einzeln oder nach einer Show buchbar. Wir bringen Anlage und DJ-Pult mit.",
+   "desc": "Kinderdisco mit bekannten Hits, Tänzen und Musikspielen in ganz NRW. Einzeln oder nach einer Show buchbar. Inklusive Tonanlage und DJ-Pult.",
    "h1": "Kinderdisco buchen",
    "in": [
     "Alle auf die Tanzfläche! Unsere Kinderdisco steckt voller bekannter Kinderhits, Tänze und Musikspiele, mit einem Moderator, der den ganzen Saal mitnimmt.",
-    "Buchen Sie sie einzeln für Schulfest, Sportverein oder Geburtstag, oder direkt im Anschluss an eine Show mit Robi und dem Ritter. Anlage und DJ-Pult bringen wir mit."
+    "Buchen Sie sie einzeln für Schulfest, Sportverein oder Geburtstag, oder direkt im Anschluss an eine Show mit Robi und dem Ritter. Tonanlage und DJ-Pult bringen wir mit, im Preis inbegriffen."
    ],
    "faq": [
     [
@@ -638,17 +639,18 @@
      "Wie viel Platz wird gebraucht?",
      "Für uns ist eine Fläche von 3 mal 4 Metern ideal, davor genug Platz zum Tanzen."
     ]
-   ]
+   ],
+   "geluid": "Tonanlage und DJ-Pult inklusive"
   },
   "en": {
    "pad": "kids-disco",
    "link": "Kids' disco",
    "title": "Book a kids' disco, on its own or after a show",
-   "desc": "A kids' disco with familiar hits, dances and music games. Book it on its own or straight after a Robi and The Knight show. We bring the sound system and DJ booth.",
+   "desc": "A kids' disco with familiar hits, dances and music games. Book it on its own or straight after a Robi and The Knight show. Sound and DJ booth included.",
    "h1": "Book a kids' disco",
    "in": [
     "Everybody on the dance floor! Our kids' disco is packed with familiar hits, dances and music games, with a host who gets the whole room moving.",
-    "Book it on its own for a school party, sports club or birthday, or let it follow a show with Robi and The Knight. We bring the sound system and DJ booth."
+    "Book it on its own for a school party, sports club or birthday, or let it follow a show with Robi and The Knight. We bring the sound system and DJ booth, included in the price."
    ],
    "faq": [
     [
@@ -659,7 +661,8 @@
      "How much space do you need?",
      "An area of 3 by 4 metres is ideal for us, with enough room in front to dance."
     ]
-   ]
+   ],
+   "geluid": "Sound system and DJ booth included"
   }
  },
  {
