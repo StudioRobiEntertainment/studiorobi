@@ -30,15 +30,15 @@ W = {
  'nl': dict(per='Shows per gelegenheid', cta='Vraag vrijblijvend aan', alle='Bekijk alle shows', kies='Deze shows passen hierbij', vraag='Deze show aanvragen', hoe='Zo werkt boeken', prak='Praktisch', faq='Veelgestelde vragen', ook='Ook leuk', home='Home', act='2 acteurs', bel='Bel of app',
    stap=['Vul het aanvraagformulier in met datum, plaats en soort feest.', 'Je krijgt een persoonlijk voorstel van Luuk of Niek.', 'Wij komen op tijd, bouwen op en spelen. Jij geniet mee.'],
    pr=['Binnen en buiten op te bouwen, met eigen decor', 'Eén stopcontact is genoeg', 'Geluidsinstallatie kun je er bij de aanvraag bij kiezen', 'Te boeken in Nederland, België en Duitsland', 'Shows in het Nederlands, Duits en Engels'],
-   prijs=['Wat kost een kindershow?', 'De prijs hangt af van de show, de duur, de datum en de plaats. Je krijgt een vrijblijvend voorstel op maat.'], score='Organisatoren geven ons gemiddeld een 9,6 (27 recensies)', rec='Lees de recensies'),
+   vaker=['Kunnen jullie vaker op een dag spelen?', 'Ja, tot vijf shows op één dag. Kies het aantal in het aanvraagformulier en zet erbij welke tijden je wilt.'], prijs=['Wat kost een kindershow?', 'De prijs hangt af van de show, de duur, de datum en de plaats. Je krijgt een vrijblijvend voorstel op maat.'], score='Organisatoren geven ons gemiddeld een 9,6 (27 recensies)', rec='Lees de recensies'),
  'de': dict(per='Shows nach Anlass', cta='Unverbindlich anfragen', alle='Alle Shows ansehen', kies='Diese Shows passen dazu', vraag='Diese Show anfragen', hoe='So einfach buchen Sie', prak='Praktisches', faq='Häufige Fragen', ook='Das könnte auch passen', home='Startseite', act='2 Darsteller', bel='Anrufen oder WhatsApp',
    stap=['Füllen Sie das Anfrageformular mit Datum, Ort und Anlass aus.', 'Sie erhalten ein persönliches Angebot von Luuk oder Niek.', 'Wir kommen pünktlich, bauen auf und spielen. Sie genießen mit.'],
    pr=['Drinnen und draußen aufbaubar, mit eigener Bühne', 'Eine Steckdose genügt', 'Die Tonanlage können Sie bei der Anfrage dazuwählen', 'Buchbar in ganz NRW, auf Anfrage auch weiter, sowie in den Niederlanden und Belgien', 'Shows auf Deutsch, Niederländisch und Englisch'],
-   prijs=['Was kostet eine Kindershow?', 'Der Preis hängt von Show, Dauer, Datum und Ort ab. Sie erhalten ein unverbindliches, persönliches Angebot.'], score='Veranstalter geben uns im Schnitt 9,6 von 10 (27 Bewertungen)', rec='Bewertungen lesen'),
+   vaker=['Können Sie an einem Tag mehrmals spielen?', 'Ja, bis zu fünf Shows an einem Tag. Wählen Sie die Anzahl im Anfrageformular und schreiben Sie Ihre Wunschzeiten dazu.'], prijs=['Was kostet eine Kindershow?', 'Der Preis hängt von Show, Dauer, Datum und Ort ab. Sie erhalten ein unverbindliches, persönliches Angebot.'], score='Veranstalter geben uns im Schnitt 9,6 von 10 (27 Bewertungen)', rec='Bewertungen lesen'),
  'en': dict(per='Shows by occasion', cta='Request a quote', alle='See all shows', kies='Shows that fit', vraag='Request this show', hoe='How booking works', prak='Good to know', faq='Frequently asked questions', ook='You may also like', home='Home', act='2 performers', bel='Call or WhatsApp',
    stap=['Fill in the request form with your date, location and type of event.', 'You get a personal proposal from Luuk or Niek.', 'We arrive on time, set up and perform. You enjoy the show.'],
    pr=['Works indoors and outdoors, with our own set', 'One power socket is enough', 'You can add a sound system in the request form', 'Available in the Netherlands, Belgium and Germany', 'Shows in English, Dutch and German'],
-   prijs=['How much does a kids’ show cost?', 'It depends on the show, length, date and location. You get a personal quote with no obligation.'], score='Organisers rate us 9.6 out of 10 on average (27 reviews)', rec='Read the reviews')}
+   vaker=['Can you perform more than once a day?', 'Yes, up to five shows in one day. Pick the number in the request form and add the times you would like.'], prijs=['How much does a kids’ show cost?', 'It depends on the show, length, date and location. You get a personal quote with no obligation.'], score='Organisers rate us 9.6 out of 10 on average (27 reviews)', rec='Read the reviews')}
 
 def schrijf(pad, inhoud):
     if os.path.dirname(pad): os.makedirs(os.path.dirname(pad), exist_ok=True)
@@ -116,7 +116,7 @@ footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-
 def thema(x, l):
     d, w = x[l], W[l]; url = pre[l] + d['pad'] + '/'; urls = {k: pre[k] + x[k]['pad'] + '/' for k in LT(x)}
     link = lambda show='': ('/?lang=nl' + ('&show=' + show if show else '') if l == 'nl' else '/' + l + '/' + ('?show=' + show if show else ''))
-    faq = d['faq'] + [w['prijs']]
+    faq = d['faq'] + [w['vaker'], w['prijs']]
     kaart = ''
     for sid in x['shows']:
         y = SHOWS[sid]
