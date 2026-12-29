@@ -1,42 +1,809 @@
 [
-{"id":"sinterklaas","img":"show-wachten-sint.webp","shows":["29460-de-wachten-op-sinterklaas-show","26290-een-groot-sinterklaasfeest-piet-en-vogel","22995-voorprogramma-de-taart-voor-sinterklaas"],
-"nl":{"pad":"sinterklaas","link":"Sinterklaasshow","title":"Sinterklaasshow boeken voor intocht, school of bedrijf","desc":"Boek een vrolijke Sinterklaasshow als voorprogramma voor de Sint. Bekende liedjes, dansjes en slapstick voor intochten, scholen en bedrijven. Vraag vrijblijvend aan.","h1":"Sinterklaasshow boeken","in":["De Sint is onderweg, de zaal zit vol en de spanning stijgt. Met onze Sinterklaasshows maken we van dat wachten juist het leukste deel van de middag. Kinderen zingen, dansen en lachen mee tot de goedheiligman binnenkomt.","We spelen bij intochten, op scholen, in winkelcentra en op Sinterklaasfeesten van bedrijven. Sinterklaas zelf zit niet in de show, dus die past precies vóór jullie eigen Sint."],"faq":[["Wanneer kunnen we het beste boeken?","Zo vroeg mogelijk. De weken tussen de intocht en 5 december zijn de drukste van het jaar."],["Kan de show aansluiten op de komst van Sinterklaas?","Ja. Geef bij je aanvraag door hoe laat de Sint komt, dan stemmen we het einde van de show daarop af."]]},
-"de":{"pad":"nikolaus","link":"Nikolausshow","title":"Nikolausshow buchen für Kita, Schule und Verein","desc":"Fröhliche Nikolausshow für Kinder als Vorprogramm: bekannte Lieder, Tänze und Slapstick. Für Kitas, Schulen, Vereine und Firmenfeiern. Jetzt unverbindlich anfragen.","h1":"Nikolausshow für Kinder buchen","in":["Der Nikolaus ist unterwegs, der Saal ist voll und die Spannung steigt. Mit unserer Show wird das Warten zum schönsten Teil des Nachmittags: Die Kinder singen, tanzen und lachen mit, bis der Nikolaus kommt.","Wir spielen in Kitas und Schulen, bei Vereinen, auf Märkten und bei Firmenfeiern. Der Nikolaus selbst ist nicht Teil der Show, sie passt also genau vor Ihren eigenen Nikolaus."],"faq":[["Wann sollten wir buchen?","Möglichst früh, denn die Wochen vor dem Nikolaustag sind für uns die vollsten des Jahres."],["Lässt sich die Show auf die Ankunft des Nikolaus abstimmen?","Ja. Nennen Sie uns bei der Anfrage die Uhrzeit, dann passen wir das Ende der Show daran an."]]},
-"en":{"pad":"sinterklaas","link":"Sinterklaas show","title":"Book a Sinterklaas show for schools and events","desc":"A cheerful Sinterklaas show in English, Dutch or German: songs, dancing and slapstick while the children wait for Sinterklaas. For schools, companies and parades.","h1":"Book a Sinterklaas show","in":["Sinterklaas is on his way, the room is full and the excitement is building. Our show turns the waiting into the best part of the afternoon: children sing, dance and laugh along until he arrives.","We perform at schools, parades, shopping centres and company parties. We can play in English, so international schools and expat families can enjoy this Dutch tradition too. Sinterklaas himself is not part of the show, so it fits right before your own."],"faq":[["When should we book?","As early as you can. The weeks before 5 December are our busiest of the year."],["Can the show lead into Sinterklaas arriving?","Yes. Tell us what time he arrives and we'll time the ending to match."]]}},
-{"id":"carnaval","img":"show-carnaval.webp","shows":["23982-de-mega-carnaval-kids-party-show","kids-carnaval-disco-party-show"],
-"nl":{"pad":"carnaval","link":"Carnavalsshow","title":"Carnavalsshow voor kinderen boeken","desc":"Boek een kindercarnaval met Robi en De Ridder: een interactieve carnavalsshow of een kinderdisco van 1 tot 3 uur. Voor scholen, verenigingen en feesttenten.","h1":"Carnavalsshow voor kinderen boeken","in":["Verkleed, polonaise en iedereen doet mee. Robi en De Ridder maken van jullie kindercarnaval één groot feest met bekende carnavalsliedjes, dansjes en heel veel onzin.","Kies de show als hoogtepunt van de middag, of de Kids Carnaval Disco als je langer door wilt feesten. Geschikt voor scholen, carnavalsverenigingen, buurthuizen en feesttenten."],"faq":[["Wat is het verschil tussen de show en de disco?","De show duurt 30 tot 45 minuten en vertelt een verhaal. De Kids Carnaval Disco duurt 1 tot 3 uur en draait om dansen, liedjes en spelletjes."],["Kunnen kinderen verkleed komen?","Graag zelfs. We betrekken de verkleedpartijen in de zaal graag bij de show."]]},
-"de":{"pad":"karneval","link":"Karnevalsshow","title":"Kinderkarneval: Show und Kinderdisco buchen","desc":"Kinderkarneval mit Robi und dem Ritter: interaktive Karnevalsshow oder Kinderdisco von 1 bis 3 Stunden. Für Kitas, Schulen und Karnevalsvereine in NRW und Umgebung.","h1":"Karnevalsshow für Kinder buchen","in":["Kostüme, Polonaise und alle machen mit: Robi und der Ritter machen aus Ihrem Kinderkarneval ein richtiges Fest, mit bekannten Karnevalsliedern, Tänzen und jeder Menge Quatsch.","Wählen Sie die Show als Höhepunkt des Nachmittags oder die Kids Karneval Disco, wenn länger gefeiert werden soll. Geeignet für Kitas, Schulen, Karnevalsvereine und Festzelte."],"faq":[["Was ist der Unterschied zwischen Show und Disco?","Die Show dauert 30 bis 45 Minuten und erzählt eine Geschichte. Die Kids Karneval Disco dauert 1 bis 3 Stunden, mit Tanz, Liedern und Spielen."],["Spielen Sie auf Deutsch?","Ja, die ganze Show gibt es auf Deutsch."]]},
-"en":{"pad":"carnival","link":"Carnival show","title":"Carnival show for kids: book Robi and The Knight","desc":"A kids' carnival party with Robi and The Knight: an interactive show or a disco of 1 to 3 hours. For schools, clubs and community events.","h1":"Book a carnival show for kids","in":["Fancy dress, a conga line and everybody joining in. Robi and The Knight turn your children's carnival into one big party with well-known songs, dances and plenty of nonsense.","Choose the show as the highlight of the afternoon, or the Kids Carnival Disco if you want the party to last longer. Great for schools, clubs and community centres."],"faq":[["What's the difference between the show and the disco?","The show lasts 30 to 45 minutes and tells a story. The Kids Carnival Disco runs for 1 to 3 hours of dancing, songs and games."],["Should children dress up?","Please do! We love bringing the costumes in the room into the show."]]}},
-{"id":"kerst","img":"show-kerst.webp","shows":["31854-kerst-kindertheatershow"],
-"nl":{"pad":"kerst","link":"Kerstshow","title":"Kerstshow voor kinderen boeken","desc":"Boek een interactieve kerstshow voor kinderen met Robi en De Ridder. Bekende kerstliedjes, dansjes en humor voor kerstmarkten, scholen en kerstfeesten.","h1":"Kerstshow voor kinderen boeken","in":["Wat zit er in de Geheimzinnige Kist? In onze kerstshow zoeken Robi en De Ridder het samen met de kinderen uit, met bekende kerstliedjes, dansjes en verrassingen.","De show is snel op te bouwen en speelt binnen én buiten. Daarom past hij goed op kerstmarkten, bij winkelcentra, op school en bij het kerstfeest van je bedrijf."],"faq":[["Kan de show meerdere keren op een dag?","Ja, op een kerstmarkt spelen we vaak liever twee keer dan één keer lang. Zet in je aanvraag welke tijden je wilt."],["Kunnen jullie ook buiten in de winter spelen?","Ja, liefst op een droge en beschutte plek met een stopcontact in de buurt."]]},
-"de":{"pad":"weihnachten","link":"Weihnachtsshow","title":"Weihnachtsshow für Kinder buchen","desc":"Interaktive Weihnachtsshow für Kinder mit Robi und dem Ritter: bekannte Lieder, Tänze und Humor. Für Weihnachtsmärkte, Kitas, Schulen und Firmenfeiern.","h1":"Weihnachtsshow für Kinder buchen","in":["Was steckt in der geheimnisvollen Truhe? In unserer Weihnachtsshow finden Robi und der Ritter es gemeinsam mit den Kindern heraus, mit bekannten Weihnachtsliedern, Tänzen und Überraschungen.","Die Show ist schnell aufgebaut und spielt drinnen wie draußen. Damit passt sie gut auf Weihnachtsmärkte, in Einkaufszentren, in Schulen und zu Firmenfeiern."],"faq":[["Sind mehrere Auftritte am selben Tag möglich?","Ja. Auf Weihnachtsmärkten sind zwei kürzere Auftritte oft schöner als ein langer. Nennen Sie uns einfach Ihre Wunschzeiten."],["Spielen Sie im Winter auch draußen?","Ja, am liebsten an einem trockenen, geschützten Platz mit Steckdose in der Nähe."]]},
-"en":{"pad":"christmas","link":"Christmas show","title":"Book a Christmas show for kids","desc":"An interactive Christmas show for children with Robi and The Knight: carols, dancing and laughs. For Christmas markets, schools and company parties.","h1":"Book a Christmas show for kids","in":["What's inside the Mysterious Chest? In our Christmas show, Robi and The Knight find out together with the children, with well-known Christmas songs, dances and surprises.","It sets up quickly and works indoors and outdoors, which makes it a good fit for Christmas markets, shopping centres, schools and company parties."],"faq":[["Can you perform more than once a day?","Yes. At Christmas markets two shorter shows often work better than one long one. Just tell us your preferred times."],["Do you perform outdoors in winter?","Yes, ideally in a dry, sheltered spot with a power socket nearby."]]}},
-{"id":"halloween","img":"show-halloween.webp","shows":["27083-halloween-het-grote-griezelfeest","31310-kids-show-het-grote-herfstfeest"],
-"nl":{"pad":"halloween","link":"Halloweenshow","title":"Halloweenshow en herfstshow voor kinderen boeken","desc":"Boek een Halloweenshow voor kinderen: niet eng, wel griezelig gezellig. Of kies het Grote Herfstfeest. Voor scholen, parken, dorpsfeesten en winkelcentra.","h1":"Halloweenshow voor kinderen boeken","in":["Griezelen mag, bang zijn hoeft niet. In Het Grote Griezelfeest lachen kinderen zich door de spanning heen met bekende enge kinderliedjes en een ridder die zelf het hardst schrikt.","Liever herfst zonder spoken? Dan is er Het Grote Herfstfeest. Beide shows spelen we op scholen, in parken, op dorpsfeesten en in winkelcentra."],"faq":[["Is de show geschikt voor jonge kinderen?","Ja, het blijft vrolijk. Voor de allerkleinsten raden we Het Grote Herfstfeest aan."],["Kan er een disco achteraan?","Ja, je kunt bij je aanvraag een aansluitende kinderdisco aanvinken."]]},
-"de":{"pad":"halloween","link":"Halloweenshow","title":"Halloweenshow für Kinder buchen","desc":"Halloweenshow für Kinder: nicht gruselig, aber schaurig-schön. Oder das große Herbstfest. Für Schulen, Kitas, Freizeitparks und Stadtfeste.","h1":"Halloweenshow für Kinder buchen","in":["Gruseln ja, Angst haben nein: Im großen Gruselfest lachen sich die Kinder durch die Spannung, mit bekannten Grusel-Kinderliedern und einem Ritter, der sich selbst am meisten erschreckt.","Lieber Herbst ohne Gespenster? Dann passt das große Herbstfest. Beide Shows spielen wir in Schulen, Kitas, Parks und auf Stadtfesten."],"faq":[["Ist die Show für kleine Kinder geeignet?","Ja, sie bleibt fröhlich. Für die Allerkleinsten empfehlen wir das große Herbstfest."],["Ist danach eine Kinderdisco möglich?","Ja, die anschließende Kinderdisco können Sie bei der Anfrage einfach ankreuzen."]]},
-"en":{"pad":"halloween","link":"Halloween show","title":"Book a Halloween show for kids","desc":"A Halloween show for children that's spooky but never scary, plus an autumn show without ghosts. For schools, parks and local events.","h1":"Book a Halloween show for kids","in":["A little spooky, never scary. In our Halloween show children laugh their way through the suspense with well-known spooky songs and a knight who jumps higher than anyone.","Prefer autumn without the ghosts? Then choose The Big Autumn Party. We perform both at schools, parks, village events and shopping centres."],"faq":[["Is it suitable for young children?","Yes, the mood stays cheerful. For the very youngest we recommend The Big Autumn Party."],["Can we add a disco afterwards?","Yes, just tick the kids' disco option in the request form."]]}},
-{"id":"pasen","img":"show-pasen.webp","shows":["28621-pasen-het-geheim-van-de-paashaas"],
-"nl":{"pad":"pasen","link":"Paasshow","title":"Paasshow en lenteshow voor kinderen boeken","desc":"Boek een paasshow voor kinderen met Robi en De Ridder: ontdek het geheim van de Paashaas. Voor paasmarkten, scholen, campings en winkelcentra.","h1":"Paasshow voor kinderen boeken","in":["Wat is het geheim van de Paashaas? Robi denkt het te weten, De Ridder heeft geen idee en de kinderen moeten helpen. Een vrolijke lenteshow vol liedjes, dansjes en slapstick.","Leuk te combineren met eieren zoeken. We spelen de show op paasmarkten, scholen en campings en bij winkelcentra, de hele lente lang."],"faq":[["Kunnen we de show combineren met eieren zoeken?","Ja. Laat weten wat eerst komt, dan laten we de show daar mooi op aansluiten."],["Spelen jullie ook na Pasen?","Zeker, als lenteshow past hij in het hele voorjaar."]]},
-"de":{"pad":"ostern","link":"Ostershow","title":"Ostershow und Frühlingsshow für Kinder buchen","desc":"Ostershow für Kinder mit Robi und dem Ritter: Was ist das Geheimnis des Osterhasen? Für Ostermärkte, Frühlingsfeste, Kitas und Campingplätze.","h1":"Ostershow für Kinder buchen","in":["Was ist das Geheimnis des Osterhasen? Robi glaubt es zu wissen, der Ritter hat keine Ahnung und die Kinder müssen helfen. Eine fröhliche Frühlingsshow voller Lieder, Tänze und Slapstick.","Sie passt wunderbar zur Eiersuche. Wir spielen auf Ostermärkten und Frühlingsfesten, in Kitas und Schulen und auf Campingplätzen."],"faq":[["Lässt sich die Show mit der Eiersuche verbinden?","Ja. Sagen Sie uns, was zuerst kommt, dann schließt die Show schön daran an."],["Spielen Sie auch nach Ostern?","Gern, als Frühlingsshow passt sie in die ganze Saison."]]},
-"en":{"pad":"easter","link":"Easter show","title":"Book an Easter show for kids","desc":"An Easter show for children with Robi and The Knight: what is the Easter Bunny's secret? For Easter markets, schools, campsites and spring events.","h1":"Book an Easter show for kids","in":["What is the Easter Bunny's secret? Robi thinks he knows, The Knight hasn't a clue and the children have to help. A cheerful spring show full of songs, dancing and slapstick.","It pairs nicely with an egg hunt. We perform at Easter markets, schools, campsites and shopping centres, all spring long."],"faq":[["Can we combine it with an egg hunt?","Yes. Tell us which comes first and we'll make the show lead in or follow on."],["Do you also perform after Easter?","Yes, it works as a spring show for the whole season."]]}},
-{"id":"zomer","img":"show-zomer.webp","shows":["24820-de-giga-zomershow","31267-kids-show-de-robi-en-de-ridder-show"],
-"nl":{"pad":"zomershow","link":"Zomershow en camping","title":"Kindershow voor camping en zomerfeest boeken","desc":"Boek een zomerse kindershow als animatie op de camping, bij een zomerweek of buitenfeest. Twee acteurs, eigen decor en alleen een stopcontact nodig.","h1":"Kindershow voor camping en zomerfeest","in":["Zon, muziek en een ridder met een bloemenkrans. De Giga Zomershow brengt kinderen en ouders op het veld bij elkaar, zonder dat je er als organisator omkijken naar hebt.","We bouwen zelf op, binnen of buiten. Ideaal als avondprogramma op de camping, als start van een speelweek of als publiekstrekker op een zomerfeest."],"faq":[["Wat als het regent?","Dan spelen we graag binnen of onder een overkapping. Bespreek een droge plek vooraf met ons."],["Spelen jullie ook voor Duitse en Engelse gasten?","Ja, we spelen in het Nederlands, Duits en Engels. Handig op een camping met internationale gasten."]]},
-"de":{"pad":"sommershow","link":"Sommershow und Camping","title":"Kindershow für Campingplatz und Sommerfest buchen","desc":"Kindershow für Campingplatz, Sommerfest und Ferienprogramm. Zwei Darsteller, eigene Bühne, nur eine Steckdose nötig. Jetzt unverbindlich anfragen.","h1":"Kindershow für Campingplatz und Sommerfest","in":["Sonne, Musik und ein Ritter mit Blumenkette: Die Giga-Sommershow bringt Kinder und Eltern auf der Wiese zusammen, ohne dass Sie sich um viel kümmern müssen.","Wir bauen selbst auf, drinnen oder draußen. Ideal als Abendprogramm auf dem Campingplatz, zum Start der Ferienspiele oder als Publikumsmagnet beim Sommerfest."],"faq":[["Was passiert bei Regen?","Dann spielen wir gern drinnen oder unter einem Dach. Sprechen Sie vorab einen trockenen Platz mit uns ab."],["Spielen Sie auch für niederländische Gäste?","Ja, wir spielen auf Deutsch, Niederländisch und Englisch."]]},
-"en":{"pad":"summer-show","link":"Summer and campsite show","title":"Kids' show for campsites and summer events","desc":"Book a summer kids' show for your campsite, holiday park or outdoor event. Two performers, own set, and all we need is a power socket.","h1":"Kids' show for campsites and summer events","in":["Sunshine, music and a knight in a flower garland. The Giga Summer Show brings children and parents together on the field, with very little for you to organise.","We set everything up ourselves, indoors or outdoors. Ideal as an evening programme on a campsite, to open a holiday week, or as a crowd-puller at a summer fair."],"faq":[["What if it rains?","We're happy to play indoors or under cover. Let's agree a dry spot beforehand."],["Which languages do you perform in?","English, Dutch and German, which is handy for international guests."]]}},
-{"id":"peuter","img":"show-pipa.webp","shows":["28321-de-pipa-peuter-show","29830-de-grote-sprookjesshow"],
-"nl":{"pad":"peutershow","link":"Peutershow","title":"Peutershow voor kinderopvang en peuterspeelzaal","desc":"Boek een korte peutershow van 15 tot 20 minuten voor kinderopvang, peuterspeelzaal of een openbaar feest. Bekende liedjes, veel bewegen en rustig tempo.","h1":"Peutershow boeken voor de kinderopvang","in":["Peuters hebben een ander tempo. Daarom duurt De Pipa Peuter Show maar 15 tot 20 minuten, met bekende liedjes, veel herhaling en vooral veel bewegen.","We komen naar kinderdagverblijven, peuterspeelzalen en feesten voor jonge gezinnen. Ook leuk als ouders erbij zijn, bijvoorbeeld bij een open dag of zomerfeest."],"faq":[["Is een pratende pop niet spannend voor peuters?","Robi houdt rekening met de groep. We beginnen rustig en laten kinderen zelf bepalen hoe dichtbij ze komen."],["Kunnen jullie voor meerdere groepen spelen?","Ja, vaak zijn twee korte shows na elkaar fijner dan één volle zaal. Zet het erbij in je aanvraag."]]},
-"de":{"pad":"kleinkindshow","link":"Kleinkindshow","title":"Kleinkindshow für Kita und Krippe buchen","desc":"Kurze Show für Kleinkinder: 15 bis 20 Minuten mit bekannten Liedern und viel Bewegung. Für Kitas, Krippen und Familienfeste. Jetzt anfragen.","h1":"Kleinkindshow für die Kita buchen","in":["Kleinkinder haben ihr eigenes Tempo. Deshalb dauert unsere Kleinkindshow nur 15 bis 20 Minuten, mit bekannten Liedern, viel Wiederholung und vor allem viel Bewegung.","Wir kommen in Kitas und Krippen und zu Festen für junge Familien. Auch schön, wenn die Eltern dabei sind, etwa beim Tag der offenen Tür oder beim Sommerfest."],"faq":[["Ist eine sprechende Puppe nicht unheimlich für die Kleinen?","Robi nimmt Rücksicht auf die Gruppe. Wir beginnen ruhig, und die Kinder entscheiden selbst, wie nah sie kommen."],["Können Sie für mehrere Gruppen spielen?","Ja, zwei kurze Shows nacheinander sind oft angenehmer als ein voller Raum. Schreiben Sie es einfach in die Anfrage."]]},
-"en":{"pad":"toddler-show","link":"Toddler show","title":"Toddler show for nurseries and playgroups","desc":"Book a short toddler show of 15 to 20 minutes for your nursery, playgroup or family event. Familiar songs, lots of movement, a gentle pace.","h1":"Book a toddler show for your nursery","in":["Toddlers have their own pace. That's why this show lasts just 15 to 20 minutes, with familiar songs, plenty of repetition and above all lots of movement.","We visit nurseries, playgroups and events for young families, in English, Dutch or German. It's lovely with parents there too, for instance at an open day or summer party."],"faq":[["Isn't a talking puppet scary for toddlers?","Robi adapts to the group. We start gently and let the children decide how close they come."],["Can you perform for several groups?","Yes, two short shows in a row often work better than one packed room. Just mention it in your request."]]}},
-{"id":"disco","img":"kinderdisco.webp","shows":["28449-de-kinderdisco-voor-ieder-feest","28448-voorstelling-aansluitende-kinderdisco","kids-carnaval-disco-party-show"],
-"nl":{"pad":"kinderdisco","link":"Kinderdisco","title":"Kinderdisco boeken, los of na een show","desc":"Boek een kinderdisco met bekende hits, dansjes en muziekspelletjes. Los te boeken of als afsluiter na een show van Robi en De Ridder. Eigen geluid en DJ-booth.","h1":"Kinderdisco boeken","in":["Alle voetjes van de vloer. Onze kinderdisco zit vol bekende kinderhits, dansjes en muziekspelletjes, met een presentator die de hele zaal meekrijgt.","Boek hem los voor een schoolfeest, sportclub of verjaardag, of laat hem aansluiten op een show van Robi en De Ridder. Geluid en DJ-booth nemen we zelf mee."],"faq":[["Hoe lang duurt een kinderdisco?","Een losse kinderdisco kan vanaf 1 uur. Na een show rekenen we vanaf anderhalf uur."],["Hoeveel ruimte is er nodig?","Een plek van 3 bij 4 meter voor ons is ideaal, met daarvoor genoeg ruimte om te dansen."]]},
-"de":{"pad":"kinderdisco","link":"Kinderdisco","title":"Kinderdisco buchen, einzeln oder nach der Show","desc":"Kinderdisco mit bekannten Hits, Tänzen und Musikspielen. Einzeln buchbar oder nach einer Show mit Robi und dem Ritter. Eigene Anlage und DJ-Pult inklusive.","h1":"Kinderdisco buchen","in":["Alle auf die Tanzfläche! Unsere Kinderdisco steckt voller bekannter Kinderhits, Tänze und Musikspiele, mit einem Moderator, der den ganzen Saal mitnimmt.","Buchen Sie sie einzeln für Schulfest, Sportverein oder Geburtstag, oder direkt im Anschluss an eine Show mit Robi und dem Ritter. Anlage und DJ-Pult bringen wir mit."],"faq":[["Wie lange dauert die Kinderdisco?","Einzeln ab 1 Stunde. Im Anschluss an eine Show planen wir ab anderthalb Stunden."],["Wie viel Platz wird gebraucht?","Für uns ist eine Fläche von 3 mal 4 Metern ideal, davor genug Platz zum Tanzen."]]},
-"en":{"pad":"kids-disco","link":"Kids' disco","title":"Book a kids' disco, on its own or after a show","desc":"A kids' disco with familiar hits, dances and music games. Book it on its own or straight after a Robi and The Knight show. Sound system and DJ booth included.","h1":"Book a kids' disco","in":["Everybody on the dance floor! Our kids' disco is packed with familiar hits, dances and music games, with a host who gets the whole room moving.","Book it on its own for a school party, sports club or birthday, or let it follow a show with Robi and The Knight. We bring the sound system and DJ booth."],"faq":[["How long does a kids' disco last?","On its own from 1 hour. After a show we plan from one and a half hours."],["How much space do you need?","An area of 3 by 4 metres is ideal for us, with enough room in front to dance."]]}},
-{"id":"school","img":"show-megakids.webp","shows":["31267-kids-show-de-robi-en-de-ridder-show","21147-de-mega-kids-party-show","29830-de-grote-sprookjesshow"],
-"nl":{"pad":"kindershow-school","link":"Kindershow op school","title":"Kindershow op school of BSO boeken","desc":"Boek een interactieve kindershow voor je basisschool of BSO: schoolfeest, afscheid, Kinderboekenweek of projectweek. 30 tot 45 minuten, zelf op te bouwen in de aula.","h1":"Kindershow op school boeken","in":["Een schoolfeest, het afscheid van een juf of gewoon een feestelijke start van het jaar: met Robi en De Ridder zit de hele aula rechtop. Kinderen helpen mee, zingen mee en bepalen hoe het verhaal loopt.","De show duurt 30 tot 45 minuten en past dus goed in een lesdag. We regelen de opbouw zelf en hebben alleen een stopcontact nodig."],"faq":[["Kunnen onder- en bovenbouw apart kijken?","Ja, we kunnen twee keer spelen en de grappen en het tempo aanpassen aan de leeftijd."],["Spelen jullie ook op internationale scholen?","Ja, we spelen in het Nederlands, Duits en Engels."]]},
-"de":{"pad":"kindershow-schule-kita","link":"Kindershow für Schule und Kita","title":"Kindershow für Schule und Kita buchen","desc":"Interaktive Kindershow für Grundschule und Kita: Sommerfest, Schulfest, Abschied oder Projektwoche. 30 bis 45 Minuten, schneller Aufbau, nur eine Steckdose nötig.","h1":"Kindershow für Schule und Kita buchen","in":["Schulfest, Abschied einer Lehrerin oder ein festlicher Start ins Jahr: Mit Robi und dem Ritter sitzt die ganze Aula gespannt da. Die Kinder helfen mit, singen mit und bestimmen, wie die Geschichte läuft.","Die Show dauert 30 bis 45 Minuten und passt gut in einen Schultag. Den Aufbau übernehmen wir, wir brauchen nur eine Steckdose."],"faq":[["Können jüngere und ältere Kinder getrennt zuschauen?","Ja, wir spielen auf Wunsch zweimal und passen Witze und Tempo dem Alter an."],["Kommen Sie auch über die Grenze?","Ja. Unser Studio liegt in Malden bei Nijmegen, nahe der Grenze bei Kleve. Wir spielen regelmäßig in Deutschland."]]},
-"en":{"pad":"school-show","link":"School show","title":"Kids' show for international and primary schools","desc":"Book an interactive kids' show in English for your primary or international school: school parties, farewells and theme weeks. 30 to 45 minutes, quick to set up.","h1":"Book a kids' show for your school","in":["A school party, a teacher's farewell or a festive start to the year: with Robi and The Knight the whole hall sits up. Children help out, sing along and shape how the story goes.","The show lasts 30 to 45 minutes, so it fits into a school day. We perform in English for international schools in the Netherlands, Belgium and Germany, and all we need is a power socket."],"faq":[["Can younger and older pupils watch separately?","Yes, we can play twice and adjust the jokes and pace to each age group."],["Is the whole show in English?","Yes, we perform complete shows in English, Dutch and German."]]}},
-{"id":"verjaardag","img":"show-robi-ridder.webp","shows":["21147-de-mega-kids-party-show","31267-kids-show-de-robi-en-de-ridder-show","28449-de-kinderdisco-voor-ieder-feest"],
-"nl":{"pad":"kinderfeestje","link":"Kinderfeestje","title":"Kindershow voor kinderfeestje of verjaardag","desc":"Boek Robi en De Ridder voor een kinderfeestje: een poppenshow bij jou thuis, in een zaaltje of in de tuin. Of bestel een persoonlijk felicitatiefilmpje van Robi.","h1":"Kindershow voor een kinderfeestje","in":["Eén middag niet zelf hoeven entertainen. Robi en De Ridder komen naar het feestje met een show waarin de jarige natuurlijk de hoofdrol krijgt.","We spelen in een huiskamer met genoeg ruimte, in een zaaltje of in de tuin. Is een show te groot voor jullie feestje? Dan maakt Robi een persoonlijk felicitatiefilmpje voor de jarige."],"faq":[["Wordt de jarige bij de show betrokken?","Ja. Geef de naam en leeftijd door en waar de jarige gek op is, dan verwerken we dat."],["Wat kost een felicitatiefilmpje?","Een persoonlijk filmpje van Robi kost € 25. Je kunt het los bestellen, zonder show."]]},
-"de":{"pad":"kindergeburtstag","link":"Kindergeburtstag","title":"Kindershow für den Kindergeburtstag buchen","desc":"Robi und der Ritter kommen zum Kindergeburtstag: Puppenshow zu Hause, im Saal oder im Garten. Oder bestellen Sie ein persönliches Glückwunschvideo von Robi.","h1":"Kindershow für den Kindergeburtstag","in":["Einen Nachmittag lang nicht selbst das Programm machen: Robi und der Ritter kommen zur Feier, und das Geburtstagskind spielt natürlich die Hauptrolle.","Wir spielen im Wohnzimmer mit genug Platz, in einem kleinen Saal oder im Garten. Ist eine Show zu groß für Ihre Feier? Dann macht Robi ein persönliches Glückwunschvideo."],"faq":[["Wird das Geburtstagskind einbezogen?","Ja. Nennen Sie uns Name, Alter und was das Kind besonders mag, dann bauen wir das ein."],["Was kostet ein Glückwunschvideo?","Ein persönliches Video von Robi kostet 25 €. Sie können es auch ohne Show bestellen."]]},
-"en":{"pad":"birthday-party","link":"Birthday party","title":"Kids' birthday party entertainment: puppet show","desc":"Book Robi and The Knight for a birthday party: a puppet show at home, in a hall or in the garden. Or order a personal birthday video from Robi.","h1":"Puppet show for a birthday party","in":["One afternoon without having to be the entertainer yourself. Robi and The Knight come to the party with a show in which the birthday child naturally gets the starring role.","We perform in a living room with enough space, a hall or the garden. Is a show too big for your party? Then Robi can record a personal birthday video."],"faq":[["Will the birthday child be involved?","Yes. Tell us their name, age and favourite things and we'll work them in."],["How much is a birthday video?","A personal video from Robi costs €25. You can order it without a show."]]}}
+ {
+  "id": "nrw",
+  "img": "live-podium.webp",
+  "shows": [
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "21147-de-mega-kids-party-show",
+   "28321-de-pipa-peuter-show",
+   "28448-voorstelling-aansluitende-kinderdisco"
+  ],
+  "de": {
+   "pad": "nrw",
+   "link": "Kindershow in NRW",
+   "title": "Kindershow in NRW buchen: Robi und der Ritter",
+   "desc": "Kindershow in NRW buchen: Robi und der Ritter kommen nach Dortmund, Essen, Köln, Düsseldorf, Münster und in ganz NRW. Für Kita, Schule, Stadtfest und Geburtstag.",
+   "h1": "Kindershow in ganz NRW buchen",
+   "in": [
+    "Sie müssen nirgendwo hinfahren: Robi und der Ritter kommen zu Ihnen. In die Kita, auf den Schulhof, zum Stadtfest, auf den Weihnachtsmarkt oder zum Kindergeburtstag, überall in Nordrhein-Westfalen.",
+    "Zwei Darsteller, eine freche Puppe, bekannte Kinderlieder und eine eigene Bühne. Komplett auf Deutsch. Wir brauchen nur eine Steckdose."
+   ],
+   "video": {
+    "h": "Hier waren wir schon",
+    "p": "Unter anderem in Dortmund, Leverkusen, Overath, Kleve und Kalkar. Schauen Sie selbst:",
+    "lijst": [
+     [
+      "22ksYka_m7M",
+      "Wunderland Kalkar"
+     ],
+     [
+      "s36lg49Cekw",
+      "Leverkusen"
+     ],
+     [
+      "tqgGhzy5dPo",
+      "Overath"
+     ],
+     [
+      "1wKusmTzJ0k",
+      "Haddorf"
+     ]
+    ]
+   },
+   "regio": {
+    "h": "Unser Spielgebiet: ganz NRW",
+    "p": "Ihr Ort steht nicht dabei? Kein Problem, wir spielen in ganz Nordrhein-Westfalen. Auf Anfrage kommen wir auch in andere Bundesländer.",
+    "lijst": [
+     [
+      "Ruhrgebiet",
+      "Dortmund, Essen, Bochum, Duisburg, Gelsenkirchen, Oberhausen, Hagen"
+     ],
+     [
+      "Niederrhein",
+      "Kleve, Kalkar, Emmerich, Goch, Wesel, Moers, Krefeld, Mönchengladbach"
+     ],
+     [
+      "Rheinland",
+      "Düsseldorf, Köln, Leverkusen, Bonn, Neuss, Aachen"
+     ],
+     [
+      "Münsterland",
+      "Münster, Bocholt, Borken, Rheine, Coesfeld"
+     ],
+     [
+      "Bergisches Land und Sauerland",
+      "Overath, Wuppertal, Solingen, Bergisch Gladbach, Arnsberg, Siegen"
+     ],
+     [
+      "Ostwestfalen-Lippe",
+      "Bielefeld, Gütersloh, Paderborn, Detmold, Minden"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Kommen Sie wirklich in ganz NRW?",
+     "Ja, vom Niederrhein bis nach Ostwestfalen. Auf Anfrage spielen wir auch außerhalb von NRW."
+    ],
+    [
+     "Woher kommen Sie?",
+     "Unser Studio ist in Malden in den Niederlanden, nicht weit von der Grenze bei Kleve."
+    ],
+    [
+     "Ist die Show auf Deutsch?",
+     "Ja, die ganze Show ist auf Deutsch, mit bekannten deutschen Kinderliedern."
+    ],
+    [
+     "Fallen Kosten für die Anfahrt an?",
+     "Die Anfahrt berücksichtigen wir direkt in Ihrem persönlichen Angebot. So wissen Sie vorher genau, was die Show kostet."
+    ],
+    [
+     "Wo können Sie auftreten?",
+     "In Kitas, Grundschulen, Gemeindesälen, Pflegeeinrichtungen, auf Campingplätzen, Stadtfesten und Weihnachtsmärkten. Drinnen und draußen."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "sinterklaas",
+  "img": "show-wachten-sint.webp",
+  "shows": [
+   "29460-de-wachten-op-sinterklaas-show",
+   "26290-een-groot-sinterklaasfeest-piet-en-vogel",
+   "22995-voorprogramma-de-taart-voor-sinterklaas"
+  ],
+  "nl": {
+   "pad": "sinterklaas",
+   "link": "Sinterklaasshow",
+   "title": "Sinterklaasshow boeken voor intocht, school of bedrijf",
+   "desc": "Boek een vrolijke Sinterklaasshow als voorprogramma voor de Sint. Bekende liedjes, dansjes en slapstick voor intochten, scholen en bedrijven. Vraag vrijblijvend aan.",
+   "h1": "Sinterklaasshow boeken",
+   "in": [
+    "De Sint is onderweg, de zaal zit vol en de spanning stijgt. Met onze Sinterklaasshows maken we van dat wachten juist het leukste deel van de middag. Kinderen zingen, dansen en lachen mee tot de goedheiligman binnenkomt.",
+    "We spelen bij intochten, op scholen, in winkelcentra en op Sinterklaasfeesten van bedrijven. Sinterklaas zelf zit niet in de show, dus die past precies vóór jullie eigen Sint."
+   ],
+   "faq": [
+    [
+     "Wanneer kunnen we het beste boeken?",
+     "Zo vroeg mogelijk. De weken tussen de intocht en 5 december zijn de drukste van het jaar."
+    ],
+    [
+     "Kan de show aansluiten op de komst van Sinterklaas?",
+     "Ja. Geef bij je aanvraag door hoe laat de Sint komt, dan stemmen we het einde van de show daarop af."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "nikolaus",
+   "link": "Nikolausshow",
+   "title": "Nikolausshow in NRW buchen: Kita, Schule, Verein",
+   "desc": "Fröhliche Nikolausshow für Kinder als Vorprogramm: bekannte Lieder, Tänze und Slapstick. Für Kitas, Schulen, Vereine und Firmenfeiern in ganz NRW.",
+   "h1": "Nikolausshow für Kinder buchen",
+   "in": [
+    "Der Nikolaus ist unterwegs, der Saal ist voll und die Spannung steigt. Mit unserer Show wird das Warten zum schönsten Teil des Nachmittags: Die Kinder singen, tanzen und lachen mit, bis der Nikolaus kommt.",
+    "Wir spielen in Kitas und Schulen, bei Vereinen, auf Märkten und bei Firmenfeiern. Der Nikolaus selbst ist nicht Teil der Show, sie passt also genau vor Ihren eigenen Nikolaus."
+   ],
+   "faq": [
+    [
+     "Wann sollten wir buchen?",
+     "Möglichst früh, denn die Wochen vor dem Nikolaustag sind für uns die vollsten des Jahres."
+    ],
+    [
+     "Lässt sich die Show auf die Ankunft des Nikolaus abstimmen?",
+     "Ja. Nennen Sie uns bei der Anfrage die Uhrzeit, dann passen wir das Ende der Show daran an."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "sinterklaas",
+   "link": "Sinterklaas show",
+   "title": "Book a Sinterklaas show for schools and events",
+   "desc": "A cheerful Sinterklaas show in English, Dutch or German: songs, dancing and slapstick while the children wait for Sinterklaas. For schools, companies and parades.",
+   "h1": "Book a Sinterklaas show",
+   "in": [
+    "Sinterklaas is on his way, the room is full and the excitement is building. Our show turns the waiting into the best part of the afternoon: children sing, dance and laugh along until he arrives.",
+    "We perform at schools, parades, shopping centres and company parties. We can play in English, so international schools and expat families can enjoy this Dutch tradition too. Sinterklaas himself is not part of the show, so it fits right before your own."
+   ],
+   "faq": [
+    [
+     "When should we book?",
+     "As early as you can. The weeks before 5 December are our busiest of the year."
+    ],
+    [
+     "Can the show lead into Sinterklaas arriving?",
+     "Yes. Tell us what time he arrives and we'll time the ending to match."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "carnaval",
+  "img": "show-carnaval.webp",
+  "shows": [
+   "23982-de-mega-carnaval-kids-party-show",
+   "kids-carnaval-disco-party-show"
+  ],
+  "nl": {
+   "pad": "carnaval",
+   "link": "Carnavalsshow",
+   "title": "Carnavalsshow voor kinderen boeken",
+   "desc": "Boek een kindercarnaval met Robi en De Ridder: een interactieve carnavalsshow of een kinderdisco van 1 tot 3 uur. Voor scholen, verenigingen en feesttenten.",
+   "h1": "Carnavalsshow voor kinderen boeken",
+   "in": [
+    "Verkleed, polonaise en iedereen doet mee. Robi en De Ridder maken van jullie kindercarnaval één groot feest met bekende carnavalsliedjes, dansjes en heel veel onzin.",
+    "Kies de show als hoogtepunt van de middag, of de Kids Carnaval Disco als je langer door wilt feesten. Geschikt voor scholen, carnavalsverenigingen, buurthuizen en feesttenten."
+   ],
+   "faq": [
+    [
+     "Wat is het verschil tussen de show en de disco?",
+     "De show duurt 30 tot 45 minuten en vertelt een verhaal. De Kids Carnaval Disco duurt 1 tot 3 uur en draait om dansen, liedjes en spelletjes."
+    ],
+    [
+     "Kunnen kinderen verkleed komen?",
+     "Graag zelfs. We betrekken de verkleedpartijen in de zaal graag bij de show."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "karneval",
+   "link": "Karnevalsshow",
+   "title": "Kinderkarneval in NRW: Show und Kinderdisco buchen",
+   "desc": "Kinderkarneval mit Robi und dem Ritter: interaktive Karnevalsshow oder Kinderdisco von 1 bis 3 Stunden. Für Kitas, Schulen und Karnevalsvereine in ganz NRW.",
+   "h1": "Karnevalsshow für Kinder buchen",
+   "in": [
+    "Kostüme, Polonaise und alle machen mit: Robi und der Ritter machen aus Ihrem Kinderkarneval ein richtiges Fest, mit bekannten Karnevalsliedern, Tänzen und jeder Menge Quatsch.",
+    "Wählen Sie die Show als Höhepunkt des Nachmittags oder die Kids Karneval Disco, wenn länger gefeiert werden soll. Geeignet für Kitas, Schulen, Karnevalsvereine und Festzelte."
+   ],
+   "faq": [
+    [
+     "Was ist der Unterschied zwischen Show und Disco?",
+     "Die Show dauert 30 bis 45 Minuten und erzählt eine Geschichte. Die Kids Karneval Disco dauert 1 bis 3 Stunden, mit Tanz, Liedern und Spielen."
+    ],
+    [
+     "Spielen Sie auf Deutsch?",
+     "Ja, die ganze Show gibt es auf Deutsch."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "carnival",
+   "link": "Carnival show",
+   "title": "Carnival show for kids: book Robi and The Knight",
+   "desc": "A kids' carnival party with Robi and The Knight: an interactive show or a disco of 1 to 3 hours. For schools, clubs and community events.",
+   "h1": "Book a carnival show for kids",
+   "in": [
+    "Fancy dress, a conga line and everybody joining in. Robi and The Knight turn your children's carnival into one big party with well-known songs, dances and plenty of nonsense.",
+    "Choose the show as the highlight of the afternoon, or the Kids Carnival Disco if you want the party to last longer. Great for schools, clubs and community centres."
+   ],
+   "faq": [
+    [
+     "What's the difference between the show and the disco?",
+     "The show lasts 30 to 45 minutes and tells a story. The Kids Carnival Disco runs for 1 to 3 hours of dancing, songs and games."
+    ],
+    [
+     "Should children dress up?",
+     "Please do! We love bringing the costumes in the room into the show."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "kerst",
+  "img": "show-kerst.webp",
+  "shows": [
+   "31854-kerst-kindertheatershow"
+  ],
+  "nl": {
+   "pad": "kerst",
+   "link": "Kerstshow",
+   "title": "Kerstshow voor kinderen boeken",
+   "desc": "Boek een interactieve kerstshow voor kinderen met Robi en De Ridder. Bekende kerstliedjes, dansjes en humor voor kerstmarkten, scholen en kerstfeesten.",
+   "h1": "Kerstshow voor kinderen boeken",
+   "in": [
+    "Wat zit er in de Geheimzinnige Kist? In onze kerstshow zoeken Robi en De Ridder het samen met de kinderen uit, met bekende kerstliedjes, dansjes en verrassingen.",
+    "De show is snel op te bouwen en speelt binnen én buiten. Daarom past hij goed op kerstmarkten, bij winkelcentra, op school en bij het kerstfeest van je bedrijf."
+   ],
+   "faq": [
+    [
+     "Kan de show meerdere keren op een dag?",
+     "Ja, op een kerstmarkt spelen we vaak liever twee keer dan één keer lang. Zet in je aanvraag welke tijden je wilt."
+    ],
+    [
+     "Kunnen jullie ook buiten in de winter spelen?",
+     "Ja, liefst op een droge en beschutte plek met een stopcontact in de buurt."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "weihnachten",
+   "link": "Weihnachtsshow",
+   "title": "Weihnachtsshow für Kinder in NRW buchen",
+   "desc": "Interaktive Weihnachtsshow mit Robi und dem Ritter: bekannte Lieder, Tänze und Humor. Für Weihnachtsmärkte, Kitas, Schulen und Firmenfeiern in ganz NRW.",
+   "h1": "Weihnachtsshow für Kinder buchen",
+   "in": [
+    "Was steckt in der geheimnisvollen Truhe? In unserer Weihnachtsshow finden Robi und der Ritter es gemeinsam mit den Kindern heraus, mit bekannten Weihnachtsliedern, Tänzen und Überraschungen.",
+    "Die Show ist schnell aufgebaut und spielt drinnen wie draußen. Damit passt sie gut auf Weihnachtsmärkte, in Einkaufszentren, in Schulen und zu Firmenfeiern."
+   ],
+   "faq": [
+    [
+     "Sind mehrere Auftritte am selben Tag möglich?",
+     "Ja. Auf Weihnachtsmärkten sind zwei kürzere Auftritte oft schöner als ein langer. Nennen Sie uns einfach Ihre Wunschzeiten."
+    ],
+    [
+     "Spielen Sie im Winter auch draußen?",
+     "Ja, am liebsten an einem trockenen, geschützten Platz mit Steckdose in der Nähe."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "christmas",
+   "link": "Christmas show",
+   "title": "Book a Christmas show for kids",
+   "desc": "An interactive Christmas show for children with Robi and The Knight: carols, dancing and laughs. For Christmas markets, schools and company parties.",
+   "h1": "Book a Christmas show for kids",
+   "in": [
+    "What's inside the Mysterious Chest? In our Christmas show, Robi and The Knight find out together with the children, with well-known Christmas songs, dances and surprises.",
+    "It sets up quickly and works indoors and outdoors, which makes it a good fit for Christmas markets, shopping centres, schools and company parties."
+   ],
+   "faq": [
+    [
+     "Can you perform more than once a day?",
+     "Yes. At Christmas markets two shorter shows often work better than one long one. Just tell us your preferred times."
+    ],
+    [
+     "Do you perform outdoors in winter?",
+     "Yes, ideally in a dry, sheltered spot with a power socket nearby."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "halloween",
+  "img": "show-halloween.webp",
+  "shows": [
+   "27083-halloween-het-grote-griezelfeest",
+   "31310-kids-show-het-grote-herfstfeest"
+  ],
+  "nl": {
+   "pad": "halloween",
+   "link": "Halloweenshow",
+   "title": "Halloweenshow en herfstshow voor kinderen boeken",
+   "desc": "Boek een Halloweenshow voor kinderen: niet eng, wel griezelig gezellig. Of kies het Grote Herfstfeest. Voor scholen, parken, dorpsfeesten en winkelcentra.",
+   "h1": "Halloweenshow voor kinderen boeken",
+   "in": [
+    "Griezelen mag, bang zijn hoeft niet. In Het Grote Griezelfeest lachen kinderen zich door de spanning heen met bekende enge kinderliedjes en een ridder die zelf het hardst schrikt.",
+    "Liever herfst zonder spoken? Dan is er Het Grote Herfstfeest. Beide shows spelen we op scholen, in parken, op dorpsfeesten en in winkelcentra."
+   ],
+   "faq": [
+    [
+     "Is de show geschikt voor jonge kinderen?",
+     "Ja, het blijft vrolijk. Voor de allerkleinsten raden we Het Grote Herfstfeest aan."
+    ],
+    [
+     "Kan er een disco achteraan?",
+     "Ja, je kunt bij je aanvraag een aansluitende kinderdisco aanvinken."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "halloween",
+   "link": "Halloweenshow",
+   "title": "Halloweenshow für Kinder in NRW buchen",
+   "desc": "Halloweenshow für Kinder: nicht gruselig, aber schaurig-schön. Oder das große Herbstfest. Für Schulen, Kitas, Freizeitparks und Stadtfeste in ganz NRW.",
+   "h1": "Halloweenshow für Kinder buchen",
+   "in": [
+    "Gruseln ja, Angst haben nein: Im großen Gruselfest lachen sich die Kinder durch die Spannung, mit bekannten Grusel-Kinderliedern und einem Ritter, der sich selbst am meisten erschreckt.",
+    "Lieber Herbst ohne Gespenster? Dann passt das große Herbstfest. Beide Shows spielen wir in Schulen, Kitas, Parks und auf Stadtfesten."
+   ],
+   "faq": [
+    [
+     "Ist die Show für kleine Kinder geeignet?",
+     "Ja, sie bleibt fröhlich. Für die Allerkleinsten empfehlen wir das große Herbstfest."
+    ],
+    [
+     "Ist danach eine Kinderdisco möglich?",
+     "Ja, die anschließende Kinderdisco können Sie bei der Anfrage einfach ankreuzen."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "halloween",
+   "link": "Halloween show",
+   "title": "Book a Halloween show for kids",
+   "desc": "A Halloween show for children that's spooky but never scary, plus an autumn show without ghosts. For schools, parks and local events.",
+   "h1": "Book a Halloween show for kids",
+   "in": [
+    "A little spooky, never scary. In our Halloween show children laugh their way through the suspense with well-known spooky songs and a knight who jumps higher than anyone.",
+    "Prefer autumn without the ghosts? Then choose The Big Autumn Party. We perform both at schools, parks, village events and shopping centres."
+   ],
+   "faq": [
+    [
+     "Is it suitable for young children?",
+     "Yes, the mood stays cheerful. For the very youngest we recommend The Big Autumn Party."
+    ],
+    [
+     "Can we add a disco afterwards?",
+     "Yes, just tick the kids' disco option in the request form."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "pasen",
+  "img": "show-pasen.webp",
+  "shows": [
+   "28621-pasen-het-geheim-van-de-paashaas"
+  ],
+  "nl": {
+   "pad": "pasen",
+   "link": "Paasshow",
+   "title": "Paasshow en lenteshow voor kinderen boeken",
+   "desc": "Boek een paasshow voor kinderen met Robi en De Ridder: ontdek het geheim van de Paashaas. Voor paasmarkten, scholen, campings en winkelcentra.",
+   "h1": "Paasshow voor kinderen boeken",
+   "in": [
+    "Wat is het geheim van de Paashaas? Robi denkt het te weten, De Ridder heeft geen idee en de kinderen moeten helpen. Een vrolijke lenteshow vol liedjes, dansjes en slapstick.",
+    "Leuk te combineren met eieren zoeken. We spelen de show op paasmarkten, scholen en campings en bij winkelcentra, de hele lente lang."
+   ],
+   "faq": [
+    [
+     "Kunnen we de show combineren met eieren zoeken?",
+     "Ja. Laat weten wat eerst komt, dan laten we de show daar mooi op aansluiten."
+    ],
+    [
+     "Spelen jullie ook na Pasen?",
+     "Zeker, als lenteshow past hij in het hele voorjaar."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "ostern",
+   "link": "Ostershow",
+   "title": "Ostershow und Frühlingsshow für Kinder in NRW",
+   "desc": "Ostershow für Kinder mit Robi und dem Ritter: Was ist das Geheimnis des Osterhasen? Für Ostermärkte, Kitas und Campingplätze in ganz NRW.",
+   "h1": "Ostershow für Kinder buchen",
+   "in": [
+    "Was ist das Geheimnis des Osterhasen? Robi glaubt es zu wissen, der Ritter hat keine Ahnung und die Kinder müssen helfen. Eine fröhliche Frühlingsshow voller Lieder, Tänze und Slapstick.",
+    "Sie passt wunderbar zur Eiersuche. Wir spielen auf Ostermärkten und Frühlingsfesten, in Kitas und Schulen und auf Campingplätzen."
+   ],
+   "faq": [
+    [
+     "Lässt sich die Show mit der Eiersuche verbinden?",
+     "Ja. Sagen Sie uns, was zuerst kommt, dann schließt die Show schön daran an."
+    ],
+    [
+     "Spielen Sie auch nach Ostern?",
+     "Gern, als Frühlingsshow passt sie in die ganze Saison."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "easter",
+   "link": "Easter show",
+   "title": "Book an Easter show for kids",
+   "desc": "An Easter show for children with Robi and The Knight: what is the Easter Bunny's secret? For Easter markets, schools, campsites and spring events.",
+   "h1": "Book an Easter show for kids",
+   "in": [
+    "What is the Easter Bunny's secret? Robi thinks he knows, The Knight hasn't a clue and the children have to help. A cheerful spring show full of songs, dancing and slapstick.",
+    "It pairs nicely with an egg hunt. We perform at Easter markets, schools, campsites and shopping centres, all spring long."
+   ],
+   "faq": [
+    [
+     "Can we combine it with an egg hunt?",
+     "Yes. Tell us which comes first and we'll make the show lead in or follow on."
+    ],
+    [
+     "Do you also perform after Easter?",
+     "Yes, it works as a spring show for the whole season."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "zomer",
+  "img": "show-zomer.webp",
+  "shows": [
+   "24820-de-giga-zomershow",
+   "31267-kids-show-de-robi-en-de-ridder-show"
+  ],
+  "nl": {
+   "pad": "zomershow",
+   "link": "Zomershow en camping",
+   "title": "Kindershow voor camping en zomerfeest boeken",
+   "desc": "Boek een zomerse kindershow als animatie op de camping, bij een zomerweek of buitenfeest. Twee acteurs, eigen decor en alleen een stopcontact nodig.",
+   "h1": "Kindershow voor camping en zomerfeest",
+   "in": [
+    "Zon, muziek en een ridder met een bloemenkrans. De Giga Zomershow brengt kinderen en ouders op het veld bij elkaar, zonder dat je er als organisator omkijken naar hebt.",
+    "We bouwen zelf op, binnen of buiten. Ideaal als avondprogramma op de camping, als start van een speelweek of als publiekstrekker op een zomerfeest."
+   ],
+   "faq": [
+    [
+     "Wat als het regent?",
+     "Dan spelen we graag binnen of onder een overkapping. Bespreek een droge plek vooraf met ons."
+    ],
+    [
+     "Spelen jullie ook voor Duitse en Engelse gasten?",
+     "Ja, we spelen in het Nederlands, Duits en Engels. Handig op een camping met internationale gasten."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "sommershow",
+   "link": "Sommershow und Camping",
+   "title": "Kindershow für Sommerfest und Campingplatz in NRW",
+   "desc": "Kindershow für Campingplatz, Sommerfest und Ferienprogramm in ganz NRW. Zwei Darsteller, eigene Bühne, nur eine Steckdose nötig. Jetzt anfragen.",
+   "h1": "Kindershow für Campingplatz und Sommerfest",
+   "in": [
+    "Sonne, Musik und ein Ritter mit Blumenkette: Die Giga-Sommershow bringt Kinder und Eltern auf der Wiese zusammen, ohne dass Sie sich um viel kümmern müssen.",
+    "Wir bauen selbst auf, drinnen oder draußen. Ideal als Abendprogramm auf dem Campingplatz, zum Start der Ferienspiele oder als Publikumsmagnet beim Sommerfest."
+   ],
+   "faq": [
+    [
+     "Was passiert bei Regen?",
+     "Dann spielen wir gern drinnen oder unter einem Dach. Sprechen Sie vorab einen trockenen Platz mit uns ab."
+    ],
+    [
+     "Spielen Sie auch für niederländische Gäste?",
+     "Ja, wir spielen auf Deutsch, Niederländisch und Englisch."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "summer-show",
+   "link": "Summer and campsite show",
+   "title": "Kids' show for campsites and summer events",
+   "desc": "Book a summer kids' show for your campsite, holiday park or outdoor event. Two performers, own set, and all we need is a power socket.",
+   "h1": "Kids' show for campsites and summer events",
+   "in": [
+    "Sunshine, music and a knight in a flower garland. The Giga Summer Show brings children and parents together on the field, with very little for you to organise.",
+    "We set everything up ourselves, indoors or outdoors. Ideal as an evening programme on a campsite, to open a holiday week, or as a crowd-puller at a summer fair."
+   ],
+   "faq": [
+    [
+     "What if it rains?",
+     "We're happy to play indoors or under cover. Let's agree a dry spot beforehand."
+    ],
+    [
+     "Which languages do you perform in?",
+     "English, Dutch and German, which is handy for international guests."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "peuter",
+  "img": "show-pipa.webp",
+  "shows": [
+   "28321-de-pipa-peuter-show",
+   "29830-de-grote-sprookjesshow"
+  ],
+  "nl": {
+   "pad": "peutershow",
+   "link": "Peutershow",
+   "title": "Peutershow voor kinderopvang en peuterspeelzaal",
+   "desc": "Boek een korte peutershow van 15 tot 20 minuten voor kinderopvang, peuterspeelzaal of een openbaar feest. Bekende liedjes, veel bewegen en rustig tempo.",
+   "h1": "Peutershow boeken voor de kinderopvang",
+   "in": [
+    "Peuters hebben een ander tempo. Daarom duurt De Pipa Peuter Show maar 15 tot 20 minuten, met bekende liedjes, veel herhaling en vooral veel bewegen.",
+    "We komen naar kinderdagverblijven, peuterspeelzalen en feesten voor jonge gezinnen. Ook leuk als ouders erbij zijn, bijvoorbeeld bij een open dag of zomerfeest."
+   ],
+   "faq": [
+    [
+     "Is een pratende pop niet spannend voor peuters?",
+     "Robi houdt rekening met de groep. We beginnen rustig en laten kinderen zelf bepalen hoe dichtbij ze komen."
+    ],
+    [
+     "Kunnen jullie voor meerdere groepen spelen?",
+     "Ja, vaak zijn twee korte shows na elkaar fijner dan één volle zaal. Zet het erbij in je aanvraag."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "kleinkindshow",
+   "link": "Kleinkindshow",
+   "title": "Kleinkindshow für Kita und Krippe in NRW buchen",
+   "desc": "Kurze Show für Kleinkinder: 15 bis 20 Minuten mit bekannten Liedern und viel Bewegung. Für Kitas, Krippen und Familienfeste in ganz NRW.",
+   "h1": "Kleinkindshow für die Kita buchen",
+   "in": [
+    "Kleinkinder haben ihr eigenes Tempo. Deshalb dauert unsere Kleinkindshow nur 15 bis 20 Minuten, mit bekannten Liedern, viel Wiederholung und vor allem viel Bewegung.",
+    "Wir kommen in Kitas und Krippen und zu Festen für junge Familien. Auch schön, wenn die Eltern dabei sind, etwa beim Tag der offenen Tür oder beim Sommerfest."
+   ],
+   "faq": [
+    [
+     "Ist eine sprechende Puppe nicht unheimlich für die Kleinen?",
+     "Robi nimmt Rücksicht auf die Gruppe. Wir beginnen ruhig, und die Kinder entscheiden selbst, wie nah sie kommen."
+    ],
+    [
+     "Können Sie für mehrere Gruppen spielen?",
+     "Ja, zwei kurze Shows nacheinander sind oft angenehmer als ein voller Raum. Schreiben Sie es einfach in die Anfrage."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "toddler-show",
+   "link": "Toddler show",
+   "title": "Toddler show for nurseries and playgroups",
+   "desc": "Book a short toddler show of 15 to 20 minutes for your nursery, playgroup or family event. Familiar songs, lots of movement, a gentle pace.",
+   "h1": "Book a toddler show for your nursery",
+   "in": [
+    "Toddlers have their own pace. That's why this show lasts just 15 to 20 minutes, with familiar songs, plenty of repetition and above all lots of movement.",
+    "We visit nurseries, playgroups and events for young families, in English, Dutch or German. It's lovely with parents there too, for instance at an open day or summer party."
+   ],
+   "faq": [
+    [
+     "Isn't a talking puppet scary for toddlers?",
+     "Robi adapts to the group. We start gently and let the children decide how close they come."
+    ],
+    [
+     "Can you perform for several groups?",
+     "Yes, two short shows in a row often work better than one packed room. Just mention it in your request."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "disco",
+  "img": "kinderdisco.webp",
+  "shows": [
+   "28449-de-kinderdisco-voor-ieder-feest",
+   "28448-voorstelling-aansluitende-kinderdisco",
+   "kids-carnaval-disco-party-show"
+  ],
+  "nl": {
+   "pad": "kinderdisco",
+   "link": "Kinderdisco",
+   "title": "Kinderdisco boeken, los of na een show",
+   "desc": "Boek een kinderdisco met bekende hits, dansjes en muziekspelletjes. Los te boeken of als afsluiter na een show van Robi en De Ridder. Eigen geluid en DJ-booth.",
+   "h1": "Kinderdisco boeken",
+   "in": [
+    "Alle voetjes van de vloer. Onze kinderdisco zit vol bekende kinderhits, dansjes en muziekspelletjes, met een presentator die de hele zaal meekrijgt.",
+    "Boek hem los voor een schoolfeest, sportclub of verjaardag, of laat hem aansluiten op een show van Robi en De Ridder. Geluid en DJ-booth nemen we zelf mee."
+   ],
+   "faq": [
+    [
+     "Hoe lang duurt een kinderdisco?",
+     "Een losse kinderdisco kan vanaf 1 uur. Na een show rekenen we vanaf anderhalf uur."
+    ],
+    [
+     "Hoeveel ruimte is er nodig?",
+     "Een plek van 3 bij 4 meter voor ons is ideaal, met daarvoor genoeg ruimte om te dansen."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "kinderdisco",
+   "link": "Kinderdisco",
+   "title": "Kinderdisco in NRW buchen, einzeln oder mit Show",
+   "desc": "Kinderdisco mit bekannten Hits, Tänzen und Musikspielen in ganz NRW. Einzeln oder nach einer Show buchbar. Eigene Anlage und DJ-Pult inklusive.",
+   "h1": "Kinderdisco buchen",
+   "in": [
+    "Alle auf die Tanzfläche! Unsere Kinderdisco steckt voller bekannter Kinderhits, Tänze und Musikspiele, mit einem Moderator, der den ganzen Saal mitnimmt.",
+    "Buchen Sie sie einzeln für Schulfest, Sportverein oder Geburtstag, oder direkt im Anschluss an eine Show mit Robi und dem Ritter. Anlage und DJ-Pult bringen wir mit."
+   ],
+   "faq": [
+    [
+     "Wie lange dauert die Kinderdisco?",
+     "Einzeln ab 1 Stunde. Im Anschluss an eine Show planen wir ab anderthalb Stunden."
+    ],
+    [
+     "Wie viel Platz wird gebraucht?",
+     "Für uns ist eine Fläche von 3 mal 4 Metern ideal, davor genug Platz zum Tanzen."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "kids-disco",
+   "link": "Kids' disco",
+   "title": "Book a kids' disco, on its own or after a show",
+   "desc": "A kids' disco with familiar hits, dances and music games. Book it on its own or straight after a Robi and The Knight show. Sound system and DJ booth included.",
+   "h1": "Book a kids' disco",
+   "in": [
+    "Everybody on the dance floor! Our kids' disco is packed with familiar hits, dances and music games, with a host who gets the whole room moving.",
+    "Book it on its own for a school party, sports club or birthday, or let it follow a show with Robi and The Knight. We bring the sound system and DJ booth."
+   ],
+   "faq": [
+    [
+     "How long does a kids' disco last?",
+     "On its own from 1 hour. After a show we plan from one and a half hours."
+    ],
+    [
+     "How much space do you need?",
+     "An area of 3 by 4 metres is ideal for us, with enough room in front to dance."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "school",
+  "img": "show-megakids.webp",
+  "shows": [
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "21147-de-mega-kids-party-show",
+   "29830-de-grote-sprookjesshow"
+  ],
+  "nl": {
+   "pad": "kindershow-school",
+   "link": "Kindershow op school",
+   "title": "Kindershow op school of BSO boeken",
+   "desc": "Boek een interactieve kindershow voor je basisschool of BSO: schoolfeest, afscheid, Kinderboekenweek of projectweek. 30 tot 45 minuten, zelf op te bouwen in de aula.",
+   "h1": "Kindershow op school boeken",
+   "in": [
+    "Een schoolfeest, het afscheid van een juf of gewoon een feestelijke start van het jaar: met Robi en De Ridder zit de hele aula rechtop. Kinderen helpen mee, zingen mee en bepalen hoe het verhaal loopt.",
+    "De show duurt 30 tot 45 minuten en past dus goed in een lesdag. We regelen de opbouw zelf en hebben alleen een stopcontact nodig."
+   ],
+   "faq": [
+    [
+     "Kunnen onder- en bovenbouw apart kijken?",
+     "Ja, we kunnen twee keer spelen en de grappen en het tempo aanpassen aan de leeftijd."
+    ],
+    [
+     "Spelen jullie ook op internationale scholen?",
+     "Ja, we spelen in het Nederlands, Duits en Engels."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "kindershow-schule-kita",
+   "link": "Kindershow für Schule und Kita",
+   "title": "Kindershow für Schule und Kita in NRW buchen",
+   "desc": "Interaktive Kindershow für Grundschule und Kita in ganz NRW: Sommerfest, Schulfest oder Projektwoche. 30 bis 45 Minuten, nur eine Steckdose nötig.",
+   "h1": "Kindershow für Schule und Kita buchen",
+   "in": [
+    "Schulfest, Abschied einer Lehrerin oder ein festlicher Start ins Jahr: Mit Robi und dem Ritter sitzt die ganze Aula gespannt da. Die Kinder helfen mit, singen mit und bestimmen, wie die Geschichte läuft.",
+    "Die Show dauert 30 bis 45 Minuten und passt gut in einen Schultag. Den Aufbau übernehmen wir, wir brauchen nur eine Steckdose."
+   ],
+   "faq": [
+    [
+     "Können jüngere und ältere Kinder getrennt zuschauen?",
+     "Ja, wir spielen auf Wunsch zweimal und passen Witze und Tempo dem Alter an."
+    ],
+    [
+     "Kommen Sie auch über die Grenze?",
+     "Ja. Unser Studio liegt in Malden bei Nijmegen, nahe der Grenze bei Kleve. Wir spielen regelmäßig in Deutschland."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "school-show",
+   "link": "School show",
+   "title": "Kids' show for international and primary schools",
+   "desc": "Book an interactive kids' show in English for your primary or international school: school parties, farewells and theme weeks. 30 to 45 minutes, quick to set up.",
+   "h1": "Book a kids' show for your school",
+   "in": [
+    "A school party, a teacher's farewell or a festive start to the year: with Robi and The Knight the whole hall sits up. Children help out, sing along and shape how the story goes.",
+    "The show lasts 30 to 45 minutes, so it fits into a school day. We perform in English for international schools in the Netherlands, Belgium and Germany, and all we need is a power socket."
+   ],
+   "faq": [
+    [
+     "Can younger and older pupils watch separately?",
+     "Yes, we can play twice and adjust the jokes and pace to each age group."
+    ],
+    [
+     "Is the whole show in English?",
+     "Yes, we perform complete shows in English, Dutch and German."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "verjaardag",
+  "img": "show-robi-ridder.webp",
+  "shows": [
+   "21147-de-mega-kids-party-show",
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "28449-de-kinderdisco-voor-ieder-feest"
+  ],
+  "nl": {
+   "pad": "kinderfeestje",
+   "link": "Kinderfeestje",
+   "title": "Kindershow voor kinderfeestje of verjaardag",
+   "desc": "Boek Robi en De Ridder voor een kinderfeestje: een poppenshow bij jou thuis, in een zaaltje of in de tuin. Of bestel een persoonlijk felicitatiefilmpje van Robi.",
+   "h1": "Kindershow voor een kinderfeestje",
+   "in": [
+    "Eén middag niet zelf hoeven entertainen. Robi en De Ridder komen naar het feestje met een show waarin de jarige natuurlijk de hoofdrol krijgt.",
+    "We spelen in een huiskamer met genoeg ruimte, in een zaaltje of in de tuin. Is een show te groot voor jullie feestje? Dan maakt Robi een persoonlijk felicitatiefilmpje voor de jarige."
+   ],
+   "faq": [
+    [
+     "Wordt de jarige bij de show betrokken?",
+     "Ja. Geef de naam en leeftijd door en waar de jarige gek op is, dan verwerken we dat."
+    ],
+    [
+     "Wat kost een felicitatiefilmpje?",
+     "Een persoonlijk filmpje van Robi kost € 25. Je kunt het los bestellen, zonder show."
+    ]
+   ]
+  },
+  "de": {
+   "pad": "kindergeburtstag",
+   "link": "Kindergeburtstag",
+   "title": "Kindershow für Kindergeburtstag in NRW buchen",
+   "desc": "Robi und der Ritter kommen in ganz NRW zum Kindergeburtstag: Puppenshow zu Hause, im Saal oder im Garten. Oder bestellen Sie ein Glückwunschvideo.",
+   "h1": "Kindershow für den Kindergeburtstag",
+   "in": [
+    "Einen Nachmittag lang nicht selbst das Programm machen: Robi und der Ritter kommen zur Feier, und das Geburtstagskind spielt natürlich die Hauptrolle.",
+    "Wir spielen im Wohnzimmer mit genug Platz, in einem kleinen Saal oder im Garten. Ist eine Show zu groß für Ihre Feier? Dann macht Robi ein persönliches Glückwunschvideo."
+   ],
+   "faq": [
+    [
+     "Wird das Geburtstagskind einbezogen?",
+     "Ja. Nennen Sie uns Name, Alter und was das Kind besonders mag, dann bauen wir das ein."
+    ],
+    [
+     "Was kostet ein Glückwunschvideo?",
+     "Ein persönliches Video von Robi kostet 25 €. Sie können es auch ohne Show bestellen."
+    ]
+   ]
+  },
+  "en": {
+   "pad": "birthday-party",
+   "link": "Birthday party",
+   "title": "Kids' birthday party entertainment: puppet show",
+   "desc": "Book Robi and The Knight for a birthday party: a puppet show at home, in a hall or in the garden. Or order a personal birthday video from Robi.",
+   "h1": "Puppet show for a birthday party",
+   "in": [
+    "One afternoon without having to be the entertainer yourself. Robi and The Knight come to the party with a show in which the birthday child naturally gets the starring role.",
+    "We perform in a living room with enough space, a hall or the garden. Is a show too big for your party? Then Robi can record a personal birthday video."
+   ],
+   "faq": [
+    [
+     "Will the birthday child be involved?",
+     "Yes. Tell us their name, age and favourite things and we'll work them in."
+    ],
+    [
+     "How much is a birthday video?",
+     "A personal video from Robi costs €25. You can order it without a show."
+    ]
+   ]
+  }
+ }
 ]

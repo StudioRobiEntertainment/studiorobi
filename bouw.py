@@ -4,6 +4,7 @@ Bron: index.html (Nederlands + vertalingen) en themas.json. Draai dit na elke wi
 import json, re, os, html
 B = 'https://www.studiorobi.nl'
 L = ('nl', 'de', 'en')
+LT = lambda x: [l for l in L if l in x]  # een thema mag ook maar in één taal bestaan
 s = open('index.html', encoding='utf8').read()
 i = s.index('const T = ') + 10
 T, _n = json.JSONDecoder().raw_decode(s[i:])
@@ -22,7 +23,7 @@ assert len(SHOWS) == 16, len(SHOWS)
 
 HOME = {
  'nl': ('Kindershow boeken? Robi en De Ridder | Studio Robi Entertainment', 'Kindershow boeken? Robi en De Ridder brengen poppenspel, muziek en slapstick naar school, camping, festival of kinderfeest. In NL, België en Duitsland. Vraag vrijblijvend aan.'),
- 'de': ('Kindershow buchen: Robi und der Ritter | Studio Robi Entertainment', 'Kindershow buchen? Robi und der Ritter bringen Puppenspiel, Musik und Slapstick in Kita, Schule, auf Campingplatz und Stadtfest. In NRW und Umgebung, auf Deutsch. Jetzt anfragen.'),
+ 'de': ('Robi und der Ritter: Kindershows in ganz NRW | Studio Robi', 'Kindershow buchen? Robi und der Ritter bringen Puppenspiel, Musik und Slapstick in Kita, Schule, auf Campingplatz und Stadtfest. In ganz NRW, auf Deutsch. Jetzt anfragen.'),
  'en': ('Book a kids’ show: Robi and The Knight | Studio Robi Entertainment', 'Looking for a kids’ show? Robi and The Knight bring puppetry, music and slapstick to schools, campsites, festivals and parties, in English, Dutch or German. Ask for a quote.')}
 OG = {'nl': 'nl_NL', 'de': 'de_DE', 'en': 'en_GB'}
 W = {
@@ -32,7 +33,7 @@ W = {
    prijs=['Wat kost een kindershow?', 'De prijs hangt af van de show, de duur, de datum en de plaats. Je krijgt een vrijblijvend voorstel op maat.'], score='Organisatoren geven ons gemiddeld een 9,6 (27 recensies)', rec='Lees de recensies'),
  'de': dict(per='Shows nach Anlass', cta='Unverbindlich anfragen', alle='Alle Shows ansehen', kies='Diese Shows passen dazu', vraag='Diese Show anfragen', hoe='So einfach buchen Sie', prak='Praktisches', faq='Häufige Fragen', ook='Das könnte auch passen', home='Startseite', act='2 Darsteller', bel='Anrufen oder WhatsApp',
    stap=['Füllen Sie das Anfrageformular mit Datum, Ort und Anlass aus.', 'Sie erhalten ein persönliches Angebot von Luuk oder Niek.', 'Wir kommen pünktlich, bauen auf und spielen. Sie genießen mit.'],
-   pr=['Drinnen und draußen aufbaubar, mit eigener Bühne', 'Eine Steckdose genügt', 'Die Tonanlage können Sie bei der Anfrage dazuwählen', 'Buchbar in Deutschland, den Niederlanden und Belgien', 'Shows auf Deutsch, Niederländisch und Englisch'],
+   pr=['Drinnen und draußen aufbaubar, mit eigener Bühne', 'Eine Steckdose genügt', 'Die Tonanlage können Sie bei der Anfrage dazuwählen', 'Buchbar in ganz NRW, auf Anfrage auch weiter, sowie in den Niederlanden und Belgien', 'Shows auf Deutsch, Niederländisch und Englisch'],
    prijs=['Was kostet eine Kindershow?', 'Der Preis hängt von Show, Dauer, Datum und Ort ab. Sie erhalten ein unverbindliches, persönliches Angebot.'], score='Veranstalter geben uns im Schnitt 9,6 von 10 (27 Bewertungen)', rec='Bewertungen lesen'),
  'en': dict(per='Shows by occasion', cta='Request a quote', alle='See all shows', kies='Shows that fit', vraag='Request this show', hoe='How booking works', prak='Good to know', faq='Frequently asked questions', ook='You may also like', home='Home', act='2 performers', bel='Call or WhatsApp',
    stap=['Fill in the request form with your date, location and type of event.', 'You get a personal proposal from Luuk or Niek.', 'We arrive on time, set up and perform. You enjoy the show.'],
@@ -47,10 +48,10 @@ def tussen(d, naam, inhoud):
     assert d.count(a) == 1 and d.count(z) == 1, naam
     return d[:d.index(a) + len(a)] + inhoud + d[d.index(z):]
 def alts(urls):
-    return ''.join(f'<link rel="alternate" hreflang="{l}" href="{B}{u}">\n' for l, u in urls.items()) + f'<link rel="alternate" hreflang="x-default" href="{B}{urls["nl"]}">\n'
+    return ''.join(f'<link rel="alternate" hreflang="{l}" href="{B}{u}">\n' for l, u in urls.items()) + f'<link rel="alternate" hreflang="x-default" href="{B}{urls.get("nl") or list(urls.values())[0]}">\n'
 BEDRIJF = {"@context": "https://schema.org", "@type": "EntertainmentBusiness", "@id": B + "/#studio", "name": "Studio Robi Entertainment", "url": B + "/", "image": B + "/img/delen-robi.jpg", "logo": B + "/img/apple-touch-icon.png",
   "telephone": "+31631973198", "email": "entertainment@studiorobi.nl", "address": {"@type": "PostalAddress", "streetAddress": "Ambachtsweg 17", "postalCode": "6581 AX", "addressLocality": "Malden", "addressRegion": "Gelderland", "addressCountry": "NL"},
-  "areaServed": [{"@type": "Country", "name": n} for n in ("Nederland", "België", "Deutschland")], "knowsLanguage": ["nl", "de", "en"],
+  "areaServed": [{"@type": "Country", "name": n} for n in ("Nederland", "België", "Deutschland")] + [{"@type": "State", "name": "Nordrhein-Westfalen"}], "knowsLanguage": ["nl", "de", "en"],
   "sameAs": ["https://www.instagram.com/studio_robi/", "https://www.facebook.com/robienpico", "https://www.youtube.com/@StudioRobi", "https://www.tiktok.com/@studiorobi", "https://www.instagram.com/studiorobi_deutsch/", "https://www.youtube.com/@StudioRobiDeutsch"]}
 ld = lambda o: '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
 homes = dict(pre)
@@ -58,7 +59,7 @@ def seo(l): return '\n<link rel="canonical" href="' + B + pre[l] + '">\n' + alts
 def kaarten(l):
     return ''.join(f'<article class="show"><h3>{e(t(l, x["t"]))}</h3><p>{e(t(l, x["x"]))}</p></article>' for x in SHOWS.values())
 def themalinks(l):
-    return '\n    <nav class="foot-themes" aria-label="' + W[l]['per'] + '"><b>' + W[l]['per'] + '</b>' + ''.join(f'<a href="{B}{pre[l]}{x[l]["pad"]}/">{e(x[l]["link"])}</a>' for x in TH) + '</nav>\n    '
+    return '\n    <nav class="foot-themes" aria-label="' + W[l]['per'] + '"><b>' + W[l]['per'] + '</b>' + ''.join(f'<a href="{B}{pre[l]}{x[l]["pad"]}/">{e(x[l]["link"])}</a>' for x in TH if l in x) + '</nav>\n    '
 
 def home(l):
     ti, de = HOME[l]
@@ -107,11 +108,13 @@ section{padding:52px 0 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20p
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:10px 0 2px;color:var(--soft)}
 .sl{background:var(--sun);border-radius:24px;padding:34px;margin-top:56px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}.sl h2{margin:0}.sl .k{background:var(--deep);color:#fff;box-shadow:none}.sl a:not(.k){color:var(--ink);font-weight:700}
 .oo{display:flex;flex-wrap:wrap;gap:10px}.oo a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
+.on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
+.vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
 footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
-@media(max-width:760px){.he .w,.tw{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
+@media(max-width:760px){.vi{grid-template-columns:1fr 1fr}.he .w,.tw{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
 </style>'''
 def thema(x, l):
-    d, w = x[l], W[l]; url = pre[l] + d['pad'] + '/'; urls = {k: pre[k] + x[k]['pad'] + '/' for k in L}
+    d, w = x[l], W[l]; url = pre[l] + d['pad'] + '/'; urls = {k: pre[k] + x[k]['pad'] + '/' for k in LT(x)}
     link = lambda show='': ('/?lang=nl' + ('&show=' + show if show else '') if l == 'nl' else '/' + l + '/' + ('?show=' + show if show else ''))
     faq = d['faq'] + [w['prijs']]
     kaart = ''
@@ -119,9 +122,14 @@ def thema(x, l):
         y = SHOWS[sid]
         meta = t(l, y['d']) + ('' if y['solo'] else ' · ' + w['act'])
         kaart += f'<article class="c"><img src="/img/{y["img"]}" alt="{e(t(l, y["t"]))}" width="600" height="400" loading="lazy"><div><h3>{e(t(l, y["t"]))}</h3><small>{e(meta)}</small><p>{e(t(l, y["x"]))}</p><a href="{link(sid)}#contact" rel="nofollow">{w["vraag"]} →</a></div></article>'
+    extra = ''
+    if 'regio' in d:
+        q = d['regio']; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
+    if 'video' in d:
+        q = d['video']; extra += f'<section><h2>{e(q["h"])}</h2><p class="on" style="margin-top:0">{e(q["p"])}</p><div class="vi">' + ''.join(f'<a href="https://www.youtube.com/shorts/{a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="360" height="640" loading="lazy"><b>▶ {e(z)}</b></a>' for a, z in q['lijst']) + '</div></section>'
     kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": w['home'], "item": B + pre[l]}, {"@type": "ListItem", "position": 2, "name": d['link'], "item": B + url}]}
     dienst = {"@context": "https://schema.org", "@type": "Service", "name": d['h1'], "description": d['desc'], "url": B + url, "image": f"{B}/img/{x['img']}", "provider": {"@id": B + "/#studio", "@type": "EntertainmentBusiness", "name": "Studio Robi Entertainment", "url": B + "/", "telephone": "+31631973198"}, "areaServed": BEDRIJF['areaServed']}
-    taal = ''.join(f'<a href="{urls[k]}" hreflang="{k}" lang="{k}"{" aria-current=page" if k == l else ""}>{k.upper()}</a>' for k in L)
+    taal = ''.join(f'<a href="{urls.get(k) or ("/?lang=nl" if k == "nl" else pre[k])}" hreflang="{k}" lang="{k}"{" aria-current=page" if k == l else ""}>{k.upper()}</a>' for k in L)
     return f'''<!doctype html>
 <html lang="{l}">
 <head>
@@ -150,10 +158,10 @@ def thema(x, l):
 <img src="/img/{x['img']}" alt="{e(d['h1'])}: Robi {e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" width="1200" height="800" fetchpriority="high"></div></div>
 <div class="w">
 <section><h2>{w['kies']}</h2><div class="g">{kaart}</div></section>
-<section class="tw"><div><h2>{w['hoe']}</h2><ol>{''.join(f'<li>{e(p)}</li>' for p in w['stap'])}</ol></div><div><h2>{w['prak']}</h2><ul>{''.join(f'<li>{e(p)}</li>' for p in w['pr'])}</ul></div></section>
+{extra}<section class="tw"><div><h2>{w['hoe']}</h2><ol>{''.join(f'<li>{e(p)}</li>' for p in w['stap'])}</ol></div><div><h2>{w['prak']}</h2><ul>{''.join(f'<li>{e(p)}</li>' for p in w['pr'])}</ul></div></section>
 <section><h2>{w['faq']}</h2>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in faq)}</section>
 <div class="sl"><h2>{e(d['h1'])}?</h2><div><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><p style="margin:12px 0 0">{w['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
-<section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x)}</div></section>
+<section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x and l in y)}</div></section>
 </div>
 </main>
 <footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a></div></footer>
@@ -162,7 +170,7 @@ def thema(x, l):
 '''
 echt = set()
 for x in TH:
-    for l in L:
+    for l in LT(x):
         p = pre[l][1:] + x[l]['pad']; echt.add(p); schrijf(p + '/index.html', thema(x, l))
 
 # doorstuurpagina's: korte links van het menu en adressen van de vorige website
@@ -207,9 +215,9 @@ for k, v in OT.items():
 regel = lambda u, urls: f'  <url>\n    <loc>{B}{u}</loc>\n' + ''.join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{B}{v}"/>\n' for l, v in urls.items()) + '  </url>\n'
 kaart = ''.join(regel(u, homes) for u in homes.values())
 for x in TH:
-    urls = {l: pre[l] + x[l]['pad'] + '/' for l in L}; kaart += ''.join(regel(u, urls) for u in urls.values())
+    urls = {l: pre[l] + x[l]['pad'] + '/' for l in LT(x)}; kaart += ''.join(regel(u, urls) for u in urls.values())
 schrijf('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + kaart + '</urlset>\n')
 n4 = open('404.html', encoding='utf8').read()
 n4 = n4.replace('location.replace("/?lang=" + l + (s ? "#" + s : ""));', 'location.replace((l === "nl" ? "/?lang=nl" : "/" + l + "/") + (s ? "#" + s : ""));').replace('/?lang=de"', '/de/"').replace('/?lang=en"', '/en/"')
 schrijf('404.html', n4)
-print('klaar:', len(TH) * 3, 'themapagina\'s')
+print('klaar:', len(echt), 'themapagina\'s')

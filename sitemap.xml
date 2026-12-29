@@ -19,6 +19,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/de/nrw/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/nrw/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/sinterklaas/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/sinterklaas/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/nikolaus/"/>
