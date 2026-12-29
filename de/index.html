@@ -806,7 +806,7 @@ button.wa { background: #0b7a43; color: #fff; }
         </ul>
       </div>
       <div class="box22">
-        <img src="/img/feest-kasteel.webp" alt="Der Ritter und Robi jubeln zwischen Konfetti und Wimpeln vor einer Burg" width="768" height="432" style="aspect-ratio:1">
+        <img src="/img/feest-robi-ridder.webp" alt="Der Ritter und Robi jubeln zwischen Konfetti und Wimpeln vor einer Burg" width="1440" height="900" style="aspect-ratio:1;object-fit:cover;object-position:71% 50%">
       </div>
     </div>
     <div class="wrap">
@@ -1229,7 +1229,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229104002";
+  const VERSIE = "20261229124951";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
