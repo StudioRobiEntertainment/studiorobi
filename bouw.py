@@ -112,6 +112,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:
 .sl{background:var(--sun);border-radius:24px;padding:34px;margin-top:56px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between}.sl h2{margin:0}.sl .k{background:var(--deep);color:#fff;box-shadow:none}.sl a:not(.k){color:var(--ink);font-weight:700}
 .oo{display:flex;flex-wrap:wrap;gap:10px}.oo a{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 16px;text-decoration:none;font-weight:600}
 .qt{margin:0;background:#fff;border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:16px;padding:22px 26px}.qt blockquote{margin:0 0 10px;font-size:1.15rem;line-height:1.5}.qt figcaption{color:var(--soft);font-size:.92rem}
+.he img.st{aspect-ratio:4/5;max-width:440px;margin-inline:auto;object-position:center}
 .fo{align-items:center}.fo img{border-radius:22px;width:100%}.fo p{margin:0 0 14px;color:var(--soft)}.fo .qt{margin-top:22px}.fi{display:grid;gap:16px}.qt+.qt{margin-top:16px}
 .on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
 .vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
@@ -166,7 +167,7 @@ def thema(x, l):
 <main>
 <div class="he"><div class="w"><div><div class="kr"><a href="{link()}">{w['home']}</a> › {e(d['link'])}</div><h1>{e(d['h1'])}</h1>{''.join(f'<p>{e(p)}</p>' for p in d['in'])}
 <div class="kn"><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><a class="k gh" href="{link()}#shows">{w['alle']}</a></div><p class="sc">★★★★★ {w['score']}. <a href="{link()}#recensies">{w['rec']}</a></p></div>
-<img src="/img/{x['img']}" alt="{e(d['h1'])}: Robi {e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" width="1200" height="800" fetchpriority="high"></div></div>
+<img src="/img/{x['img']}" alt="{e(d['h1'])}: Robi {e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" {'width="1000" height="1250" class="st"' if x.get('staand') else 'width="1200" height="800"'} fetchpriority="high"></div></div>
 <div class="w">
 <section><h2>{w['kies']}</h2><div class="g">{kaart}</div></section>
 {extra}<section class="tw"><div><h2>{w['hoe']}</h2><ol>{''.join(f'<li>{e(p)}</li>' for p in w['stap'])}</ol></div><div><h2>{w['prak']}</h2><ul>{''.join(f'<li>{e(p)}</li>' for p in [d.get('geluid', p) if '59' in p else p for p in w['pr']])}</ul></div></section>
