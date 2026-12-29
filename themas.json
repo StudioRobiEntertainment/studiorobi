@@ -394,6 +394,79 @@
   }
  },
  {
+  "id": "fonkelpiet",
+  "img": "fonkelpiet-pico.webp",
+  "shows": [
+   "26290-een-groot-sinterklaasfeest-piet-en-vogel",
+   "22995-voorprogramma-de-taart-voor-sinterklaas"
+  ],
+  "nl": {
+   "pad": "fonkelpiet-en-pico",
+   "link": "FonkelPiet en Pico",
+   "title": "FonkelPiet en Pico: Sinterklaasshow boeken",
+   "desc": "Boek FonkelPiet en Pico, de ondeugende kanariePiet! Vrolijke Sinterklaasshows voor kinderen van 2 tot 8 jaar. Ideaal als voorprogramma bij intocht, school of bedrijf.",
+   "h1": "FonkelPiet en Pico, de vrolijkste Sinterklaasshow",
+   "in": [
+    "Een Piet die alles netjes wil doen en een vogel die alles in de war schopt. Dat zijn FonkelPiet en Pico! Samen maken ze van het wachten op Sinterklaas één groot feest.",
+    "Kinderen van 2 tot 8 jaar zingen, dansen en helpen mee. De shows zijn perfect als voorprogramma bij een intocht, op school, in het winkelcentrum of op het Sinterklaasfeest van je bedrijf."
+   ],
+   "regio": {
+    "h": "Maak kennis met FonkelPiet en Pico",
+    "p": "Twee spelers, eigen decor en alle bekende Sinterklaasliedjes. Eén stopcontact is genoeg.",
+    "lijst": [
+     [
+      "FonkelPiet",
+      "Hij heeft gouden randjes aan zijn pak en een grote gele veer op zijn muts. FonkelPiet wil dat alles op tijd klaar is voor de Sint. Dat lukt alleen als de kinderen meehelpen."
+     ],
+     [
+      "Pico",
+      "Paars, pluizig en altijd in voor een grapje. Pico is een echte kanariePiet. Hij bedoelt het goed, maar waar Pico is, gaat er altijd wel iets mis."
+     ]
+    ]
+   },
+   "verhalen": {
+    "h": "De verhalen",
+    "p": "Welke show past het best bij jouw feest? Twijfel je, dan denken we graag mee.",
+    "lijst": [
+     [
+      "Eén Groot Sinterklaasfeest",
+      "De magische Sintslinger is zoek! Zonder slinger geen feest. Samen met de kinderen gaan FonkelPiet en Pico op zoek, met gekke ontdekkingen, vrolijke liedjes en aan het eind een echt feest."
+     ],
+     [
+      "De Taart voor Sinterklaas",
+      "De Sint is bijna jarig, dus er moet een taart komen. Laag voor laag wordt hij hoger, als Pico er tenminste met zijn snavel vanaf blijft. De kinderen helpen om hem op tijd klaar te krijgen."
+     ]
+    ]
+   },
+   "quote": [
+    "De kinderen, maar ook hun ouders hebben genoten van de show met vogel Pico en de Piet! Erg leuke show!",
+    "Organisator van een Sinterklaasfeest, via Showbird"
+   ],
+   "faq": [
+    [
+     "Komt Sinterklaas ook in de show?",
+     "Nee, Sinterklaas zelf zit niet in de show. Zo past die precies vóór de komst van jullie eigen Sint."
+    ],
+    [
+     "Kan de show aansluiten op de aankomst van de Sint?",
+     "Ja. Geef bij je aanvraag door hoe laat hij komt, dan stemmen we het einde van de show daarop af."
+    ],
+    [
+     "Voor welke leeftijd is de show?",
+     "Voor kinderen van 2 tot 8 jaar. Ouders en grootouders lachen net zo hard mee."
+    ],
+    [
+     "Wat is het verschil met de show van Robi en De Ridder?",
+     "Bij FonkelPiet en Pico draait alles om Pieten en Sinterklaas. Robi en De Ridder spelen in deze tijd hun eigen “Wachten op Sinterklaas”-Show."
+    ],
+    [
+     "Wanneer kunnen we het beste boeken?",
+     "Zo vroeg mogelijk. De weken tussen de intocht en 5 december zijn de drukste van het jaar."
+    ]
+   ]
+  }
+ },
+ {
   "id": "carnaval",
   "img": "show-carnaval.webp",
   "shows": [

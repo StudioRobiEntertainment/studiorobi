@@ -136,8 +136,9 @@ def thema(x, l):
         q = d['quote']; extra += f'<section><figure class="qt"><blockquote>{"„" if l == "de" else "“"}{e(q[0])}{"“" if l == "de" else "”"}</blockquote><figcaption>★★★★★ {e(q[1])}</figcaption></figure></section>'
     if 'reactie' in d: # samengevat bericht zonder sterren: geen aanhalingstekens
         extra += '<section>' + ''.join(f'<figure class="qt"><blockquote>{e(q[0])}</blockquote><figcaption>{e(q[1])}<br>{e(q[2])}</figcaption></figure>' for q in d['reactie']) + '</section>'
-    if 'regio' in d:
-        q = d['regio']; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
+    for blok in ('regio', 'verhalen'):
+        if blok not in d: continue
+        q = d[blok]; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
     if 'video' in d:
         q = d['video']; extra += f'<section><h2>{e(q["h"])}</h2><p class="on" style="margin-top:0">{e(q["p"])}</p><div class="vi">' + ''.join(f'<a href="https://www.youtube.com/shorts/{a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="360" height="640" loading="lazy"><b>▶ {e(z)}</b></a>' for a, z in q['lijst']) + '</div></section>'
     kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": w['home'], "item": B + pre[l]}, {"@type": "ListItem", "position": 2, "name": d['link'], "item": B + url}]}

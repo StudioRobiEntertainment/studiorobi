@@ -49,6 +49,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/sinterklaas/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/fonkelpiet-en-pico/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/fonkelpiet-en-pico/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/carnaval/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/carnaval/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/karneval/"/>
