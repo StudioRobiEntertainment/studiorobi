@@ -1209,7 +1209,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261228235249";
+  const VERSIE = "20261229000211";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1233,7 +1233,15 @@ button.wa { background: #0b7a43; color: #fff; }
       const bot = /bot|crawl|spider/i.test(navigator.userAgent);
       const wens = LANGS.includes(q) ? q : bot ? "nl" : LANGS.includes(stored) ? stored : /\.de$/.test(location.hostname) || (navigator.language || "").toLowerCase().startsWith("de") ? "de" : "nl";
       lang = PAGE || "nl";
-      if (!PAGE && wens !== "nl") { const p = new URLSearchParams(location.search); p.delete("lang"); location.replace("/" + wens + "/" + (p.size ? "?" + p : "") + location.hash); }
+      if (!PAGE && wens !== "nl") {
+        // Noodrem: na 2 doorverwijzingen binnen 20 seconden niet nog eens, maar de taal gewoon hier tonen.
+        let r = []; try { r = JSON.parse(sessionStorage.getItem("robi-door") || "[]").filter(x => Date.now() - x < 20000); } catch (_) {}
+        if (r.length < 2) {
+          try { sessionStorage.setItem("robi-door", JSON.stringify([...r, Date.now()])); } catch (_) {}
+          const p = new URLSearchParams(location.search); p.delete("lang"); p.set("v", VERSIE); // v: nooit een oude pagina uit de cache
+          location.replace("/" + wens + "/?" + p + location.hash);
+        } else lang = wens;
+      }
     } else lang = LANGS.includes(q) ? q : LANGS.includes(h) ? h : LANGS.includes(stored) ? stored : /\.de$/.test(location.hostname) ? "de" : (navigator.language || "").toLowerCase().startsWith("de") ? "de" : "nl";
   } catch (_) {}
   const t = s => lang === "nl" ? s : (T[lang][s] ?? s);
@@ -1988,7 +1996,7 @@ button.wa { background: #0b7a43; color: #fff; }
     } catch (_) {}
   }
   $("#langsw").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) PRETTY ? naarTaal(b.dataset.lang, curSec) : setLang(b.dataset.lang); });
-  const naarTaal = (l, sec, show) => { try { localStorage.setItem("robi-lang", l); } catch (_) {} location.href = (l === "nl" ? "/?lang=nl" : "/" + l + "/") + (show ? (l === "nl" ? "&" : "?") + "show=" + show : "") + (sec ? "#" + sec : ""); };
+  const naarTaal = (l, sec, show) => { try { localStorage.setItem("robi-lang", l); } catch (_) {} location.href = (l === "nl" ? "/?lang=nl&v=" : "/" + l + "/?v=") + VERSIE + (show ? "&show=" + show : "") + (sec ? "#" + sec : ""); };
   $$("[data-golang]").forEach(a => a.addEventListener("click", e => {
     if (PRETTY && a.dataset.golang !== lang) { e.preventDefault(); naarTaal(a.dataset.golang, a.dataset.sec, a.dataset.show); return; }
     setLang(a.dataset.golang);
