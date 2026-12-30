@@ -1231,7 +1231,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261229173744";
+  const VERSIE = "20261230085648";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1253,7 +1253,12 @@ button.wa { background: #0b7a43; color: #fff; }
     if (PRETTY) {
       // /de/ en /en/ zijn eigen pagina's (gemaakt door bouw.py). De hoofdpagina is Nederlands en stuurt andere talen door.
       const bot = /bot|crawl|spider/i.test(navigator.userAgent);
-      const wens = LANGS.includes(q) ? q : bot ? "nl" : LANGS.includes(stored) ? stored : /\.de$/.test(location.hostname) || (navigator.language || "").toLowerCase().startsWith("de") ? "de" : "nl";
+      // Zelf gekozen taal gaat voor. Daarna: staat het apparaat op Duitse tijd (telefoons stellen dat zelf in), dan Duits.
+      // Zo komt de QR-code op de banner bij shows in Duitsland op de Duitse pagina uit. Er wordt geen locatie gevraagd.
+      if (LANGS.includes(q)) localStorage.setItem("robi-keuze", q);
+      const keuze = localStorage.getItem("robi-keuze");
+      let inDE = false; try { inDE = /^Europe\/(Berlin|Busingen)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone); } catch (_) {}
+      const wens = LANGS.includes(q) ? q : bot ? "nl" : LANGS.includes(keuze) ? keuze : inDE ? "de" : LANGS.includes(stored) ? stored : /\.de$/.test(location.hostname) || (navigator.language || "").toLowerCase().startsWith("de") ? "de" : "nl";
       lang = PAGE || "nl";
       if (!PAGE && wens !== "nl") {
         // Noodrem: na 2 doorverwijzingen binnen 20 seconden niet nog eens, maar de taal gewoon hier tonen.
@@ -2047,7 +2052,7 @@ button.wa { background: #0b7a43; color: #fff; }
     } catch (_) {}
   }
   $("#langsw").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) PRETTY ? naarTaal(b.dataset.lang, curSec) : setLang(b.dataset.lang); });
-  const naarTaal = (l, sec, show) => { try { localStorage.setItem("robi-lang", l); } catch (_) {} location.href = (l === "nl" ? "/?lang=nl&v=" : "/" + l + "/?v=") + VERSIE + (show ? "&show=" + show : "") + (sec ? "#" + sec : ""); };
+  const naarTaal = (l, sec, show) => { try { localStorage.setItem("robi-lang", l); localStorage.setItem("robi-keuze", l); } catch (_) {} location.href = (l === "nl" ? "/?lang=nl&v=" : "/" + l + "/?v=") + VERSIE + (show ? "&show=" + show : "") + (sec ? "#" + sec : ""); };
   $$("[data-golang]").forEach(a => a.addEventListener("click", e => {
     if (PRETTY && a.dataset.golang !== lang) { e.preventDefault(); naarTaal(a.dataset.golang, a.dataset.sec, a.dataset.show); return; }
     setLang(a.dataset.golang);
