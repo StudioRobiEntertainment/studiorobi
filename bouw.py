@@ -114,10 +114,11 @@ details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:
 .qt{margin:0;background:#fff;border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:16px;padding:22px 26px}.qt blockquote{margin:0 0 10px;font-size:1.15rem;line-height:1.5}.qt figcaption{color:var(--soft);font-size:.92rem}
 .he img.st{aspect-ratio:4/5;max-width:440px;margin-inline:auto;object-position:center}
 .fo{align-items:center}.fo img{border-radius:22px;width:100%}.fo p{margin:0 0 14px;color:var(--soft)}.fo .qt{margin-top:22px}.fi{display:grid;gap:16px}.qt+.qt{margin-top:16px}
+.pe{display:grid;grid-template-columns:270px 1fr;gap:36px;align-items:center}.pe img{border-radius:12px}.pe p{margin:0 0 16px;color:var(--soft)}
 .on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
 .vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
 footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
-@media(max-width:760px){.vi{grid-template-columns:1fr 1fr}.he .w,.tw{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
+@media(max-width:760px){.vi{grid-template-columns:1fr 1fr}.he .w,.tw,.pe{grid-template-columns:1fr;gap:26px}.he{padding-bottom:40px}}
 </style>'''
 def jlinks(l): return ' · '.join(f'<a href="{pre[l]}{J.PADEN[q][l]}/">{J.NAAM[q][l]}</a>' for q in J.PADEN)
 def thema(x, l):
@@ -136,6 +137,8 @@ def thema(x, l):
         q = d['quote']; extra += f'<section><figure class="qt"><blockquote>{"„" if l == "de" else "“"}{e(q[0])}{"“" if l == "de" else "”"}</blockquote><figcaption>★★★★★ {e(q[1])}</figcaption></figure></section>'
     if 'reactie' in d: # samengevat bericht zonder sterren: geen aanhalingstekens
         extra += '<section>' + ''.join(f'<figure class="qt"><blockquote>{e(q[0])}</blockquote><figcaption>{e(q[1])}<br>{e(q[2])}</figcaption></figure>' for q in d['reactie']) + '</section>'
+    if 'pepper' in d: # eigen kopie van het eventpeppers-plaatje: zo gaan er geen gegevens van bezoekers naar eventpeppers
+        q = d['pepper']; z = q['zegt']; extra += f'<section class="pe"><a href="https://www.eventpeppers.com/de/goto-profile/epp746766525/iw7" target="_blank" rel="noopener"><img src="/img/eventpeppers-robi.webp" alt="Robi und Der Ritter-Show bei eventpeppers" width="270" height="300" loading="lazy"></a><div><h2>{e(q["h"])}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in q['p']) + f'<figure class="qt"><blockquote>„{e(z[0])}“</blockquote><figcaption>★★★★★ {e(z[1])}<br><a href="https://www.eventpeppers.com/de/robi-und-der-ritter-show/reviews" target="_blank" rel="noopener">{e(z[2])}</a></figcaption></figure></div></section>'
     for blok in ('regio', 'verhalen'):
         if blok not in d: continue
         q = d[blok]; extra += f'<section><h2>{e(q["h"])}</h2><div class="g">' + ''.join(f'<article class="c rg"><div><h3>{e(a)}</h3><p>{e(z)}</p></div></article>' for a, z in q['lijst']) + f'</div><p class="on">{e(q["p"])}</p></section>'
