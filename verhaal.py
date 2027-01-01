@@ -14,7 +14,7 @@ DEEL = [
   'Jaren later krijgen Luuk en Niek een eigen duo. De eerste poppen van Robi en Pico worden gemaakt door Ryan Kirtack, in Amerika. Hij werkte ook mee aan films als Venom en aan de Star Wars-serie The Mandalorian. Met zijn poppen begint het avontuur pas echt.'],
   ('luuk-rolfje-2004.webp', 'Luuk als jongen met zijn handpop Rolfje', 0, 0, 'Luuk met Rolfje, 2004', None)),
  ('Een studio tussen de fietsen', [
-  'De schuur in Gendt wordt een studio. Tussen de fietsen, tassen en gereedschap zetten Luuk en Niek een roze wand neer. Camera op een statief, paraplu voor het licht, poppen omhoog en opnemen maar.',
+  'De schuur in Gendt wordt een studio. Tussen de fietsen en de tassen zetten Luuk en Niek een roze wand neer. Camera op een statief, paraplu voor het licht, poppen omhoog en opnemen maar.',
   'Op het scherm zie je daar niets van. Daar is het gewoon een gezellige huiskamer.'],
   ('schuur-gendt-opname.webp', 'Luuk en Niek met Robi en Pico tijdens een opname in de schuur, met een camera, lamp en fietsen om hen heen', 0, 0, 'Zo zag het er echt uit: opnames in de schuur in Gendt', None)),
  ('Hier wonen Robi en Pico', [
@@ -35,7 +35,7 @@ NU = ('Van het scherm naar het podium', [
   'Robi wil meer dan alleen in een filmpje zitten. Hij wil kinderen zien lachen, dansen en “achter je!” horen roepen. Dus gaat hij het podium op, samen met De Ridder.',
   'Pico blijft ook niet stilzitten. Rond Sinterklaas staat hij op het podium met FonkelPiet.'])
 NIEUW = ('Een gloednieuwe Robi', [
-  'Wie zo vaak optreedt, mag best eens een nieuwe jas. In 2026 maakt Norman Schneider, de FigurenSchneider uit Sassenberg in Duitsland, een gloednieuwe Robi.',
+  'Wie zo vaak optreedt, mag best eens een nieuwe jas. In 2026 maakt Norman Schneider, de FigurenSchneider uit Sassenberg in Duitsland, een gloednieuwe Robi. Norman werkte eerder in New York mee bij de Muppets.',
   'Hij heeft nu een zachte krullenvacht, een lichte buik en roze voetzolen. Maar hij is nog net zo brutaal als eerst.',
   'Vandaag hebben Luuk en Niek een eigen studio in Malden en spelen ze ruim 200 shows per jaar. En de filmpjes? Die maken ze nog steeds.'],
   ('robi-oud-nieuw-2026.webp', 'De oude Robi links en de nieuwe Robi rechts op de werktafel', 0, 0, 'Links de oude Robi, rechts de nieuwe, in het atelier van FigurenSchneider', 'https://www.instagram.com/p/DUTEvFfiHlm/'))
