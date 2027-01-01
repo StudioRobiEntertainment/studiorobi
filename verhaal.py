@@ -1,0 +1,33 @@
+"""Verhaalpagina /robi-en-pico/ (alleen Nederlands). Tekst hier aanpassen, daarna python3 bouw.py draaien."""
+PAD = 'robi-en-pico'
+TITEL = 'Robi en Pico: van schuur in Gendt naar podium'
+OMS = 'Twee jongens, twee poppen en een schuur in het Gelderse Gendt. Lees hoe de serie Robi en Pico begon en uitgroeide tot Studio Robi. Met filmpjes van toen.'
+LINK = 'Het verhaal van Robi en Pico'
+H1 = 'Het begon in een schuur in Gendt'
+IN = ['Twee jongens, twee poppen en een schuur in het Gelderse Gendt. Meer was er niet nodig voor de eerste avonturen van Robi en Pico.',
+      'Dit is het verhaal van Luuk en Niek, en van een bruin beest dat een eigen serie kreeg.']
+# (kop, alinea's, foto of None) ; foto = (bestand, alt, breedte, hoogte, onderschrift, link of None)
+DEEL = [
+ ('Twee jongens en een pop', [
+  'Luuk van den Dam komt uit Gendt, Niek Peters uit Huissen. Ze zijn allebei van 1993, en allebei zijn ze van jongs af aan gek op theater, humor en muziek.',
+  'In 2004 ontstaat aan de keukentafel de eerste pop. Het is het begin van Robi. Wie had toen gedacht dat hij ooit door heel Nederland, België en Duitsland zou reizen?'],
+  None),
+ ('Een huis in een schuur', [
+  'De schuur in Gendt wordt een studio. Er komt een kamer met twee ramen waar het altijd mooi weer is, een ouderwetse telefoon aan de muur en een schilderij van Pico in zijn eigen vliegtuig.',
+  'Hier wonen Robi en Pico samen. Robi is bruin, met een grote mond. Pico is een groene vogel met een enorme rode snavel. Ze lijken totaal niet op elkaar, en daar komt alle ellende vandaan. En de grappen.'],
+  ('robi-en-pico-serie.webp', 'Robi en Pico in hun kamer, met een telefoon aan de muur en een schilderij van Pico in een vliegtuig', 1216, 720, 'De kamer van Robi en Pico', 'https://www.youtube.com/watch?v=IyhxukQH4vk')),
+ ('Niet wachten op de televisie', [
+  'Je kunt met je plannen langs alle omroepen en zenders gaan. Luuk en Niek doen het liever zelf. In 2019 zetten ze hun serie gewoon op YouTube, waar iedereen hem gratis kan zien.',
+  'Elke woensdagmiddag om twee uur staat er een nieuwe aflevering klaar. Dat valt op: in september 2019 staan Robi en Pico op de voorpagina van Het Gemeente Nieuws in Lingewaard. De serie is voor kleuters, schrijft de krant, “van 0 tot 100”.'],
+  ('krant-robi-en-pico-2019.webp', 'Krantenartikel met de kop Robi en Pico maken van alles mee', 0, 0, 'Het Gemeente Nieuws Lingewaard, september 2019', 'https://www.instagram.com/p/B2gzOYoAQXn/')),
+]
+SERIE = ('Kijk de afleveringen van toen', 'Het eerste seizoen telt twaalf afleveringen van ongeveer drie minuten. Hier zijn er vier:', [
+ ('-vWtGJapPQA', 'De bananenschil', 'Aflevering 1, waar het allemaal begon'), ('CYVegJjqUE4', 'Spoken bestaan (niet!)', 'Aflevering 3'),
+ ('XeYp28S3uwg', 'De overstroming', 'Aflevering 6'), ('xedbDfe7ry4', 'Robi’s verjaardag', 'Aflevering 12')])
+LIED = ('En toen werd Pico paars', 'Na de serie komen er steeds meer liedjes. Robi en Pico krijgen ook een nieuw uiterlijk: Robi heeft nu gele plukken haar, en Pico is van groen naar paars gegaan. Zing maar mee:', [
+ ('nUmENohaBys', 'Xylofoon!', 'Nog met de groene Pico'), ('88f3d68cJ9k', 'Het scheetjeslied', 'Ja, echt'), ('FywlnpAkNwU', 'Schapen hoeden', 'Een van de meest bekeken liedjes')])
+NU = ('Van het scherm naar het podium', [
+  'Robi wil meer dan alleen in een filmpje zitten. Hij wil kinderen zien lachen, dansen en “achter je!” horen roepen. Dus gaat hij het podium op, samen met De Ridder.',
+  'Pico blijft ook niet stilzitten. Rond Sinterklaas staat hij op het podium met FonkelPiet.',
+  'Vandaag hebben Luuk en Niek een eigen studio in Malden en spelen ze ruim 200 shows per jaar. En de filmpjes? Die maken ze nog steeds.'])
+SLOT = 'Robi in het echt zien'

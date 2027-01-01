@@ -418,6 +418,7 @@ img { max-width: 100%; height: auto; display: block; }
 .follow .yt { background: #e62117; }
 .follow .ig { background: linear-gradient(45deg, #f9a825, #e1306c 50%, #8e3fd0); }
 .follow .tt { background: #111; }
+:root:not([lang="nl"]) .nl-only { display: none; }
 :root:not([lang="de"]) .follow .de-only { display: none; }
 .follow b { display: block; font-family: var(--f-display); font-size: 1.05rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .follow small { color: var(--ink-soft); font-size: .82rem; }
@@ -1258,7 +1259,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20270101214355";
+  const VERSIE = "20270101215109";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
