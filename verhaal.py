@@ -5,7 +5,7 @@ OMS = 'Twee jongens, twee poppen en een schuur in het Gelderse Gendt. Lees hoe d
 LINK = 'Het verhaal van Robi en Pico'
 H1 = 'Het begon in een schuur in Gendt'
 IN = ['Twee jongens, twee poppen en een schuur in het Gelderse Gendt. Meer was er niet nodig voor de eerste avonturen van Robi en Pico.',
-      'Dit is het verhaal van Luuk en Niek, en van een bruin beest dat een eigen serie kreeg.']
+      'Dit is het verhaal van Luuk en Niek, die al sinds 2011 samen optrekken: als vrienden én als creatieve makers.']
 # (kop, alinea's, foto of None) ; foto = (bestand, alt, breedte, hoogte, onderschrift, link of None)
 DEEL = [
  ('Het begon met Rolfje', [
