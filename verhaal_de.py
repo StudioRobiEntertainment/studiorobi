@@ -29,7 +29,7 @@ NU = ('Vom Bildschirm auf die Bühne', [
   'Nur in Videos mitspielen? Das reicht Robi nicht. Er will Kinder lachen und tanzen sehen und hören, wie sie „Hinter dir!“ rufen. Also geht er auf die Bühne, zusammen mit dem Ritter.',
   'Heute spielen die beiden in Kitas, Schulen, auf Stadtfesten und Geburtstagen. In Deutschland natürlich komplett auf Deutsch.'])
 NIEUW = ('Ein nagelneuer Robi', [
-  'Wer so oft auftritt, darf auch mal ein neues Fell bekommen. 2026 baut Norman Schneider, der FigurenSchneider aus Sassenberg im Münsterland, einen nagelneuen Robi. Norman hat unter anderem schon für die Muppets, die Sesamstraße und die Giraffenaffen gearbeitet.',
+  'Wer so oft auftritt, darf auch mal ein neues Fell bekommen. 2026 baut Norman Schneider, der FigurenSchneider aus Sassenberg im Münsterland, einen nagelneuen Robi. Norman hat unter anderem schon für die Giraffenaffen, die ZDF-Serie Siebenstein und die Muppets gearbeitet.',
   'Der neue Robi hat ein weiches, lockiges Fell, einen hellen Bauch und rosa Fußsohlen. Frech ist er aber wie eh und je.',
   'Luuk wohnt schon seit Jahren in Düffelward bei Kleve, Niek auf einem Hausboot in Nijmegen. Gemeinsam haben sie ein eigenes Studio in Malden und spielen über 200 Shows im Jahr.'],
   ('robi-oud-nieuw-2026.webp', 'Der alte Robi links und der neue Robi rechts auf dem Arbeitstisch', 0, 0, 'Links der alte Robi, rechts der neue, im Atelier vom FigurenSchneider', 'https://www.instagram.com/p/DUTEvFfiHlm/'))
