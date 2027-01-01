@@ -2144,20 +2144,12 @@
    },
    "faq": [
     [
-     "Hebben jullie een podium nodig?",
-     "Nee, een vlakke plek van ongeveer 3 bij 4 meter is genoeg. We hebben geen eigen podium, maar wel een eigen decor. Staat er al een podium, dan spelen we daar graag op."
-    ],
-    [
      "Hoe zit het met stroom en geluid?",
      "Eén stopcontact is genoeg. Is er al een geluidsinstallatie, dan overleggen we of we die kunnen gebruiken. Anders boek je onze eigen installatie erbij."
     ],
     [
      "Wat als het regent?",
      "Spreek vooraf een droge plek met ons af, zoals een tent, een overkapping of een zaal. Dan kan de show gewoon doorgaan."
-    ],
-    [
-     "Kunnen jullie vaker spelen op een dag?",
-     "Ja, dat kan. Zo zien ook gezinnen die later komen de show. We spreken de tijden samen af."
     ],
     [
      "Hebben jullie materiaal voor onze flyer of website?",
@@ -2225,20 +2217,12 @@
    },
    "faq": [
     [
-     "Brauchen Sie eine Bühne?",
-     "Nein, eine ebene Fläche von etwa 3 mal 4 Metern genügt. Eine eigene Bühne haben wir nicht, aber eine eigene Kulisse. Steht schon eine Bühne, spielen wir gern darauf."
-    ],
-    [
      "Was ist mit Strom und Ton?",
      "Eine Steckdose genügt. Gibt es schon eine Tonanlage, klären wir mit Ihnen, ob wir sie nutzen können. Sonst buchen Sie unsere eigene Anlage einfach dazu."
     ],
     [
      "Was passiert bei Regen?",
      "Sprechen Sie bitte vorab einen trockenen Platz mit uns ab, zum Beispiel ein Zelt, ein Vordach oder einen Saal. Dann kann die Show stattfinden."
-    ],
-    [
-     "Können Sie mehrmals am Tag spielen?",
-     "Ja, das geht. So sehen auch Familien die Show, die später kommen. Die Zeiten sprechen wir gemeinsam ab."
     ],
     [
      "Haben Sie Material für unseren Flyer oder unsere Website?",
@@ -2302,20 +2286,12 @@
    },
    "faq": [
     [
-     "Do you need a stage?",
-     "No, a level spot of about 3 by 4 metres is enough. We don't have our own stage, but we do bring our own set. If there is a stage, we are happy to use it."
-    ],
-    [
      "What about power and sound?",
      "One power socket is enough. If there is a sound system already, we'll check with you whether we can use it. Otherwise you can add ours to your booking."
     ],
     [
      "What if it rains?",
      "Please agree a dry spot with us beforehand, such as a tent, a canopy or a hall. Then the show can go ahead."
-    ],
-    [
-     "Can you perform more than once a day?",
-     "Yes, we can. That way families who arrive later get to see the show too. We agree the times together."
     ],
     [
      "Do you have material for our flyer or website?",
@@ -2327,7 +2303,7 @@
  },
  {
   "id": "bedrijfsfeest",
-  "img": "show-megakids.webp",
+  "img": "feest-robi-ridder.webp",
   "shows": [
    "21147-de-mega-kids-party-show",
    "28448-voorstelling-aansluitende-kinderdisco",
