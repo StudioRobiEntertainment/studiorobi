@@ -13,10 +13,14 @@ DEEL = [
   'In 2004 is er al een pop bij: Rolfje, een bruine hond met lange oren en een grote mond. Hij is de voorloper van Robi.',
   'Jaren later krijgen Luuk en Niek een eigen duo. De eerste poppen van Robi en Pico worden gemaakt door Ryan Kirtack, in Amerika. Hij werkte ook mee aan films als Venom en aan de Star Wars-serie The Mandalorian. Met zijn poppen begint het avontuur pas echt.'],
   ('luuk-rolfje-2004.webp', 'Luuk als jongen met zijn handpop Rolfje', 0, 0, 'Luuk met Rolfje, 2004', None)),
- ('Een huis in een schuur', [
-  'De schuur in Gendt wordt een studio. Er komt een kamer met twee ramen waar het altijd mooi weer is, een ouderwetse telefoon aan de muur en een schilderij van Pico in zijn eigen vliegtuig.',
-  'Hier wonen Robi en Pico samen. Robi is bruin, met een grote mond. Pico is een groene vogel met een enorme rode snavel. Ze lijken totaal niet op elkaar, en daar komt alle ellende vandaan. En de grappen.'],
-  ('robi-en-pico-serie.webp', 'Robi en Pico in hun kamer, met een telefoon aan de muur en een schilderij van Pico in een vliegtuig', 1216, 720, 'De kamer van Robi en Pico', 'https://www.youtube.com/watch?v=IyhxukQH4vk')),
+ ('Een studio tussen de fietsen', [
+  'De schuur in Gendt wordt een studio. Tussen de fietsen, tassen en gereedschap zetten Luuk en Niek een roze wand neer. Camera op een statief, paraplu voor het licht, poppen omhoog en opnemen maar.',
+  'Op het scherm zie je daar niets van. Daar is het gewoon een gezellige huiskamer.'],
+  ('schuur-gendt-opname.webp', 'Luuk en Niek met Robi en Pico tijdens een opname in de schuur, met een camera, lamp en fietsen om hen heen', 0, 0, 'Zo zag het er echt uit: opnames in de schuur in Gendt', None)),
+ ('Hier wonen Robi en Pico', [
+  'De kamer heeft twee ramen waar het altijd mooi weer is, een ouderwetse telefoon aan de muur en een schilderij van Pico in zijn eigen vliegtuig.',
+  'Robi is bruin, met een grote mond. Pico is een groene vogel met een enorme rode snavel. Ze lijken totaal niet op elkaar, en daar komt alle ellende vandaan. En de grappen.'],
+  ('robi-en-pico-serie.webp', 'Robi en Pico in hun kamer, met een telefoon aan de muur en een schilderij van Pico in een vliegtuig', 1216, 720, 'En zo zag de kijker het', 'https://www.youtube.com/watch?v=IyhxukQH4vk')),
  ('Niet wachten op de televisie', [
   'Je kunt met je plannen langs alle omroepen en zenders gaan. Luuk en Niek doen het liever zelf. In 2019 zetten ze hun serie gewoon op YouTube, waar iedereen hem gratis kan zien.',
   'Elke woensdagmiddag om twee uur staat er een nieuwe aflevering klaar. Dat valt op: in september 2019 staan Robi en Pico op de voorpagina van Het Gemeente Nieuws in Lingewaard. De serie is voor kleuters, schrijft de krant, “van 0 tot 100”.'],
