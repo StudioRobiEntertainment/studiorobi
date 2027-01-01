@@ -89,6 +89,15 @@ def home(l):
     for q in J.PADEN.values(): lijf = lijf.replace(f'href="{B}/{q["nl"]}/"', f'href="{B}{pre[l]}{q[l]}/"')
     return kop + lijf
 
+_SOC = re.findall(r'<a href="https://www\.(?:instagram|facebook|youtube|tiktok).*?</a>', re.search(r'<div class="socials">.*?</div>', s[s.index('<footer'):], re.S).group(0), re.S)
+def socials(l):
+    """kleine icoontjes onderaan de losse pagina's, op Duitse pagina's de Duitse kanalen"""
+    uit = ''
+    for a in _SOC:
+        de = re.search(r' data-href-de="([^"]*)"', a).group(1); a = a.replace(f' data-href-de="{de}"', '')
+        uit += re.sub(r'href="[^"]*"', f'href="{de}"', a, count=1) if l == 'de' else a
+    return f'<div class="so">{uit}</div>'
+
 nieuw = home('nl')
 if nieuw != s: open('index.html', 'w', encoding='utf8').write(nieuw)
 for l in ('de', 'en'): schrijf(l + '/index.html', home(l))
@@ -117,7 +126,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:
 .pe{display:grid;grid-template-columns:135px 1fr;gap:32px;align-items:center}.pe img{border-radius:8px;width:135px}.pe p{margin:0 0 16px;color:var(--soft)}
 .on{margin:18px 0;color:var(--soft);max-width:65ch}.c.rg div{padding-block:18px}
 .vi{display:grid;gap:16px;grid-template-columns:repeat(4,1fr)}.vi a{color:var(--ink);text-decoration:none}.vi img{border-radius:16px;aspect-ratio:9/16;object-fit:cover;width:100%;margin-bottom:8px}
-footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}
+footer{margin-top:60px;background:var(--deep);color:#cfe6f7;padding:28px 0;font-size:.92rem}footer a{color:#fff}.so{display:flex;gap:12px;margin-bottom:18px}.so a{width:44px;height:44px;border-radius:50%;border:1px solid rgb(255 255 255/.25);display:grid;place-items:center}.so a:hover{background:var(--sun);color:var(--ink)}.so svg{width:20px;height:20px}
 @media(max-width:760px){.vi{grid-template-columns:1fr 1fr}.he .w,.tw,.pe{grid-template-columns:1fr;gap:26px}.pe{gap:18px}.he{padding-bottom:40px}}
 </style>'''
 def jlinks(l): return ' · '.join(f'<a href="{pre[l]}{J.PADEN[q][l]}/">{J.NAAM[q][l]}</a>' for q in J.PADEN)
@@ -180,7 +189,7 @@ def thema(x, l):
 <section><h2>{w['ook']}</h2><div class="oo">{''.join(f'<a href="{pre[l]}{y[l]["pad"]}/">{e(y[l]["link"])}</a>' for y in TH if y is not x and l in y)}</div></section>
 </div>
 </main>
-<footer><div class="w">Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks(l)}</div></footer>
+<footer><div class="w">{socials(l)}Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks(l)}</div></footer>
 <script src="/teller.js" defer></script>
 </body>
 </html>
@@ -207,7 +216,7 @@ def juridisch(q, l):
 <body>
 <header><div class="w"><a class="br" href="{thuis}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
 <main class="w"><div class="ju"><h1>{n}</h1>{''.join(f'<section><h2>{e(a)}</h2>{z}</section>' for a, z in J.TEKST[q][l])}</div></main>
-<footer><div class="w">Studio Robi Entertainment · <a href="{thuis}">{W[l]['home']}</a> · {jlinks(l)}</div></footer>
+<footer><div class="w">{socials(l)}Studio Robi Entertainment · <a href="{thuis}">{W[l]['home']}</a> · {jlinks(l)}</div></footer>
 <script src="/teller.js" defer></script>
 </body>
 </html>
