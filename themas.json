@@ -1876,7 +1876,7 @@
    "faq": [
     [
      "Hoe verdelen we de shows over de dag?",
-     "Twee of drie shows, verdeeld over de middag, is vaak een fijne keuze. Zo kunnen gezinnen kiezen welk moment hun het beste uitkomt."
+     "Elk uur een show van een half uur werkt heel goed. Zo kunnen gezinnen kiezen welk moment hun het beste uitkomt, en zien meer kinderen de show."
     ],
     [
      "Hoeveel ruimte is er nodig?",
@@ -1895,7 +1895,16 @@
      "Graag. Vraag ons om een foto en een korte tekst, dan kun je de show in je nieuwsbrief en op social media zetten."
     ]
    ],
-   "slot": "Robi en De Ridder in jullie winkelcentrum"
+   "slot": "Robi en De Ridder in jullie winkelcentrum",
+   "foto": {
+    "img": "winkelcentrum-vlaardingen.webp",
+    "alt": "Bord in een winkelcentrum in Vlaardingen met vier showtijden van De Mega Kids Party Show",
+    "h": "Vier shows op één dag in Vlaardingen",
+    "p": [
+     "In een winkelcentrum in Vlaardingen speelden we vier keer op één dag: om 12, 13, 14 en 15 uur, steeds een half uur.",
+     "Zo is er de hele middag iets te beleven, en kunnen gezinnen tussendoor rustig winkelen of iets drinken."
+    ]
+   }
   },
   "de": {
    "pad": "einkaufszentrum",
@@ -1946,7 +1955,7 @@
    "faq": [
     [
      "Wie verteilen wir die Shows über den Tag?",
-     "Zwei oder drei Shows, über den Nachmittag verteilt, sind oft eine gute Wahl. So können Familien die Zeit wählen, die ihnen am besten passt."
+     "Jede Stunde eine halbstündige Show funktioniert sehr gut. So können Familien die Zeit wählen, die ihnen am besten passt, und mehr Kinder sehen die Show."
     ],
     [
      "Wie viel Platz brauchen Sie?",
@@ -1965,7 +1974,16 @@
      "Sehr gern. Fragen Sie uns nach einem Foto und einem kurzen Text für Newsletter und Social Media."
     ]
    ],
-   "slot": "Robi und der Ritter in Ihrem Einkaufszentrum"
+   "slot": "Robi und der Ritter in Ihrem Einkaufszentrum",
+   "foto": {
+    "img": "winkelcentrum-vlaardingen.webp",
+    "alt": "Aufsteller in einem Einkaufszentrum in Vlaardingen mit vier Showzeiten",
+    "h": "Vier Shows an einem Tag",
+    "p": [
+     "In einem Einkaufszentrum im niederländischen Vlaardingen haben wir viermal an einem Tag gespielt: um 12, 13, 14 und 15 Uhr, jeweils eine halbe Stunde.",
+     "So ist den ganzen Nachmittag etwas los, und Familien können zwischendurch in Ruhe einkaufen oder etwas trinken."
+    ]
+   }
   },
   "en": {
    "pad": "shopping-centre",
@@ -2016,7 +2034,7 @@
    "faq": [
     [
      "How should we spread the shows over the day?",
-     "Two or three shows across the afternoon often work well. That way families can pick the time that suits them best."
+     "A half-hour show every hour works very well. Families can pick the time that suits them best, and more children get to see the show."
     ],
     [
      "How much space do you need?",
@@ -2035,7 +2053,16 @@
      "Please do. Ask us for a photo and a short text for your newsletter and social media."
     ]
    ],
-   "slot": "Robi and The Knight at your shopping centre"
+   "slot": "Robi and The Knight at your shopping centre",
+   "foto": {
+    "img": "winkelcentrum-vlaardingen.webp",
+    "alt": "Sign in a shopping centre in Vlaardingen showing four show times",
+    "h": "Four shows in one day",
+    "p": [
+     "At a shopping centre in Vlaardingen, in the Netherlands, we performed four times in one day: at 12, 1, 2 and 3 o'clock, half an hour each time.",
+     "That way there is something to enjoy all afternoon, and families can shop or have a drink in between."
+    ]
+   }
   }
  },
  {
