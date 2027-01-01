@@ -287,6 +287,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/shopping-centre/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/dorpsfeest/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/dorpsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/stadtfest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/festival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/stadtfest/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/dorpsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/stadtfest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/festival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/festival/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/dorpsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/stadtfest/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/festival/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/bedrijfsfeest/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/bedrijfsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/firmenfeier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/company-event/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/firmenfeier/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/bedrijfsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/firmenfeier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/company-event/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/company-event/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/bedrijfsfeest/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/firmenfeier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/company-event/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/zorginstelling/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>
