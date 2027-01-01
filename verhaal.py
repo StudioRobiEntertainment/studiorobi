@@ -35,8 +35,7 @@ NU = ('Van het scherm naar het podium', [
   'Robi wil meer dan alleen in een filmpje zitten. Hij wil kinderen zien lachen, dansen en “achter je!” horen roepen. Dus gaat hij het podium op, samen met De Ridder.',
   'Pico blijft ook niet stilzitten. Rond Sinterklaas staat hij op het podium met FonkelPiet.'])
 NIEUW = ('Een gloednieuwe Robi', [
-  'Wie zo vaak optreedt, mag best eens een nieuwe jas. In 2026 maakt Norman Schneider, de FigurenSchneider uit Sassenberg in Duitsland, een gloednieuwe Robi. Hij is in goed gezelschap, want Norman werkte ook aan:',
-  [('De Muppets', 'hij werkte drie maanden met ze mee in New York'), ('Sesamstraße', 'de Duitse Sesamstraat'), ('Giraffenaffen', 'hij bouwde de pop van de bekende Duitse kinderliedjes')],
+  'Wie zo vaak optreedt, mag best eens een nieuwe jas. In 2026 maakt Norman Schneider, de FigurenSchneider uit Sassenberg in Duitsland, een gloednieuwe Robi. Norman werkte eerder mee aan onder meer de Muppets, Sesamstraße en Giraffenaffen.',
   'De nieuwe Robi heeft een zachte krullenvacht, een lichte buik en roze voetzolen. Maar hij is nog net zo brutaal als eerst.',
   'Vandaag hebben Luuk en Niek een eigen studio in Malden en spelen ze ruim 200 shows per jaar. En de filmpjes? Die maken ze nog steeds.'],
   ('robi-oud-nieuw-2026.webp', 'De oude Robi links en de nieuwe Robi rechts op de werktafel', 0, 0, 'Links de oude Robi, rechts de nieuwe, in het atelier van FigurenSchneider', 'https://www.instagram.com/p/DUTEvFfiHlm/'))
