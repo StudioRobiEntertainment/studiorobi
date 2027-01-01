@@ -11,7 +11,7 @@ DEEL = [
  ('Het begon met Rolfje', [
   'Luuk van den Dam komt uit Gendt, Niek Peters uit Huissen. Ze zijn allebei van 1993, en allebei zijn ze van jongs af aan gek op theater, humor en muziek.',
   'In 2004 is er al een pop bij: Rolfje, een bruine hond met lange oren en een grote mond. Hij is de voorloper van Robi.',
-  'Jaren later krijgen Luuk en Niek een eigen duo. De eerste poppen van Robi en Pico worden gemaakt door Ryan Kirtack, in Amerika. Daarna begint het avontuur pas echt.'],
+  'Jaren later krijgen Luuk en Niek een eigen duo. De eerste poppen van Robi en Pico worden gemaakt door Ryan Kirtack, in Amerika. Hij werkte ook mee aan films als Venom en aan de Star Wars-serie The Mandalorian. Met zijn poppen begint het avontuur pas echt.'],
   ('luuk-rolfje-2004.webp', 'Luuk als jongen met zijn handpop Rolfje', 0, 0, 'Luuk met Rolfje, 2004', None)),
  ('Een huis in een schuur', [
   'De schuur in Gendt wordt een studio. Er komt een kamer met twee ramen waar het altijd mooi weer is, een ouderwetse telefoon aan de muur en een schilderij van Pico in zijn eigen vliegtuig.',
