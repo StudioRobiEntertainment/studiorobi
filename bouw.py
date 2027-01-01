@@ -241,9 +241,10 @@ def verhaalpagina():
         br, ho = Image.open('img/' + f[0]).size
         plaat = f'<img src="/img/{f[0]}" alt="{e(f[1])}" width="{br}" height="{ho}" loading="lazy">'
         if f[5]: plaat = f'<a href="{f[5]}" target="_blank" rel="noopener">{plaat}</a>'
-        return f'<figure class="ft{" kiek" if ho > br else ""}">{plaat}<figcaption>{e(f[4])}</figcaption></figure>'
+        return f'<figure class="ft{" kiek" if "rolfje" in f[0] else ""}">{plaat}<figcaption>{e(f[4])}</figcaption></figure>'
     film = lambda q: f'<section><h2>{e(q[0])}</h2><p class="on" style="margin-top:0">{e(q[1])}</p><div class="fl">' + ''.join(f'<a href="https://www.youtube.com/watch?v={a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="640" height="360" loading="lazy"><b>▶ {e(n)}</b><small>{e(o)}</small></a>' for a, n, o in q[2]) + '</div></section>'
     delen = ''.join(f'<section class="{"ve" if f else "ve een"}"><div><h2>{e(h)}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in ps) + f'</div>{figuur(f)}</section>' for h, ps, f in V.DEEL)
+    h, ps, f = V.NIEUW; nieuw = f'<section class="ve"><div><h2>{e(h)}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in ps) + f'</div>{figuur(f)}</section>'
     kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": W['nl']['home'], "item": B + "/"}, {"@type": "ListItem", "position": 2, "name": V.LINK, "item": B + u}]}
     over = {"@context": "https://schema.org", "@type": "AboutPage", "name": V.TITEL, "description": V.OMS, "url": B + u, "inLanguage": "nl", "image": f"{B}/img/robi-en-pico-serie.webp", "about": {"@id": B + "/#studio"}}
     return f'''<!doctype html>
@@ -274,7 +275,8 @@ def verhaalpagina():
 <img src="/img/luuk-niek-2019.webp" alt="Luuk en Niek met Robi en de groene Pico in 2019" width="1400" height="933" fetchpriority="high"></div></div>
 <div class="w">
 {delen}{film(V.SERIE)}{film(V.LIED)}
-<section class="ve"><div><h2>{e(V.NU[0])}</h2>{''.join(f'<p>{e(p)}</p>' for p in V.NU[1])}</div><figure class="ft"><img src="/img/live-podium.webp" alt="Robi en De Ridder tijdens een optreden" width="1200" height="800" loading="lazy"><figcaption>Robi en De Ridder nu</figcaption></figure></section>
+<section class="ve"><div><h2>{e(V.NU[0])}</h2>{''.join(f'<p>{e(p)}</p>' for p in V.NU[1])}</div><figure class="ft"><img src="/img/live-podium.webp" alt="Robi en De Ridder tijdens een optreden" width="1200" height="800" loading="lazy"><figcaption>Robi en De Ridder tijdens een show</figcaption></figure></section>
+{nieuw}
 <div class="sl"><h2>{e(V.SLOT)}?</h2><div><a class="k" href="/?lang=nl#contact" rel="nofollow">{W['nl']['cta']}</a><p style="margin:12px 0 0">{W['nl']['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
 </div>
 </main>

@@ -25,10 +25,14 @@ DEEL = [
 SERIE = ('Kijk de afleveringen van toen', 'Het eerste seizoen telt twaalf afleveringen van ongeveer drie minuten. Hier zijn er vier:', [
  ('-vWtGJapPQA', 'De bananenschil', 'Aflevering 1, waar het allemaal begon'), ('CYVegJjqUE4', 'Spoken bestaan (niet!)', 'Aflevering 3'),
  ('XeYp28S3uwg', 'De overstroming', 'Aflevering 6'), ('xedbDfe7ry4', 'Robi’s verjaardag', 'Aflevering 12')])
-LIED = ('En toen werd Pico paars', 'Na de serie komen er steeds meer liedjes. Robi en Pico krijgen ook een nieuw uiterlijk: Robi heeft nu gele plukken haar, en Pico is van groen naar paars gegaan. De tweede Robi-pop is gemaakt door figurenmaker Norman Schneider uit Sassenberg, in Duitsland. Zing maar mee:', [
+LIED = ('En toen werd Pico paars', 'Na de serie komen er steeds meer liedjes. Robi en Pico krijgen ook een nieuw uiterlijk: Robi heeft nu gele plukken haar, en Pico is van groen naar paars gegaan. Zing maar mee:', [
  ('nUmENohaBys', 'Xylofoon!', 'Nog met de groene Pico'), ('88f3d68cJ9k', 'Het scheetjeslied', 'Ja, echt'), ('FywlnpAkNwU', 'Schapen hoeden', 'Een van de meest bekeken liedjes')])
 NU = ('Van het scherm naar het podium', [
   'Robi wil meer dan alleen in een filmpje zitten. Hij wil kinderen zien lachen, dansen en “achter je!” horen roepen. Dus gaat hij het podium op, samen met De Ridder.',
-  'Pico blijft ook niet stilzitten. Rond Sinterklaas staat hij op het podium met FonkelPiet.',
-  'Vandaag hebben Luuk en Niek een eigen studio in Malden en spelen ze ruim 200 shows per jaar. En de filmpjes? Die maken ze nog steeds.'])
+  'Pico blijft ook niet stilzitten. Rond Sinterklaas staat hij op het podium met FonkelPiet.'])
+NIEUW = ('Een gloednieuwe Robi', [
+  'Wie zo vaak optreedt, mag best eens een nieuwe jas. In 2026 maakt Norman Schneider, de FigurenSchneider uit Sassenberg in Duitsland, een gloednieuwe Robi.',
+  'Hij heeft nu een zachte krullenvacht, een lichte buik en roze voetzolen. Maar hij is nog net zo brutaal als eerst.',
+  'Vandaag hebben Luuk en Niek een eigen studio in Malden en spelen ze ruim 200 shows per jaar. En de filmpjes? Die maken ze nog steeds.'],
+  ('robi-oud-nieuw-2026.webp', 'De oude Robi links en de nieuwe Robi rechts op de werktafel', 0, 0, 'Links de oude Robi, rechts de nieuwe, in het atelier van FigurenSchneider', 'https://www.instagram.com/p/DUTEvFfiHlm/'))
 SLOT = 'Robi in het echt zien'
