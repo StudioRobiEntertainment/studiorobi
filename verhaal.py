@@ -25,7 +25,7 @@ DEEL = [
 SERIE = ('Kijk de afleveringen van toen', 'Het eerste seizoen telt twaalf afleveringen van ongeveer drie minuten. Hier zijn er vier:', [
  ('-vWtGJapPQA', 'De bananenschil', 'Aflevering 1, waar het allemaal begon'), ('CYVegJjqUE4', 'Spoken bestaan (niet!)', 'Aflevering 3'),
  ('XeYp28S3uwg', 'De overstroming', 'Aflevering 6'), ('xedbDfe7ry4', 'Robi’s verjaardag', 'Aflevering 12')])
-LIED = ('En toen werd Pico paars', 'Na de serie komen er steeds meer liedjes. Robi en Pico krijgen ook een nieuw uiterlijk: Robi heeft nu gele plukken haar, en Pico is van groen naar paars gegaan. Zing maar mee:', [
+LIED = ('En toen werd Pico paars', 'Na de serie komen er steeds meer liedjes. Robi en Pico krijgen ook een nieuw uiterlijk: Robi heeft nu gele plukken haar, en Pico is van groen naar paars gegaan. De tweede Robi-pop is gemaakt door figurenmaker Norman Schneider uit Sassenberg, in Duitsland. Zing maar mee:', [
  ('nUmENohaBys', 'Xylofoon!', 'Nog met de groene Pico'), ('88f3d68cJ9k', 'Het scheetjeslied', 'Ja, echt'), ('FywlnpAkNwU', 'Schapen hoeden', 'Een van de meest bekeken liedjes')])
 NU = ('Van het scherm naar het podium', [
   'Robi wil meer dan alleen in een filmpje zitten. Hij wil kinderen zien lachen, dansen en “achter je!” horen roepen. Dus gaat hij het podium op, samen met De Ridder.',
