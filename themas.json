@@ -1820,6 +1820,225 @@
   }
  },
  {
+  "id": "winkel",
+  "img": "live-podium.webp",
+  "shows": [
+   "31267-kids-show-de-robi-en-de-ridder-show",
+   "31854-kerst-kindertheatershow",
+   "28621-pasen-het-geheim-van-de-paashaas"
+  ],
+  "nl": {
+   "pad": "winkelcentrum",
+   "link": "Winkelcentrum",
+   "title": "Kindershow voor winkelcentrum en winkelstraat",
+   "desc": "Kinderentertainment voor je winkelcentrum? Robi en De Ridder trekken gezinnen met een vrolijke kindershow. Voor vakanties, koopzondag, Sinterklaas en kerst.",
+   "h1": "Kindershow voor winkelcentrum en winkelstraat",
+   "in": [
+    "Een ridder, een brutale pop en liedjes die elk kind kent: daar blijven gezinnen voor staan. Robi en De Ridder brengen een vrolijke show naar jullie winkelcentrum, winkelstraat of plein.",
+    "Handig voor winkeliersverenigingen en centrummanagers: we bouwen zelf op, hebben alleen een stopcontact nodig en ruimen alles weer netjes op."
+   ],
+   "verhalen": {
+    "h": "Een leuke reden om te komen",
+    "p": "Niet zeker wat past? Vertel ons de datum en het publiek, dan denken we mee.",
+    "lijst": [
+     [
+      "In de schoolvakantie",
+      "Geef gezinnen een uitje dichtbij huis. Met een paar shows op een dag is er voor iedereen een moment dat uitkomt."
+     ],
+     [
+      "Bij een feestdag of seizoen",
+      "Pasen, Halloween, Sinterklaas, kerst of carnaval: voor elk seizoen hebben we een eigen show met bijpassende liedjes."
+     ],
+     [
+      "Bij een opening of koopzondag",
+      "Maak er een feest van met een show, of met de kinderdisco erachteraan voor een hele feestmiddag."
+     ]
+    ]
+   },
+   "video": {
+    "h": "Zo ziet dat eruit",
+    "p": "We speelden onder meer in Winkelcentrum Crabbehof. Korte filmpjes van echte optredens:",
+    "lijst": [
+     [
+      "cUAOzm6_e7k",
+      "Winkelcentrum Crabbehof"
+     ],
+     [
+      "btym1pTdYnM",
+      "Meedoen vanaf het begin"
+     ],
+     [
+      "J9qecI8Qy5Q",
+      "Achter je!"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Hoeveel shows kunnen jullie op een dag doen?",
+     "Tot vijf. Voor een winkelcentrum zijn twee of drie shows, verdeeld over de middag, vaak een fijne keuze."
+    ],
+    [
+     "Hoeveel ruimte is er nodig?",
+     "Een plek van ongeveer 3 bij 4 meter en één stopcontact zijn genoeg, met ervoor ruimte voor het publiek. Zo kunnen looproutes en nooduitgangen vrij blijven."
+    ],
+    [
+     "Kunnen we jullie in een overdekt winkelcentrum boeken?",
+     "Ja, we spelen binnen en buiten. Spelen we buiten, spreek dan vooraf een droge plek met ons af voor als het regent."
+    ],
+    [
+     "Is het geluid hard voor de winkels eromheen?",
+     "We stemmen het volume af op de plek. De geluidsinstallatie kun je erbij boeken, of we gebruiken die van jullie als dat kan."
+    ],
+    [
+     "Kunnen wij de show zelf aankondigen?",
+     "Graag. Vraag ons om een foto en een korte tekst, dan kun je de show in je nieuwsbrief en op social media zetten."
+    ]
+   ],
+   "slot": "Robi en De Ridder in jullie winkelcentrum"
+  },
+  "de": {
+   "pad": "einkaufszentrum",
+   "link": "Einkaufszentrum",
+   "title": "Kindershow für Einkaufszentrum und Innenstadt",
+   "desc": "Kinderprogramm fürs Einkaufszentrum in NRW: Robi und der Ritter ziehen Familien mit einer fröhlichen Kindershow an. Für Ferien, verkaufsoffenen Sonntag und Advent.",
+   "h1": "Kindershow für Einkaufszentrum und Innenstadt",
+   "in": [
+    "Ein Ritter, eine freche Puppe und Lieder, die jedes Kind kennt: Da bleiben Familien gern stehen. Robi und der Ritter bringen eine fröhliche Show in Ihr Einkaufszentrum, in die Fußgängerzone oder auf den Marktplatz.",
+    "Praktisch für Centermanagement und Werbegemeinschaft: Wir bauen selbst auf, brauchen nur eine Steckdose und räumen danach alles wieder auf."
+   ],
+   "verhalen": {
+    "h": "Ein schöner Grund zu kommen",
+    "p": "Noch unsicher, was passt? Nennen Sie uns Termin und Publikum, wir denken gern mit.",
+    "lijst": [
+     [
+      "In den Schulferien",
+      "Bieten Sie Familien einen Ausflug ganz in der Nähe. Mit mehreren Shows am Tag ist für alle eine passende Zeit dabei."
+     ],
+     [
+      "Zum Fest oder zur Jahreszeit",
+      "Ostern, Halloween, Nikolaus, Weihnachten oder Karneval: Für jede Jahreszeit haben wir eine eigene Show mit passenden Liedern."
+     ],
+     [
+      "Zur Eröffnung oder zum verkaufsoffenen Sonntag",
+      "Machen Sie daraus ein Fest mit einer Show, oder mit der Kinderdisco danach für einen ganzen Partynachmittag."
+     ]
+    ]
+   },
+   "video": {
+    "h": "So sieht das aus",
+    "p": "Wir waren unter anderem im niederländischen Einkaufszentrum Crabbehof. Kurze Videos von echten Auftritten:",
+    "lijst": [
+     [
+      "cUAOzm6_e7k",
+      "Einkaufszentrum Crabbehof (NL)"
+     ],
+     [
+      "s36lg49Cekw",
+      "Leverkusen"
+     ],
+     [
+      "tqgGhzy5dPo",
+      "Overath"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "Wie viele Shows spielen Sie an einem Tag?",
+     "Bis zu fünf. Für ein Einkaufszentrum sind zwei oder drei Shows, über den Nachmittag verteilt, oft eine gute Wahl."
+    ],
+    [
+     "Wie viel Platz brauchen Sie?",
+     "Eine Fläche von etwa 3 mal 4 Metern und eine Steckdose reichen, dazu Platz für das Publikum. So können Laufwege und Notausgänge frei bleiben."
+    ],
+    [
+     "Spielen Sie auch drinnen?",
+     "Ja, drinnen und draußen. Spielen wir draußen, sprechen Sie bitte vorab einen trockenen Platz für den Fall von Regen mit uns ab."
+    ],
+    [
+     "Wird es für die Geschäfte nebenan zu laut?",
+     "Wir passen die Lautstärke an den Ort an. Die Tonanlage können Sie dazubuchen, oder wir nutzen Ihre, wenn das möglich ist."
+    ],
+    [
+     "Können wir die Show selbst ankündigen?",
+     "Sehr gern. Fragen Sie uns nach einem Foto und einem kurzen Text für Newsletter und Social Media."
+    ]
+   ],
+   "slot": "Robi und der Ritter in Ihrem Einkaufszentrum"
+  },
+  "en": {
+   "pad": "shopping-centre",
+   "link": "Shopping centre",
+   "title": "Kids' show for shopping centres and high streets",
+   "desc": "Kids' entertainment for your shopping centre: Robi and The Knight draw families with a cheerful, interactive show. For school holidays, Easter, Halloween and Christmas.",
+   "h1": "Kids' show for shopping centres and high streets",
+   "in": [
+    "A knight, a cheeky puppet and songs every child knows: families love to stop for that. Robi and The Knight bring a cheerful show to your shopping centre, high street or square.",
+    "Easy for centre managers and retailers' associations: we set up ourselves, only need a power socket and clear everything away afterwards."
+   ],
+   "verhalen": {
+    "h": "A lovely reason to visit",
+    "p": "Not sure what fits? Tell us the date and the audience and we'll think along with you.",
+    "lijst": [
+     [
+      "In the school holidays",
+      "Give families a day out close to home. With several shows in a day, there is a time to suit everyone."
+     ],
+     [
+      "For a holiday or season",
+      "Easter, Halloween, Sinterklaas, Christmas or carnival: we have a show for every season, with songs to match."
+     ],
+     [
+      "For an opening or Sunday shopping",
+      "Make it a party with a show, or add the kids' disco for a whole afternoon of fun."
+     ]
+    ]
+   },
+   "video": {
+    "h": "See what it looks like",
+    "p": "We have performed at the Crabbehof shopping centre, among other places. Short clips from real shows:",
+    "lijst": [
+     [
+      "cUAOzm6_e7k",
+      "Crabbehof shopping centre"
+     ],
+     [
+      "btym1pTdYnM",
+      "Joining in from the start"
+     ],
+     [
+      "J9qecI8Qy5Q",
+      "Behind you!"
+     ]
+    ]
+   },
+   "faq": [
+    [
+     "How many shows can you do in a day?",
+     "Up to five. For a shopping centre, two or three shows spread over the afternoon often work well."
+    ],
+    [
+     "How much space do you need?",
+     "An area of about 3 by 4 metres and one power socket is enough, plus room for the audience. That way walkways and emergency exits can stay clear."
+    ],
+    [
+     "Can you perform indoors?",
+     "Yes, indoors and outdoors. If we play outside, please agree a dry spot with us beforehand in case of rain."
+    ],
+    [
+     "Will it be too loud for nearby shops?",
+     "We adjust the volume to the location. You can add our sound system to your booking, or we can use yours if that's possible."
+    ],
+    [
+     "Can we announce the show ourselves?",
+     "Please do. Ask us for a photo and a short text for your newsletter and social media."
+    ]
+   ],
+   "slot": "Robi and The Knight at your shopping centre"
+  }
+ },
+ {
   "id": "zorg",
   "img": "feest-robi-ridder.webp",
   "shows": [

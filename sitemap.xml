@@ -269,6 +269,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/playground/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/winkelcentrum/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/winkelcentrum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/einkaufszentrum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/shopping-centre/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/einkaufszentrum/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/winkelcentrum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/einkaufszentrum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/shopping-centre/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/shopping-centre/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/winkelcentrum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/einkaufszentrum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/shopping-centre/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/zorginstelling/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>
