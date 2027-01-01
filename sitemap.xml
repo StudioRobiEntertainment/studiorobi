@@ -251,6 +251,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/campsite/"/>
   </url>
   <url>
+    <loc>https://www.studiorobi.nl/speeltuin/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/speeltuin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/indoorspielplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/playground/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/indoorspielplatz/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/speeltuin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/indoorspielplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/playground/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/en/playground/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/speeltuin/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/indoorspielplatz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.studiorobi.nl/en/playground/"/>
+  </url>
+  <url>
     <loc>https://www.studiorobi.nl/zorginstelling/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/zorginstelling/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/menschen-mit-behinderung/"/>

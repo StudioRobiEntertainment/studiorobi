@@ -1616,6 +1616,210 @@
   }
  },
  {
+  "id": "speeltuin",
+  "img": "feest-robi-ridder.webp",
+  "shows": [
+   "21147-de-mega-kids-party-show",
+   "24820-de-giga-zomershow",
+   "28448-voorstelling-aansluitende-kinderdisco"
+  ],
+  "nl": {
+   "pad": "speeltuin",
+   "link": "Speeltuin en indoorspeeltuin",
+   "title": "Kindershow voor speeltuin en indoorspeeltuin",
+   "desc": "Feest in de speeltuin of indoorspeeltuin? Boek Robi en De Ridder: een interactieve kindershow met liedjes en slapstick. Binnen en buiten, met eigen decor.",
+   "h1": "Kindershow voor speeltuin en indoorspeeltuin",
+   "in": [
+    "Glijden, klimmen en dan opeens: een ridder en een brutale pop! Robi en De Ridder maken van een gewone speelmiddag een feest waar alle kinderen bij willen zijn. Met bekende liedjes, dansjes en heel veel slapstick.",
+    "We spelen voor speeltuinverenigingen en indoorspeeltuinen, buiten op het gras of binnen tussen de toestellen. We bouwen zelf op en ruimen alles weer netjes op."
+   ],
+   "verhalen": {
+    "h": "Leuk voor elk moment van het jaar",
+    "p": "Kies een moment, dan zoeken wij er de show bij.",
+    "lijst": [
+     [
+      "Voor speeltuinverenigingen",
+      "De opening van het seizoen, het zomerfeest, een jubileum of een middag voor leden en vrijwilligers. De show is leuk voor kinderen en ouders samen."
+     ],
+     [
+      "Voor indoorspeeltuinen",
+      "Een extra trekker in de schoolvakantie of op een regenachtige dag. Zet de show in je agenda en gezinnen hebben een reden om juist dan te komen."
+     ],
+     [
+      "Voor een themafeest",
+      "Pasen, Halloween, Sinterklaas, kerst of carnaval: voor elk seizoen hebben we een eigen show. Met de kinderdisco erachteraan maak je het feest compleet."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "De Ridder en Robi spelen een show voor een groep kinderen",
+    "h": "Ook bij deze speeltuinen te gast",
+    "p": [
+     "We speelden onder meer bij Indoorspeeltuin Plezier, Ballorig en Kabonk.",
+     "Alle kinderen mogen meezingen, dansen en meehelpen. Zo blijft ook een druk publiek lekker bij de les."
+    ]
+   },
+   "faq": [
+    [
+     "Kan de show als de speeltuin gewoon open is?",
+     "Ja. Kies samen met ons een rustig hoekje, en zet de muziek en de luidste toestellen tijdens de show even uit. Dan kan iedereen Robi goed horen."
+    ],
+    [
+     "Hoeveel ruimte is er nodig?",
+     "Een plek van ongeveer 3 bij 4 meter en één stopcontact zijn genoeg, met ervoor ruimte voor het publiek. Een podium hoeft niet."
+    ],
+    [
+     "Wat als het regent?",
+     "Dan spelen we graag binnen of onder een overkapping. Spreek vooraf een droge plek met ons af."
+    ],
+    [
+     "Hebben jullie eigen geluid?",
+     "Ja, de geluidsinstallatie kun je erbij boeken. Bij een kinderdisco zit die al bij de prijs in."
+    ],
+    [
+     "We hebben meerdere vestigingen. Kan dat?",
+     "Zeker. Zet de plaatsen en data in je aanvraag, dan maken we er een handige planning van."
+    ]
+   ],
+   "slot": "Robi en De Ridder in jullie speeltuin",
+   "quote": [
+    "Goed uitgevoerd en leuk team. Zal ze graag nog eens boeken.",
+    "Manon, Indoorspeeltuin Plezier, via Showbird"
+   ]
+  },
+  "de": {
+   "pad": "indoorspielplatz",
+   "link": "Spielplatz und Indoorspielplatz",
+   "title": "Kindershow für Indoorspielplatz und Spielplatzfest",
+   "desc": "Programm für Indoorspielplatz oder Spielplatzfest in NRW: Robi und der Ritter spielen eine interaktive Kindershow auf Deutsch. Drinnen und draußen, mit eigener Kulisse.",
+   "h1": "Kindershow für Indoorspielplatz und Spielplatzfest",
+   "in": [
+    "Rutschen, klettern und plötzlich stehen da ein Ritter und eine freche Puppe! Robi und der Ritter machen aus einem normalen Spielnachmittag ein Fest, bei dem alle Kinder dabei sein wollen. Mit bekannten Liedern, Tänzen und ganz viel Slapstick.",
+    "Wir spielen für Indoorspielplätze, Spielplatzvereine und Nachbarschaftsfeste, draußen auf der Wiese oder drinnen zwischen den Spielgeräten. Wir bauen selbst auf und räumen danach alles wieder auf."
+   ],
+   "verhalen": {
+    "h": "Passend zu jeder Jahreszeit",
+    "p": "Nennen Sie uns den Anlass, wir finden die passende Show.",
+    "lijst": [
+     [
+      "Für Indoorspielplätze",
+      "Ein Publikumsmagnet in den Schulferien oder an Regentagen. Kündigen Sie die Show an, und Familien haben einen guten Grund, genau dann zu kommen."
+     ],
+     [
+      "Für Spielplatzfeste",
+      "Saisoneröffnung, Sommerfest, Jubiläum oder ein Nachmittag für Mitglieder und Helfer. Die Show macht Kindern und Eltern gemeinsam Spaß."
+     ],
+     [
+      "Für ein Mottofest",
+      "Ostern, Halloween, Nikolaus, Weihnachten oder Karneval: Für jede Jahreszeit haben wir eine eigene Show. Mit der Kinderdisco danach wird das Fest komplett."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "Der Ritter und Robi spielen eine Show für eine Kindergruppe",
+    "h": "Erfahrung mit Indoorspielplätzen",
+    "p": [
+     "In den Niederlanden waren wir unter anderem bei Indoorspeeltuin Plezier, Ballorig und Kabonk zu Gast.",
+     "Alle Kinder dürfen mitsingen, tanzen und mithelfen. So bleibt auch ein lebhaftes Publikum gern dabei."
+    ]
+   },
+   "faq": [
+    [
+     "Geht die Show auch bei laufendem Betrieb?",
+     "Ja. Suchen Sie mit uns eine ruhige Ecke aus und schalten Sie Musik und laute Geräte während der Show kurz ab. So können alle Robi gut hören."
+    ],
+    [
+     "Wie viel Platz brauchen Sie?",
+     "Eine Fläche von etwa 3 mal 4 Metern und eine Steckdose reichen, dazu Platz für das Publikum. Eine Bühne ist nicht nötig."
+    ],
+    [
+     "Was passiert bei Regen?",
+     "Dann spielen wir gern drinnen oder unter einem Dach. Sprechen Sie vorab einen trockenen Platz mit uns ab."
+    ],
+    [
+     "Bringen Sie eine Tonanlage mit?",
+     "Ja, die Tonanlage können Sie dazubuchen. Bei einer Kinderdisco ist sie schon im Preis inbegriffen."
+    ],
+    [
+     "Wir haben mehrere Standorte. Geht das?",
+     "Gern. Schreiben Sie Orte und Termine in die Anfrage, dann machen wir daraus einen praktischen Plan."
+    ]
+   ],
+   "slot": "Robi und der Ritter auf Ihrem Spielplatz",
+   "quote": [
+    "Gut gespielt und ein nettes Team. Ich buche sie gern wieder.",
+    "Manon, Indoorspeeltuin Plezier (NL), über Showbird, aus dem Niederländischen übersetzt"
+   ]
+  },
+  "en": {
+   "pad": "playground",
+   "link": "Playground and indoor play centre",
+   "title": "Kids' show for playgrounds and indoor play centres",
+   "desc": "Planning a party at your playground or indoor play centre? Book Robi and The Knight: an interactive kids' show in English, Dutch or German, indoors or outdoors.",
+   "h1": "Kids' show for playgrounds and indoor play centres",
+   "in": [
+    "Sliding, climbing and then suddenly: a knight and a cheeky puppet! Robi and The Knight turn an ordinary afternoon of play into a party every child wants to be part of. With well-known songs, dances and plenty of slapstick.",
+    "We perform for playground associations and indoor play centres, outside on the grass or inside between the play equipment. We set up ourselves and clear everything away afterwards."
+   ],
+   "verhalen": {
+    "h": "Fun at any time of year",
+    "p": "Tell us the occasion and we'll find the show to match.",
+    "lijst": [
+     [
+      "For playground associations",
+      "The start of the season, a summer party, an anniversary or an afternoon for members and volunteers. Children and parents enjoy the show together."
+     ],
+     [
+      "For indoor play centres",
+      "An extra attraction in the school holidays or on a rainy day. Put the show on your calendar and families have a good reason to come."
+     ],
+     [
+      "For a themed party",
+      "Easter, Halloween, Sinterklaas, Christmas or carnival: we have a show for every season. Add the kids' disco and the party is complete."
+     ]
+    ]
+   },
+   "foto": {
+    "img": "show-opvang.webp",
+    "alt": "The Knight and Robi performing for a group of children",
+    "h": "At home in play centres",
+    "p": [
+     "In the Netherlands we have performed at Indoorspeeltuin Plezier, Ballorig and Kabonk, among others.",
+     "Every child can sing, dance and help out. That keeps even a lively crowd happily involved."
+    ]
+   },
+   "faq": [
+    [
+     "Can you perform while the play centre is open?",
+     "Yes. Choose a quiet corner with us, and switch off the music and the noisiest equipment during the show. That way everyone can hear Robi."
+    ],
+    [
+     "How much space do you need?",
+     "An area of about 3 by 4 metres and one power socket is enough, plus room for the audience. No stage needed."
+    ],
+    [
+     "What if it rains?",
+     "We're happy to play indoors or under cover. Let's agree a dry spot beforehand."
+    ],
+    [
+     "Do you bring your own sound system?",
+     "Yes, you can add the sound system to your booking. With a kids' disco it is already included."
+    ],
+    [
+     "We have several locations. Is that possible?",
+     "Certainly. Put the places and dates in your request and we'll turn them into a practical schedule."
+    ]
+   ],
+   "slot": "Robi and The Knight at your playground",
+   "quote": [
+    "Well performed and a nice team. I'd be happy to book them again.",
+    "Manon, Indoorspeeltuin Plezier (NL), via Showbird, translated from Dutch"
+   ]
+  }
+ },
+ {
   "id": "zorg",
   "img": "feest-robi-ridder.webp",
   "shows": [

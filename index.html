@@ -1185,7 +1185,7 @@ button.wa { background: #0b7a43; color: #fff; }
       </div>
     </div>
     <!--THEMA-->
-    <nav class="foot-themes" aria-label="Shows per gelegenheid"><b>Shows per gelegenheid</b><a href="https://www.studiorobi.nl/nederland/">Kindershow in heel Nederland</a><a href="https://www.studiorobi.nl/vlaanderen/">Kindershow in Vlaanderen</a><a href="https://www.studiorobi.nl/sinterklaas/">Sinterklaasshow</a><a href="https://www.studiorobi.nl/fonkelpiet-en-pico/">FonkelPiet en Pico</a><a href="https://www.studiorobi.nl/carnaval/">Carnavalsshow</a><a href="https://www.studiorobi.nl/carnaval-kinderopvang/">Carnaval op de kinderopvang</a><a href="https://www.studiorobi.nl/kerst/">Kerstshow</a><a href="https://www.studiorobi.nl/halloween/">Halloweenshow</a><a href="https://www.studiorobi.nl/pasen/">Paasshow</a><a href="https://www.studiorobi.nl/zomershow/">Zomershow</a><a href="https://www.studiorobi.nl/peutershow/">Peutershow</a><a href="https://www.studiorobi.nl/kinderdisco/">Kinderdisco</a><a href="https://www.studiorobi.nl/kindershow-school/">Kindershow op school</a><a href="https://www.studiorobi.nl/kinderopvang/">Kinderopvang</a><a href="https://www.studiorobi.nl/camping/">Camping en vakantiepark</a><a href="https://www.studiorobi.nl/zorginstelling/">Zorginstelling</a><a href="https://www.studiorobi.nl/kinderfeestje/">Kinderfeestje</a></nav>
+    <nav class="foot-themes" aria-label="Shows per gelegenheid"><b>Shows per gelegenheid</b><a href="https://www.studiorobi.nl/nederland/">Kindershow in heel Nederland</a><a href="https://www.studiorobi.nl/vlaanderen/">Kindershow in Vlaanderen</a><a href="https://www.studiorobi.nl/sinterklaas/">Sinterklaasshow</a><a href="https://www.studiorobi.nl/fonkelpiet-en-pico/">FonkelPiet en Pico</a><a href="https://www.studiorobi.nl/carnaval/">Carnavalsshow</a><a href="https://www.studiorobi.nl/carnaval-kinderopvang/">Carnaval op de kinderopvang</a><a href="https://www.studiorobi.nl/kerst/">Kerstshow</a><a href="https://www.studiorobi.nl/halloween/">Halloweenshow</a><a href="https://www.studiorobi.nl/pasen/">Paasshow</a><a href="https://www.studiorobi.nl/zomershow/">Zomershow</a><a href="https://www.studiorobi.nl/peutershow/">Peutershow</a><a href="https://www.studiorobi.nl/kinderdisco/">Kinderdisco</a><a href="https://www.studiorobi.nl/kindershow-school/">Kindershow op school</a><a href="https://www.studiorobi.nl/kinderopvang/">Kinderopvang</a><a href="https://www.studiorobi.nl/camping/">Camping en vakantiepark</a><a href="https://www.studiorobi.nl/speeltuin/">Speeltuin en indoorspeeltuin</a><a href="https://www.studiorobi.nl/zorginstelling/">Zorginstelling</a><a href="https://www.studiorobi.nl/kinderfeestje/">Kinderfeestje</a></nav>
     <!--/THEMA-->
     <div class="foot-base">
       <span>© <span id="yr">2026</span> Studio Robi Entertainment</span>
@@ -1231,7 +1231,7 @@ button.wa { background: #0b7a43; color: #fff; }
   const PAGE = document.documentElement.dataset.taal || "";
   let curSec = PATHS.nl[location.hash.slice(1)] ? location.hash.slice(1) : "";
   // Nieuwere versie online (versie.json)? Dan de pagina één keer vers laden, zodat niemand een oude versie uit de cache ziet.
-  const VERSIE = "20261230104658";
+  const VERSIE = "20270101193846";
   if (PRETTY) {
     const geladen = new URLSearchParams(location.search).get("v"), basis = location.href.split("#")[0];
     const check = () => fetch(ROOT + "versie.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject()).then(j => {
@@ -1348,7 +1348,7 @@ button.wa { background: #0b7a43; color: #fff; }
     { n: "Joris", st: 5, c: "feest", h: "Leuke act!", x: "Leuke kinderdisco met act!" },
     { n: "Federatie", st: 4, c: "kinderwerk", h: "Hartstikke prima", x: "Eenvoudig maar leuk voor de kinderen, kinderen waren constant aan het podium geplakt en aandachtig aan het kijken." },
     { n: "Maurice", st: 4, c: "feest", h: "Helemaal top", x: "Het was erg goed gegaan, artiest was netjes op tijd en het was hartstikke leuk." },
-    { n: "Manon", st: 5, c: "kinderwerk", h: "Erg leuke show!", x: "Goed uitgevoerd en leuk team. Zal ze graag nog eens boeken. Precies goed voor onze doelgroep." },
+    { n: "Manon", org: "Indoorspeeltuin Plezier", st: 5, c: "kinderwerk", h: "Erg leuke show!", x: "Goed uitgevoerd en leuk team. Zal ze graag nog eens boeken. Precies goed voor onze doelgroep." },
     { n: "Maria", st: 5, c: "feest", h: "Super leuk", x: "De kinderen vonden het geweldig. De show was leuk in elkaar gezet, we vonden het super grappig. De jongens waren ook super aardig." },
     { n: "Linda", st: 5, c: "kinderwerk", h: "Leuk! Laagdrempelig", x: "Zowel de medewerkers als de kinderen vonden het erg geslaagd! Lekker kindgericht, laagdrempelig, fantasierijk, kortom leuk en voor herhaling vatbaar." },
     { n: "Sinterklaasfeest", st: 5, c: "sint", h: "Prachtig voorprogramma!", x: "De kinderen, maar ook hun ouders hebben genoten van de show met vogel Pico en de Piet! Erg leuke show!" },
