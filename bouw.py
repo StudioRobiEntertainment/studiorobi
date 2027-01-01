@@ -98,6 +98,12 @@ def socials(l):
         uit += re.sub(r'href="[^"]*"', f'href="{de}"', a, count=1) if l == 'de' else a
     return f'<div class="so">{uit}</div>'
 
+PROMO = {'nl': '-SIIrqa7bqA', 'de': 'FpFjZ7TMaSY', 'en': '-SIIrqa7bqA'}
+def video(x, l):
+    """knop naar de promovideo; niet bij FonkelPiet en Pico, want die spelen er niet in mee"""
+    if x['id'] == 'fonkelpiet': return ''
+    return f'<a class="pv" href="https://www.youtube.com/shorts/{PROMO[l]}" target="_blank" rel="noopener"><i aria-hidden="true">▶</i>{e(t(l, "Bekijk Robi in actie"))}</a>'
+
 nieuw = home('nl')
 if nieuw != s: open('index.html', 'w', encoding='utf8').write(nieuw)
 for l in ('de', 'en'): schrijf(l + '/index.html', home(l))
@@ -113,7 +119,7 @@ header{background:var(--deep);color:#fff}header .w{display:flex;align-items:cent
 .ta a{color:#cfe6f7;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 8px}.ta a[aria-current]{color:var(--sun)}
 .k{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:99px;box-shadow:0 4px 0 #d79a10}.k.gh{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 .he{background:var(--deep);color:#fff;padding:26px 0 56px}.he .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.he h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.03em;margin:10px 0 18px}.he p{color:#d8eaf7;margin:0 0 14px}.he img{border-radius:22px;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;width:100%}
-.kn{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.kr{font-size:.85rem;color:#cfe6f7}.kr a{color:inherit}.sc{font-size:.95rem;margin-top:20px!important}.sc a{color:var(--sun)}
+.kn{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.kr{font-size:.85rem;color:#cfe6f7}.kr a{color:inherit}.pv{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:700;text-decoration:none}.pv:hover{text-decoration:underline}.pv i{width:44px;height:44px;border-radius:50%;background:#e8573a;display:grid;place-items:center;font-style:normal;padding-left:3px}.sc{font-size:.95rem;margin-top:20px!important}.sc a{color:var(--sun)}
 section{padding:52px 0 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:20px}
 .g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.c{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}.c img{aspect-ratio:3/2;object-fit:cover;object-position:center 30%;width:100%}.c div{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}.c h3{font-size:1.2rem}.c p{margin:0;color:var(--soft);font-size:.98rem}.c small{color:var(--royal);font-weight:700}.c a{margin-top:auto;font-weight:700;padding:6px 0}
 .tw{display:grid;grid-template-columns:1fr 1fr;gap:40px}ol,ul{margin:0;padding-left:22px}li{margin-bottom:8px}
@@ -179,7 +185,7 @@ def thema(x, l):
 <header><div class="w"><a class="br" href="{link()}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{taal}</nav></div></header>
 <main>
 <div class="he"><div class="w"><div><div class="kr"><a href="{link()}">{w['home']}</a> › {e(d['link'])}</div><h1>{e(d['h1'])}</h1>{''.join(f'<p>{e(p)}</p>' for p in d['in'])}
-<div class="kn"><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><a class="k gh" href="{link()}#shows">{w['alle']}</a></div><p class="sc">★★★★★ {w['score']}. <a href="{link()}#recensies">{w['rec']}</a></p></div>
+<div class="kn"><a class="k" href="{link(x['shows'][0])}#contact" rel="nofollow">{w['cta']}</a><a class="k gh" href="{link()}#shows">{w['alle']}</a>{video(x, l)}</div><p class="sc">★★★★★ {w['score']}. <a href="{link()}#recensies">{w['rec']}</a></p></div>
 <img src="/img/{x['img']}" alt="{e(d['alt']) if 'alt' in d else e(d['h1']) + ': Robi ' + e({'nl': 'en De Ridder', 'de': 'und der Ritter', 'en': 'and The Knight'}[l])}" {'width="1000" height="1250" class="st"' if x.get('staand') else 'width="1200" height="800"'} fetchpriority="high"></div></div>
 <div class="w">
 <section><h2>{w['kies']}</h2><div class="g">{kaart}</div></section>
