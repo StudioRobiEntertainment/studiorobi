@@ -72,7 +72,7 @@ def home(l):
     d = re.sub(r'(og:url" content=")[^"]*', lambda m: m.group(1) + B + pre[l], d, count=1)
     d = re.sub(r'(og:locale" content=")[^"]*', lambda m: m.group(1) + OG[l], d, count=1)
     if l == 'nl': return d
-    d = re.sub(r'\n[^\n]*class="nl-only".*', '', d) # alleen op de Nederlandse pagina
+    if l == 'en': d = re.sub(r'\n[^\n]*class="niet-en".*', '', d) # het verhaal is er niet in het Engels
     k = d.index('<body'); kop, lijf = d[:k], d[k:]
     kop = kop.replace('url(fonts/', 'url(/fonts/').replace('<html lang="nl">', f'<html lang="{l}" data-taal="{l}">').replace('href="img/', 'href="/img/')
     uit, over = [], None
@@ -231,10 +231,13 @@ def juridisch(q, l):
 for q in J.PADEN:
     for l in L: p = pre[l][1:] + J.PADEN[q][l]; echt.add(p); schrijf(p + '/index.html', juridisch(q, l))
 
-# verhaalpagina over Robi en Pico (alleen Nederlands), tekst in verhaal.py
-import verhaal as V
-def verhaalpagina():
-    u = '/' + V.PAD + '/'
+# verhaalpagina over Robi en Pico: Nederlands in verhaal.py, Duits in verhaal_de.py (Engels is er niet)
+import verhaal, verhaal_de
+VERHAAL = {'nl': verhaal, 'de': verhaal_de}
+VURL = {l: pre[l] + m.PAD + '/' for l, m in VERHAAL.items()}
+def verhaalpagina(l):
+    V = VERHAAL[l]; u = VURL[l]; thuis = '/?lang=nl' if l == 'nl' else pre[l]; w = W[l]
+    yt = 'https://www.youtube.com/@StudioRobi' + ('Deutsch' if l == 'de' else '')
     def figuur(f):
         if not f: return ''
         from PIL import Image
@@ -245,47 +248,50 @@ def verhaalpagina():
     film = lambda q: f'<section><h2>{e(q[0])}</h2><p class="on" style="margin-top:0">{e(q[1])}</p><div class="fl">' + ''.join(f'<a href="https://www.youtube.com/watch?v={a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="640" height="360" loading="lazy"><b>▶ {e(n)}</b><small>{e(o)}</small></a>' for a, n, o in q[2]) + '</div></section>'
     delen = ''.join(f'<section class="{"ve" if f else "ve een"}"><div><h2>{e(h)}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in ps) + f'</div>{figuur(f)}</section>' for h, ps, f in V.DEEL)
     h, ps, f = V.NIEUW; nieuw = f'<section class="ve"><div><h2>{e(h)}</h2>' + ''.join(f'<p>{e(p)}</p>' if isinstance(p, str) else '<ul class="wk">' + ''.join(f'<li><b>{e(q)}</b>: {e(z)}</li>' for q, z in p) + '</ul>' for p in ps) + f'</div>{figuur(f)}</section>'
-    kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": W['nl']['home'], "item": B + "/"}, {"@type": "ListItem", "position": 2, "name": V.LINK, "item": B + u}]}
-    over = {"@context": "https://schema.org", "@type": "AboutPage", "name": V.TITEL, "description": V.OMS, "url": B + u, "inLanguage": "nl", "image": f"{B}/img/robi-en-pico-serie.webp", "about": {"@id": B + "/#studio"}}
+    shorts = ''
+    if hasattr(V, 'SHORTS'):
+        q = V.SHORTS; shorts = f'<section><h2>{e(q[0])}</h2><p class="on" style="margin-top:0">{e(q[1])}</p><div class="vi">' + ''.join(f'<a href="https://www.youtube.com/shorts/{a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="360" height="640" loading="lazy"><b>▶ {e(z)}</b></a>' for a, z in q[2]) + '</div></section>'
+    kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": w['home'], "item": B + pre[l]}, {"@type": "ListItem", "position": 2, "name": V.LINK, "item": B + u}]}
+    over = {"@context": "https://schema.org", "@type": "AboutPage", "name": V.TITEL, "description": V.OMS, "url": B + u, "inLanguage": l, "image": f"{B}/img/robi-en-pico-serie.webp", "about": {"@id": B + "/#studio"}}
     return f'''<!doctype html>
-<html lang="nl">
+<html lang="{l}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(V.TITEL)} | Studio Robi</title>
 <meta name="description" content="{e(V.OMS)}">
 <link rel="canonical" href="{B}{u}">
-<link rel="icon" type="image/png" href="/img/favicon.png">
+{alts(VURL)}<link rel="icon" type="image/png" href="/img/favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Studio Robi Entertainment">
 <meta property="og:title" content="{e(V.TITEL)}">
 <meta property="og:description" content="{e(V.OMS)}">
 <meta property="og:url" content="{B}{u}">
 <meta property="og:image" content="{B}/img/delen-robi.jpg">
-<meta property="og:locale" content="{OG['nl']}">
+<meta property="og:locale" content="{OG[l]}">
 <meta name="twitter:card" content="summary_large_image">
 {ld(kruimel)}{ld(over)}{CSS}
 <style>.ve{{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}}.ve:nth-of-type(odd) .ft{{order:-1}}.een{{display:block;max-width:65ch}}.ve p{{margin:0 0 14px;color:var(--soft);max-width:60ch}}.wk{{margin:0 0 18px;color:var(--soft)}}.wk b{{color:var(--ink)}}.ft{{margin:0}}.ft img{{border-radius:22px;width:100%}}.ft figcaption{{margin-top:10px;font-size:.92rem;color:var(--soft)}}.kl,.mi{{width:100%;max-width:320px;margin-inline:auto}}.mi{{max-width:400px}}.kiek{{width:210px;margin-inline:auto;background:#fff;padding:12px 12px 14px;box-shadow:0 10px 28px rgb(14 47 74/.18);transform:rotate(-2.5deg)}}.ve .kiek img{{border-radius:3px}}.kiek figcaption{{text-align:center}}.fl{{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}.fl a{{color:var(--ink);text-decoration:none}}.fl img{{border-radius:16px;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px}}.fl b,.fl small{{display:block}}.fl small{{color:var(--soft);font-size:.92rem}}@media(max-width:760px){{.ve{{grid-template-columns:1fr;gap:22px}}.ve:nth-of-type(odd) .ft{{order:0}}.fl{{grid-template-columns:1fr 1fr;gap:18px 14px}}.kl{{max-width:250px}}}}</style>
 </head>
 <body>
-<header><div class="w"><a class="br" href="/?lang=nl"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="Taal"><a href="{u}" hreflang="nl" lang="nl" aria-current=page>NL</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
+<header><div class="w"><a class="br" href="{thuis}"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="{e(t(l, 'Taal'))}">{''.join(f'<a href="{VURL.get(k, pre[k])}" hreflang="{k}" lang="{k}"{" aria-current=page" if k == l else ""}>{k.upper()}</a>' for k in L)}</nav></div></header>
 <main>
-<div class="he"><div class="w"><div><div class="kr"><a href="/?lang=nl">{W['nl']['home']}</a> › {e(V.LINK)}</div><h1>{e(V.H1)}</h1>{''.join(f'<p>{e(p)}</p>' for p in V.IN)}
-<div class="kn"><a class="k" href="https://www.youtube.com/@StudioRobi" target="_blank" rel="noopener">Kijk op YouTube</a><a class="k gh" href="/?lang=nl#shows">{W['nl']['alle']}</a></div></div>
-<img src="/img/luuk-niek-2019.webp" alt="Luuk en Niek met Robi en de groene Pico in 2019" width="1400" height="933" fetchpriority="high"></div></div>
+<div class="he"><div class="w"><div><div class="kr"><a href="{thuis}">{w['home']}</a> › {e(V.LINK)}</div><h1>{e(V.H1)}</h1>{''.join(f'<p>{e(p)}</p>' for p in V.IN)}
+<div class="kn"><a class="k" href="{yt}" target="_blank" rel="noopener">{"Auf YouTube ansehen" if l == "de" else "Kijk op YouTube"}</a><a class="k gh" href="{thuis}#shows">{w['alle']}</a></div></div>
+<img src="/img/luuk-niek-2019.webp" alt="{"Luuk und Niek mit Robi und dem grünen Pico, 2019" if l == "de" else "Luuk en Niek met Robi en de groene Pico in 2019"}" width="1400" height="933" fetchpriority="high"></div></div>
 <div class="w">
-{delen}{film(V.SERIE)}{film(V.LIED)}
-<section class="ve"><div><h2>{e(V.NU[0])}</h2>{''.join(f'<p>{e(p)}</p>' for p in V.NU[1])}</div><figure class="ft"><img src="/img/live-podium.webp" alt="Robi en De Ridder tijdens een optreden" width="1200" height="800" loading="lazy"><figcaption>Robi en De Ridder tijdens een show</figcaption></figure></section>
-{nieuw}
-<div class="sl"><h2>{e(V.SLOT)}?</h2><div><a class="k" href="/?lang=nl#contact" rel="nofollow">{W['nl']['cta']}</a><p style="margin:12px 0 0">{W['nl']['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
+{delen}{film(V.SERIE) + film(V.LIED) if l == "nl" else ""}
+<section class="ve"><div><h2>{e(V.NU[0])}</h2>{''.join(f'<p>{e(p)}</p>' for p in V.NU[1])}</div><figure class="ft"><img src="/img/live-podium.webp" alt="{"Robi und der Ritter bei einem Auftritt" if l == "de" else "Robi en De Ridder tijdens een optreden"}" width="1200" height="800" loading="lazy"><figcaption>{"Robi und der Ritter bei einer Show" if l == "de" else "Robi en De Ridder tijdens een show"}</figcaption></figure></section>
+{nieuw}{shorts}
+<div class="sl"><h2>{e(V.SLOT)}?</h2><div><a class="k" href="{thuis}#contact" rel="nofollow">{w['cta']}</a><p style="margin:12px 0 0">{w['bel']}: <a href="tel:+31631973198">+31 6 31 97 31 98</a></p></div></div>
 </div>
 </main>
-<footer><div class="w">{socials('nl')}Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks('nl')}</div></footer>
+<footer><div class="w">{socials(l)}Studio Robi Entertainment · Ambachtsweg 17, 6581 AX Malden · <a href="mailto:entertainment@studiorobi.nl">entertainment@studiorobi.nl</a><br>{jlinks(l)}</div></footer>
 <script src="/teller.js" defer></script>
 </body>
 </html>
 '''
-echt.add(V.PAD); schrijf(V.PAD + '/index.html', verhaalpagina())
+for l in VERHAAL: echt.add(VURL[l].strip('/')); schrijf(VURL[l].strip('/') + '/index.html', verhaalpagina(l))
 
 # doorstuurpagina's: korte links van het menu en adressen van de vorige website
 def door(pad, l, doel, canon):
@@ -317,7 +323,7 @@ sec = lambda l, k: ('/?lang=nl#' if l == 'nl' else f'/{l}/#') + k
 for l in L:
     for k, v in P[l].items(): door(pre[l][1:] + v, l, sec(l, k), pre[l])
 OUD = {'liveshows': 'shows', 'mitmachshow': 'shows', 'kindershow--jaarrond': 'shows', 'media': 'filmpjes', 'galerij': 'filmpjes', 'overons': 'over', 'geschiedenis': 'over'}
-door('geschiedenis', 'nl', '/' + V.PAD + '/', '/' + V.PAD + '/'); echt.add('geschiedenis') # oud adres gaat naar het verhaal
+for p, l in (('geschiedenis', 'nl'), ('de/geschiedenis', 'de'), ('de/geschichte', 'de')): door(p, l, VURL[l], VURL[l]); echt.add(p) # oude adressen gaan naar het verhaal
 for k, v in OUD.items():
     for l in ('nl', 'de'): door(pre[l][1:] + k, l, sec(l, v), pre[l])
 for k, v in {'geschichte': 'over', 'filmpjes': 'filmpjes', 'recensies': 'recensies', 'over-ons': 'over', 'robi-feliciteert': 'robi-feliciteert', 'agenda': 'agenda', 'contact': 'contact'}.items(): door('de/' + k, 'de', sec('de', v), '/de/')
@@ -331,9 +337,9 @@ regel = lambda u, urls: f'  <url>\n    <loc>{B}{u}</loc>\n' + ''.join(f'    <xht
 kaart = ''.join(regel(u, homes) for u in homes.values())
 for x in TH:
     urls = {l: pre[l] + x[l]['pad'] + '/' for l in LT(x)}; kaart += ''.join(regel(u, urls) for u in urls.values())
-kaart += regel('/' + V.PAD + '/', {})
+kaart += ''.join(regel(u, VURL) for u in VURL.values())
 schrijf('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + kaart + '</urlset>\n')
 n4 = open('404.html', encoding='utf8').read()
 n4 = n4.replace('location.replace("/?lang=" + l + (s ? "#" + s : ""));', 'location.replace((l === "nl" ? "/?lang=nl" : "/" + l + "/") + (s ? "#" + s : ""));').replace('/?lang=de"', '/de/"').replace('/?lang=en"', '/en/"')
 schrijf('404.html', n4)
-print('klaar:', len(echt) - 8, 'themapagina\'s')
+print('klaar:', len(echt) - 11, 'themapagina\'s')

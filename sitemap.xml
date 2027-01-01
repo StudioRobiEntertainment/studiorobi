@@ -360,5 +360,12 @@
   </url>
   <url>
     <loc>https://www.studiorobi.nl/robi-en-pico/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/robi-en-pico/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/robi-und-pico/"/>
+  </url>
+  <url>
+    <loc>https://www.studiorobi.nl/de/robi-und-pico/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.studiorobi.nl/robi-en-pico/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.studiorobi.nl/de/robi-und-pico/"/>
   </url>
 </urlset>
