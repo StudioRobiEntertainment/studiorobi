@@ -8,10 +8,11 @@ IN = ['Twee jongens, twee poppen en een schuur in het Gelderse Gendt. Meer was e
       'Dit is het verhaal van Luuk en Niek, en van een bruin beest dat een eigen serie kreeg.']
 # (kop, alinea's, foto of None) ; foto = (bestand, alt, breedte, hoogte, onderschrift, link of None)
 DEEL = [
- ('Twee jongens en een pop', [
+ ('Het begon met Rolfje', [
   'Luuk van den Dam komt uit Gendt, Niek Peters uit Huissen. Ze zijn allebei van 1993, en allebei zijn ze van jongs af aan gek op theater, humor en muziek.',
-  'In 2004 ontstaat aan de keukentafel de eerste pop. Het is het begin van Robi. Wie had toen gedacht dat hij ooit door heel Nederland, België en Duitsland zou reizen?'],
-  None),
+  'In 2004 is er al een pop bij: Rolfje, een bruine hond met lange oren en een grote mond. Hij is de voorloper van Robi.',
+  'Jaren later krijgen Luuk en Niek een eigen duo. De eerste poppen van Robi en Pico worden gemaakt door Ryan Kirtack, in Amerika. Daarna begint het avontuur pas echt.'],
+  ('luuk-rolfje-2004.webp', 'Luuk als jongen met zijn handpop Rolfje', 0, 0, 'Luuk met Rolfje, 2004', None)),
  ('Een huis in een schuur', [
   'De schuur in Gendt wordt een studio. Er komt een kamer met twee ramen waar het altijd mooi weer is, een ouderwetse telefoon aan de muur en een schilderij van Pico in zijn eigen vliegtuig.',
   'Hier wonen Robi en Pico samen. Robi is bruin, met een grote mond. Pico is een groene vogel met een enorme rode snavel. Ze lijken totaal niet op elkaar, en daar komt alle ellende vandaan. En de grappen.'],

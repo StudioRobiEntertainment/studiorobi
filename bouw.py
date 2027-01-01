@@ -239,7 +239,9 @@ def verhaalpagina():
         if not f: return ''
         from PIL import Image
         br, ho = Image.open('img/' + f[0]).size
-        return f'<figure class="ft"><a href="{f[5]}" target="_blank" rel="noopener"><img src="/img/{f[0]}" alt="{e(f[1])}" width="{br}" height="{ho}" loading="lazy"></a><figcaption>{e(f[4])}</figcaption></figure>'
+        plaat = f'<img src="/img/{f[0]}" alt="{e(f[1])}" width="{br}" height="{ho}" loading="lazy">'
+        if f[5]: plaat = f'<a href="{f[5]}" target="_blank" rel="noopener">{plaat}</a>'
+        return f'<figure class="ft{" kiek" if ho > br else ""}">{plaat}<figcaption>{e(f[4])}</figcaption></figure>'
     film = lambda q: f'<section><h2>{e(q[0])}</h2><p class="on" style="margin-top:0">{e(q[1])}</p><div class="fl">' + ''.join(f'<a href="https://www.youtube.com/watch?v={a}" target="_blank" rel="noopener"><img src="/img/yt-{a}.webp" alt="" width="640" height="360" loading="lazy"><b>▶ {e(n)}</b><small>{e(o)}</small></a>' for a, n, o in q[2]) + '</div></section>'
     delen = ''.join(f'<section class="{"ve" if f else "ve een"}"><div><h2>{e(h)}</h2>' + ''.join(f'<p>{e(p)}</p>' for p in ps) + f'</div>{figuur(f)}</section>' for h, ps, f in V.DEEL)
     kruimel = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": W['nl']['home'], "item": B + "/"}, {"@type": "ListItem", "position": 2, "name": V.LINK, "item": B + u}]}
@@ -262,7 +264,7 @@ def verhaalpagina():
 <meta property="og:locale" content="{OG['nl']}">
 <meta name="twitter:card" content="summary_large_image">
 {ld(kruimel)}{ld(over)}{CSS}
-<style>.ve{{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}}.ve:nth-of-type(odd) .ft{{order:-1}}.een{{display:block;max-width:65ch}}.ve p{{margin:0 0 14px;color:var(--soft);max-width:60ch}}.ft{{margin:0}}.ft img{{border-radius:22px;width:100%}}.ft figcaption{{margin-top:10px;font-size:.92rem;color:var(--soft)}}.fl{{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}.fl a{{color:var(--ink);text-decoration:none}}.fl img{{border-radius:16px;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px}}.fl b,.fl small{{display:block}}.fl small{{color:var(--soft);font-size:.92rem}}@media(max-width:760px){{.ve{{grid-template-columns:1fr;gap:22px}}.ve:nth-of-type(odd) .ft{{order:0}}.fl{{grid-template-columns:1fr 1fr;gap:18px 14px}}}}</style>
+<style>.ve{{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}}.ve:nth-of-type(odd) .ft{{order:-1}}.een{{display:block;max-width:65ch}}.ve p{{margin:0 0 14px;color:var(--soft);max-width:60ch}}.ft{{margin:0}}.ft img{{border-radius:22px;width:100%}}.ft figcaption{{margin-top:10px;font-size:.92rem;color:var(--soft)}}.kiek{{width:210px;margin-inline:auto;background:#fff;padding:12px 12px 14px;box-shadow:0 10px 28px rgb(14 47 74/.18);transform:rotate(-2.5deg)}}.ve .kiek img{{border-radius:3px}}.kiek figcaption{{text-align:center}}.fl{{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}}.fl a{{color:var(--ink);text-decoration:none}}.fl img{{border-radius:16px;width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:10px}}.fl b,.fl small{{display:block}}.fl small{{color:var(--soft);font-size:.92rem}}@media(max-width:760px){{.ve{{grid-template-columns:1fr;gap:22px}}.ve:nth-of-type(odd) .ft{{order:0}}.fl{{grid-template-columns:1fr 1fr;gap:18px 14px}}}}</style>
 </head>
 <body>
 <header><div class="w"><a class="br" href="/?lang=nl"><img src="/img/robi-logo.webp" alt="" width="46" height="32"><span>Studio Robi<small>Entertainment</small></span></a><nav class="ta" aria-label="Taal"><a href="{u}" hreflang="nl" lang="nl" aria-current=page>NL</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
